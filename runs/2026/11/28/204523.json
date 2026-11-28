@@ -1,0 +1,17 @@
+{
+  "campaigns_created": 0,
+  "campaigns_updated": 0,
+  "duplicates": 0,
+  "emails_sent": 0,
+  "finished_at": "2026-11-28T20:49:07.907976Z",
+  "jobs_created": 0,
+  "notifications_sent": 0,
+  "observations": 0,
+  "started_at": "2026-11-28T20:45:23.970822Z",
+  "warnings": [
+    "official source fetch failed: skland-7779816949641",
+    "official source fetch failed: skland-6168723566526",
+    "official source fetch failed: skland-3737967211133",
+    "official source fetch failed: website-honkai-star-rail-official"
+  ]
+}
