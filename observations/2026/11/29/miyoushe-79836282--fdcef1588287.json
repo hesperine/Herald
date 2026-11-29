@@ -1,0 +1,51 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-79836282",
+  "media_hashes": [
+    "2175f32d4036aabefa0d710fa9db70b6ee7efb2f0055ab1668d2ccf2c51d661a",
+    "a78891209915f73e71a38221ac9c76c1b6bcbc916e241b06de5e628cc5bf267b",
+    "4899cd1e76326afe4fc2f4a5ee6408f8c506d42a741e61da36f7231a46188c42",
+    "02bef39f48f2300f1dc233061d9d7f0325cbe80df03f81fb1a629694dc99f209",
+    "49564f683d2b148dc07481ead3f8c234e88dca9045cd50e2536135e0ac9ba908",
+    "254433a74f70fdcc64eec0effcdf8b2b83a3af7992988cbce0039128d6c20418",
+    "d9bf923c5b3b705e3aa41d63fc2f004492d5b8d6534800318e2288c96f0bd784",
+    "500ac00fce7f33dcd80c4079b769193746128649b8eba92584d78d3db0d4dfdf",
+    "7b90e4f9828326a2b481d25be71603ca4bd8c20a9ff76b8d9b5080245ccbe024",
+    "6f5983956795e66239be376836afd371c2bcecf64d5363ac183c8130d8851968",
+    "ebf33e42cbd7bb1e7413b4880cb26af7070b673535cf16d87ae4087f5d68f63f",
+    "53a574806e274c63eb5a8eb9ad6e8e0dbadbe3296d4a37dfb8579cfdebeea6d9"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/11/26/288909600/7df75fc2421b8e3ca99650e2f9e0fac2_1868514562199172538.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/26/288909600/69d36ea0d95e94424f45d427b99fd7f2_3369229439398055409.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/26/288909600/06714cfcf3fe248a9ad19c48ea876424_4587444577569695838.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/a52ff1e5afc3df5810c0d572d77e0965_4590761156632108182.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/61a99e28c50d02e3072da8cb6596776b_7338340583630546246.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/169052b0a7e99193914e93475562857d_1548060776991480203.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/4d92fa34c54a7c8b8c442f85e1b3fc2a_7847048349000898126.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/61238b4dcc5b4cd201554e2643964501_2228439661987322138.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/df9c955d0730bfd98b46b6999aada527_6059226730234313807.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/abb722dc153239ca52e77a11a8187b60_1414242530097052814.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/0f8b8650a33bcc3e4fd8603d134a7753_8943330650557598751.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/11/25/288909600/83426a77984f9ea09a1a450d296bc3ab_3139808858899446208.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "79836282",
+    "content_hash": "fdcef1588287e4880d5f316ae6e97632abbd943e1519907e76ab4f61258563ff",
+    "excerpt": "帕姆展览馆 | 此刻，将群星付之一笑•其二\n「出发吧。用我们的声音，去改写银河的未来。」",
+    "first_seen_at": "2026-11-29T21:09:58.441270Z",
+    "id": "miyoushe-79836282",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-11-29T04:00:12Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/79836282"
+  },
+  "text": "帕姆展览馆 | 此刻，将群星付之一笑•其二\n「出发吧。用我们的声音，去改写银河的未来。」"
+}
