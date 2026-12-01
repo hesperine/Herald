@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6527844",
+  "media_hashes": [
+    "0f9c866fa26f525cdb48ce72bb2ff7e531cefbf1c61bd3c08410d1f4e314aee1"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261130/115/6b0d0ca57062dd7f6a184506_e71aef33.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6527844",
+    "content_hash": "35edb30c414154c6b1e667e1d468234f3300bbe084dff5e7133cc56a73c1eb4c",
+    "excerpt": "[明日方舟]12月02日06:00版本更新停机维护公告",
+    "first_seen_at": "2026-12-01T03:35:32.617401Z",
+    "id": "skland-6527844",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-11-30T05:50:07Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6527844"
+  },
+  "text": "[明日方舟]12月02日06:00版本更新停机维护公告"
+}
