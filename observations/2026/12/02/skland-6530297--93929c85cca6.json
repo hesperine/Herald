@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6530297",
+  "media_hashes": [
+    "1674a3b70519ea6141b4e25bd1f4c3b8b5fdaedf48a1ba2ae8fab35debd3dbbf"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261201/115/6b0e7497c2d57d9812a9f31f_65de0095.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6530297",
+    "content_hash": "93929c85cca682be11e87068765daf1340b1e3547193f16ca078ea128936a1e9",
+    "excerpt": "◤模组升级效果前瞻◢",
+    "first_seen_at": "2026-12-02T11:36:18.206154Z",
+    "id": "skland-6530297",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-01T08:00:04Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6530297"
+  },
+  "text": "◤模组升级效果前瞻◢"
+}

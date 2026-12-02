@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6530930",
+  "media_hashes": [
+    "39dd00bb7311142e3878ed0a4790ca79940d807ce8c109b028bba8d871e2ae0e"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261201/115/6b0ecf0ab3d32b32e209404d_91c496d2.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6530930",
+    "content_hash": "0a891b16566cd32f64639d60fff7a92f369d379af756a6cd83d88e4863ab4310",
+    "excerpt": "SideStory「星星不愿入睡」现已开启！",
+    "first_seen_at": "2026-12-02T11:36:18.206154Z",
+    "id": "skland-6530930",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-02T04:00:53Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6530930"
+  },
+  "text": "SideStory「星星不愿入睡」现已开启！"
+}

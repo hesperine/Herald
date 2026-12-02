@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6530163",
+  "media_hashes": [
+    "2e8ff4ece19abac578c3d3e3a87bcf2ff903b6bccd1ebb3a681d8a6041b3879c"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261201/115/6b0e67a44bc02f3ebfaee7ea_65de0095.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6530163",
+    "content_hash": "5ec2572ea595cad3f72a333e8e1ca0d232fcd82ba1a87f11f53e5be9e8107138",
+    "excerpt": "「罗德岛动态频道」功能介绍",
+    "first_seen_at": "2026-12-02T11:36:18.206154Z",
+    "id": "skland-6530163",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-01T09:00:38Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6530163"
+  },
+  "text": "「罗德岛动态频道」功能介绍"
+}
