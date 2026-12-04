@@ -1,0 +1,15 @@
+{
+  "campaigns_created": 0,
+  "campaigns_updated": 0,
+  "duplicates": 0,
+  "emails_sent": 0,
+  "finished_at": "2026-12-04T21:24:18.953569Z",
+  "jobs_created": 0,
+  "notifications_sent": 0,
+  "observations": 10,
+  "started_at": "2026-12-04T21:22:44.123484Z",
+  "warnings": [
+    "official source fetch failed: website-genshin-impact-official",
+    "official source fetch failed: website-honkai-star-rail-official"
+  ]
+}
