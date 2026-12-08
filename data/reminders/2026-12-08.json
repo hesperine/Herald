@@ -1,0 +1,30 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-cc09a3ed21472f2a-58c7361b",
+      "campaign_title": "崩坏：星穹铁道 4.8版本「来自胶卷的旅客」前瞻特别节目联动特别内容",
+      "detail_url": "event.html?id=campaign-cc09a3ed21472f2a-58c7361b",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动：详情待公布"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方预告《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月11日19:30播出，节目含联动特别内容及来自另一片银河的讯息；同时开启转发抽奖，抽10份星轨通票*10。",
+          "url": "https://www.miyoushe.com/sr/article/80095011"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-08"
+}

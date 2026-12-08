@@ -496,6 +496,48 @@
       "sha256": "b7edd5a49286bce292aa00841eea245a135a135707b3913bdbaa8a13a385db16",
       "size_bytes": 3984134,
       "source_url": "https://upload-bbs.miyoushe.com/upload/2026/11/10/288909600/a87b7f88049fcbc9beb9d41d54794a01_8717321300774648509.png"
+    },
+    {
+      "asset_path": "assets/media/485e8e2aa840d0dba89419491d8423386282cda29b7a5a20f07c4aac975861be.png",
+      "content_type": "image/png",
+      "sha256": "485e8e2aa840d0dba89419491d8423386282cda29b7a5a20f07c4aac975861be",
+      "size_bytes": 40904,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/335fb5dd1e95affa6a03fd40b76891a1_2149467989329954598.png"
+    },
+    {
+      "asset_path": "assets/media/b53754e790f5d18f970fcea02ca85939751366d1fdc9606065c48c1480f18be4.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "b53754e790f5d18f970fcea02ca85939751366d1fdc9606065c48c1480f18be4",
+      "size_bytes": 1810857,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/6e62a9cc29cf90db3cae00c5025bcb6c_4457706033068029375.jpg"
+    },
+    {
+      "asset_path": "assets/media/39bd83940fdfac2b5d6fadd0e782923d2aab73d6b7a5a03b46250933060fff47.png",
+      "content_type": "image/png",
+      "sha256": "39bd83940fdfac2b5d6fadd0e782923d2aab73d6b7a5a03b46250933060fff47",
+      "size_bytes": 43104,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/bf02b19e7b926ad377bed9b55d2c0521_6472065798957967783.png"
+    },
+    {
+      "asset_path": "assets/media/d73e7a11f81dd715062c4bb56c8a823a149d986f2f8ebdaad4d890a400b5085f.png",
+      "content_type": "image/png",
+      "sha256": "d73e7a11f81dd715062c4bb56c8a823a149d986f2f8ebdaad4d890a400b5085f",
+      "size_bytes": 38867,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/c124b43ea1d3cc8e9604767622383f40_2497573124886988330.png"
+    },
+    {
+      "asset_path": "assets/media/ca1afbfdbc03ff8f429fcddbed866afff32ca3a53fe363773dfdc701b20096ee.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "ca1afbfdbc03ff8f429fcddbed866afff32ca3a53fe363773dfdc701b20096ee",
+      "size_bytes": 5761,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/c4e0ad3ac5194cf835bb2e2e7f224246_553121894825084092.jpeg"
+    },
+    {
+      "asset_path": "assets/media/a7a84c96d2ee056e941e3f57cd18a0f8c3bcd77b556bbb87d6182769a8ec684e.png",
+      "content_type": "image/png",
+      "sha256": "a7a84c96d2ee056e941e3f57cd18a0f8c3bcd77b556bbb87d6182769a8ec684e",
+      "size_bytes": 40244,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/cf804ef4be9256c48f6b768a903b9f9d_1847008725203992469.png"
     }
   ]
 }

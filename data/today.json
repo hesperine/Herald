@@ -1,4 +1,57 @@
 {
-  "cards": [],
-  "date": "2026-12-07"
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-cc09a3ed21472f2a-58c7361b",
+      "campaign_notice": true,
+      "campaign_title": "崩坏：星穹铁道 4.8版本「来自胶卷的旅客」前瞻特别节目联动特别内容",
+      "detail_campaign_id": "campaign-cc09a3ed21472f2a-58c7361b",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动：详情待公布"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "288909600",
+          "account_name": "崩坏星穹铁道",
+          "canonical_content_id": "80095011",
+          "content_hash": "a99d509e62288b3386caf9f8843840844f139fc852fd7d9300817ba8fecb8ac8",
+          "excerpt": "【转发抽奖】4.8版本「来自胶卷的旅客」前瞻特别节目预告\n《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月11日19:30正式播出。\n\n「终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来…」\n\n本次节目包含联动特别内容及来自另一片银河的讯息，别忘了跟帕姆一起来看帕~\n\n2026年12月7日 - 2026年12月11日 18:00\n\n活动期间转发本帖，即可参与活动抽奖\n*开拓者可以更新米游社App至最新版本并点击主帖右下角的【转发】按钮进行转发。\n\n10份「星轨通票*10」\n活动结束时，系统将随机抽取10名开拓者送出「星轨通票*10」，并自动转发原帖@前三名中奖的开拓者。 \n\n1、活动结束时，系统将会结算中奖结果，并自动转发原帖@前三名中奖的开拓者； \n2、开奖后，账号 会在10个工作日内通过米游社私信的方式向中奖的开拓者发放奖励兑换码，请开拓者关注！\n3、本活动为米游社官方活动，与应用分发平台无关（如：App Store等）。",
+          "first_seen_at": "2026-12-08T02:48:04.230147Z",
+          "id": "miyoushe-80095011",
+          "is_official": true,
+          "kind": "miyoushe",
+          "media_hashes": [
+            "47b9ace104f9467f9fda3f07cda9c5f731a1225089c755b64502df247d33f9bd",
+            "7777c4a2ac6fc55ecfbcb1282425b21c8b2246f9d0143b35ac64e7d43ee766e8",
+            "39e3b40e69dbce49e622415a85224ef8d91bcc59168a526c97ad7be58ca98848",
+            "e5c098af81da106ef084bac177073270821fa9358045ed33cea25244f98471d3",
+            "8d6b4d5e9453e77eed764e3c327e210c3615e2a3ffa60b31975001dc695f4254",
+            "5ac06bf3fa36eedb8639464061c38f11b01c45816729aa3e1a65670c271569d0"
+          ],
+          "media_urls": [
+            "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/6e62a9cc29cf90db3cae00c5025bcb6c_4457706033068029375.jpg",
+            "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/bf02b19e7b926ad377bed9b55d2c0521_6472065798957967783.png",
+            "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/335fb5dd1e95affa6a03fd40b76891a1_2149467989329954598.png",
+            "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/c4e0ad3ac5194cf835bb2e2e7f224246_553121894825084092.jpeg",
+            "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/c124b43ea1d3cc8e9604767622383f40_2497573124886988330.png",
+            "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/cf804ef4be9256c48f6b768a903b9f9d_1847008725203992469.png"
+          ],
+          "published_at": "2026-12-07T10:00:12Z",
+          "summary": "官方预告《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月11日19:30播出，节目含联动特别内容及来自另一片银河的讯息；同时开启转发抽奖，抽10份星轨通票*10。",
+          "updated_at": null,
+          "url": "https://www.miyoushe.com/sr/article/80095011"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-08"
 }
