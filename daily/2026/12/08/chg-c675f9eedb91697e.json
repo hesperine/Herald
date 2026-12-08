@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-cc09a3ed21472f2a-58c7361b",
+  "detected_at": "2026-12-08T02:48:04.230147Z",
+  "field_paths": [],
+  "id": "chg-c675f9eedb91697e",
+  "kind": "new_campaign",
+  "published_at": "2026-12-07T10:00:12Z",
+  "semantic_key": "campaign-cc09a3ed21472f2a-58c7361b:new-campaign",
+  "source_ids": [
+    "miyoushe-80095011"
+  ],
+  "summary": "新增联动：崩坏：星穹铁道 4.8版本「来自胶卷的旅客」前瞻特别节目联动特别内容"
+}

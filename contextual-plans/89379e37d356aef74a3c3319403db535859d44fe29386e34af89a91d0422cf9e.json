@@ -1,0 +1,18 @@
+{
+  "completed": {
+    "0": "campaign-cc09a3ed21472f2a-58c7361b"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "miyoushe-80095011"
+        ],
+        "partner": null,
+        "phrase": "崩坏：星穹铁道 4.8版本前瞻特别节目联动特别内容"
+      }
+    ],
+    "unconfirmed": []
+  }
+}
