@@ -1,0 +1,35 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80117517",
+  "media_hashes": [
+    "b5db0d3b17a803d5c0868b275f4c60dccea27f6b5fe55819409f8c67b1b9ad8d",
+    "c205d4a78fab84009ecf2723739bb1b3a8f08c6afd12cab6360360a121751c81",
+    "42b9991556fa4bb5b2b4c79e97bbcee18e7db08ad4806481886965b647c11098",
+    "3a6770195c9af6b414c67736a173068add1ef0712a30039e49755e488a39db2a"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/07/75276539/f40df2efb06f18a80e614a858bbb6831_3332195453855229876.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/07/75276539/c7162a777348228a9f531fc274853f0e_6745921187270396565.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/07/75276539/c3cecbd03f80f2678743e7426edf1f48_7720201870822656786.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/07/75276539/4a530608dba26562e29124d6ab98ce2e_3322294547482518719.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "75276539",
+    "account_name": "原神",
+    "canonical_content_id": "80117517",
+    "content_hash": "be1028f7f64bc585a9fa98d08cfd11f0f932f24f82cdd3154523b46e0d3da561",
+    "excerpt": "7.3版本「她所眷爱的世界」全新圣遗物说明\n旅行者好！今天将为大家介绍7.3版本中的全新圣遗物套装，一起来看看吧~",
+    "first_seen_at": "2026-12-08T23:55:41.976599Z",
+    "id": "miyoushe-80117517",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-08T10:00:13Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/ys/article/80117517"
+  },
+  "text": "7.3版本「她所眷爱的世界」全新圣遗物说明\n旅行者好！今天将为大家介绍7.3版本中的全新圣遗物套装，一起来看看吧~"
+}
