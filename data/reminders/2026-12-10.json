@@ -1,0 +1,30 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+      "campaign_title": "《明日方舟：终末地》×电影《流浪地球3》联动",
+      "detail_url": "event.html?id=campaign-075ac607bd101aa6-153c6351",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动：详情待公布"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "《明日方舟：终末地》宣布携手电影《流浪地球3》，将带来活动玩法、场景与联动装饰物品等内容，未公布具体时间或参与方式。",
+          "url": "https://www.skland.com/article?id=6551141"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-10"
+}

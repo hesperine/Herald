@@ -2,6 +2,16 @@
   "campaigns": [
     {
       "activities": [],
+      "id": "campaign-075ac607bd101aa6-153c6351",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "电影《流浪地球3》",
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》×电影《流浪地球3》联动",
+      "updated_at": "2026-12-10T03:57:00.394615+00:00"
+    },
+    {
+      "activities": [],
       "id": "campaign-cc09a3ed21472f2a-58c7361b",
       "ip_name": "崩坏：星穹铁道",
       "ip_slug": "honkai-star-rail",
@@ -1426,5 +1436,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-09T12:03:39.435474+08:00"
+  "generated_at": "2026-12-10T11:58:47.577625+08:00"
 }

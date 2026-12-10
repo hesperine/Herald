@@ -1,0 +1,69 @@
+{
+  "activities": [],
+  "activity_redirects": {},
+  "announced_at": "2026-12-09T03:05:41Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "partner": {
+      "content_hash": "210a7360874d14f55aa947a6972594dce50fc450842c5a339c639474c0f21702",
+      "observation_id": "skland-6551141",
+      "published_at": "2026-12-09T03:05:41Z",
+      "quote": "《明日方舟：终末地》很荣幸携手电影《流浪地球3》",
+      "source_id": "skland-6551141"
+    },
+    "title": {
+      "content_hash": "210a7360874d14f55aa947a6972594dce50fc450842c5a339c639474c0f21702",
+      "observation_id": "skland-6551141",
+      "published_at": "2026-12-09T03:05:41Z",
+      "quote": "《明日方舟：终末地》很荣幸携手电影《流浪地球3》",
+      "source_id": "skland-6551141"
+    }
+  },
+  "first_seen_at": "2026-12-10T03:57:00.394615Z",
+  "id": "campaign-075ac607bd101aa6-153c6351",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "media": [
+    {
+      "account_name": "明日方舟终末地",
+      "asset_path": "assets/media/f25ce33a72ea2c0746655c4fb8e01685d0b0e790c573f91da341dad97484d641.webp",
+      "content_type": "image/webp",
+      "sha256": "f25ce33a72ea2c0746655c4fb8e01685d0b0e790c573f91da341dad97484d641",
+      "size_bytes": 1931706,
+      "source_id": "skland-6551141",
+      "source_media_hash": "38342789544bf29b52a5a98d4b906ad87e498747b56556dda5443d62d898e878",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261209/113/6b18c6b46027bfca88010f6e_004865de.webp"
+    }
+  ],
+  "partner": "电影《流浪地球3》",
+  "reachability": {},
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6551141",
+      "content_hash": "210a7360874d14f55aa947a6972594dce50fc450842c5a339c639474c0f21702",
+      "excerpt": "《明日方舟：终末地》很荣幸携手电影《流浪地球3》\n《明日方舟：终末地》很荣幸携手电影《流浪地球3》，将为大家带来活动玩法、场景与联动装饰物品等内容，敬请期待。",
+      "first_seen_at": "2026-12-10T03:57:00.394615Z",
+      "id": "skland-6551141",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "38342789544bf29b52a5a98d4b906ad87e498747b56556dda5443d62d898e878"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261209/113/6b18c6b46027bfca88010f6e_004865de.webp"
+      ],
+      "published_at": "2026-12-09T03:05:41Z",
+      "summary": "《明日方舟：终末地》宣布携手电影《流浪地球3》，将带来活动玩法、场景与联动装饰物品等内容，未公布具体时间或参与方式。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6551141"
+    }
+  ],
+  "status": "details_pending",
+  "title": "《明日方舟：终末地》×电影《流浪地球3》联动",
+  "updated_at": "2026-12-10T03:57:00.394615Z"
+}
