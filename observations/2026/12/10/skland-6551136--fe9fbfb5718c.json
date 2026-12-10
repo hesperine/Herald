@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6551136",
+  "media_hashes": [
+    "ddb81d778cfd18b29a3d1de9cf826840b83641d0986fdf085c2d5f9ce6733ba4"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261209/113/6b18c4333c2c829a6d16d64c_0095c241.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6551136",
+    "content_hash": "fe9fbfb5718cdb0177bfe5da5ebbee0442fe83327fb1ac87d6648ac353920ec3",
+    "excerpt": "已感知数据接触……正在创建频道……\n已感知数据接触……正在创建频道……\n频道Talos-Ⅱ建立完成……进行调试……调试完成……开始通信。",
+    "first_seen_at": "2026-12-10T03:57:00.394615Z",
+    "id": "skland-6551136",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-09T03:00:06Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6551136"
+  },
+  "text": "已感知数据接触……正在创建频道……\n已感知数据接触……正在创建频道……\n频道Talos-Ⅱ建立完成……进行调试……调试完成……开始通信。"
+}

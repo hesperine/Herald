@@ -1,0 +1,18 @@
+{
+  "completed": {
+    "0": "campaign-075ac607bd101aa6-153c6351"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6551141"
+        ],
+        "partner": "电影《流浪地球3》",
+        "phrase": "《明日方舟：终末地》×电影《流浪地球3》联动"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+  "campaign_ids": [
+    "campaign-075ac607bd101aa6-153c6351"
+  ],
+  "detected_at": "2026-12-10T03:57:00.394615Z",
+  "facts": {},
+  "id": "candidate-e510bb6f8032c5be585b4bb5",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "public_text": "《明日方舟：终末地》很荣幸携手电影《流浪地球3》\n《明日方舟：终末地》很荣幸携手电影《流浪地球3》，将为大家带来活动玩法、场景与联动装饰物品等内容，敬请期待。",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6551141",
+      "content_hash": "210a7360874d14f55aa947a6972594dce50fc450842c5a339c639474c0f21702",
+      "excerpt": "《明日方舟：终末地》很荣幸携手电影《流浪地球3》\n《明日方舟：终末地》很荣幸携手电影《流浪地球3》，将为大家带来活动玩法、场景与联动装饰物品等内容，敬请期待。",
+      "first_seen_at": "2026-12-10T03:57:00.394615Z",
+      "id": "skland-6551141",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-09T03:05:41Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6551141"
+    }
+  ],
+  "status": "structured"
+}

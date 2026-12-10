@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+  "detected_at": "2026-12-10T03:57:00.394615Z",
+  "field_paths": [],
+  "id": "chg-1aa6cf9b2d0e8907",
+  "kind": "new_campaign",
+  "published_at": "2026-12-09T03:05:41Z",
+  "semantic_key": "campaign-075ac607bd101aa6-153c6351:new-campaign",
+  "source_ids": [
+    "skland-6551141"
+  ],
+  "summary": "新增联动：《明日方舟：终末地》×电影《流浪地球3》联动"
+}
