@@ -26,10 +26,10 @@
   "media": [
     {
       "account_name": "崩坏星穹铁道",
-      "asset_path": null,
-      "content_type": null,
-      "sha256": null,
-      "size_bytes": null,
+      "asset_path": "assets/media/9fc10787d6dbee90d21dd944f76518d6920360dfa2c9736c156975e7239fbb81.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "9fc10787d6dbee90d21dd944f76518d6920360dfa2c9736c156975e7239fbb81",
+      "size_bytes": 2690931,
       "source_id": "miyoushe-80173084",
       "source_media_hash": "56ec6a99f826853cd9fc627d60ba46d107e32714cf1b27ba070becbdf9fe4d64",
       "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/11/288909600/b2d151a59bd89dc9ef4730d5aace568a_2448933068092356013.jpg"

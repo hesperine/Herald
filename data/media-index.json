@@ -545,6 +545,13 @@
       "sha256": "a7a84c96d2ee056e941e3f57cd18a0f8c3bcd77b556bbb87d6182769a8ec684e",
       "size_bytes": 40244,
       "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/07/288909600/cf804ef4be9256c48f6b768a903b9f9d_1847008725203992469.png"
+    },
+    {
+      "asset_path": "assets/media/9fc10787d6dbee90d21dd944f76518d6920360dfa2c9736c156975e7239fbb81.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "9fc10787d6dbee90d21dd944f76518d6920360dfa2c9736c156975e7239fbb81",
+      "size_bytes": 2690931,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/11/288909600/b2d151a59bd89dc9ef4730d5aace568a_2448933068092356013.jpg"
     }
   ]
 }
