@@ -1,0 +1,16 @@
+{
+  "campaigns_created": 1,
+  "campaigns_updated": 0,
+  "duplicates": 2,
+  "emails_sent": 1,
+  "finished_at": "2026-12-11T06:28:50.539406Z",
+  "jobs_created": 1,
+  "notifications_sent": 1,
+  "observations": 9,
+  "started_at": "2026-12-11T06:25:12.677485Z",
+  "warnings": [
+    "official source fetch failed: website-genshin-impact-official",
+    "official source fetch failed: website-honkai-star-rail-official",
+    "1 public image(s) could not be cached"
+  ]
+}

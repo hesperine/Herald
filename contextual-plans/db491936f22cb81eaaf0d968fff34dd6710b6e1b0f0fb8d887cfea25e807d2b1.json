@@ -1,0 +1,18 @@
+{
+  "completed": {
+    "0": "campaign-253df7b84b51b79b-db7b5f9e"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "miyoushe-80173084"
+        ],
+        "partner": "FINAL FANTASY VII Remake Series",
+        "phrase": "崩坏：星穹铁道 × FINAL FANTASY VII Remake Series"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

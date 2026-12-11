@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6555195",
+  "media_hashes": [
+    "ef19c9cf097073a8c32dcdfa14d782777265860a3542acb6a40f4e17f648d79b"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261211/113/6b1b61cbaefd8b4314e38078_0095c241.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6555195",
+    "content_hash": "4e06bf2ab924412b181019dfb84464685953bee5cbb7db51dee80fb0c738905a",
+    "excerpt": "《明日方舟：终末地》TGA2026宣传PV\n欢迎回到罗德岛，管理员。\n----------------\n《明日方舟：终末地》2.0全新篇章即将开启\n前往下载：http://endfield.hypergryph.com/",
+    "first_seen_at": "2026-12-11T06:25:12.677485Z",
+    "id": "skland-6555195",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-11T02:37:00Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6555195"
+  },
+  "text": "《明日方舟：终末地》TGA2026宣传PV\n欢迎回到罗德岛，管理员。\n----------------\n《明日方舟：终末地》2.0全新篇章即将开启\n前往下载：http://endfield.hypergryph.com/"
+}

@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-253df7b84b51b79b-db7b5f9e",
+  "detected_at": "2026-12-11T06:25:12.677485Z",
+  "field_paths": [],
+  "id": "chg-ae5eac4c8c469041",
+  "kind": "new_campaign",
+  "published_at": "2026-12-11T03:45:49Z",
+  "semantic_key": "campaign-253df7b84b51b79b-db7b5f9e:new-campaign",
+  "source_ids": [
+    "miyoushe-80173084"
+  ],
+  "summary": "新增联动：《崩坏：星穹铁道》×《FINAL FANTASY VII Remake Series》联动"
+}
