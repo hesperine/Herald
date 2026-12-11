@@ -1,0 +1,30 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-253df7b84b51b79b-db7b5f9e",
+      "campaign_title": "《崩坏：星穹铁道》×《FINAL FANTASY VII Remake Series》联动",
+      "detail_url": "event.html?id=campaign-253df7b84b51b79b-db7b5f9e",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动：详情待公布"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方发布《崩坏：星穹铁道》与《FINAL FANTASY VII Remake Series》联动预告，宣布联动将于2027年夏季上线。",
+          "url": "https://www.miyoushe.com/sr/article/80173084"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-11"
+}
