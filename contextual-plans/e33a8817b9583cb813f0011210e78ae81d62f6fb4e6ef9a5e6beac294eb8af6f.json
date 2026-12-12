@@ -1,0 +1,32 @@
+{
+  "completed": {
+    "0": "campaign-49baa02716d8261f-8d5fdb43",
+    "1": "campaign-088817ae96bf8f7f-afce333c"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "miyoushe-80182089"
+        ],
+        "partner": "加多宝",
+        "phrase": "崩坏：星穹铁道 × 加多宝联名"
+      },
+      {
+        "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+        "observation_ids": [
+          "miyoushe-80182214"
+        ],
+        "partner": "绝区零",
+        "phrase": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览"
+      }
+    ],
+    "unconfirmed": [
+      {
+        "observation_id": "website-honkai-star-rail-official-168290",
+        "reason": "内容为4.8版本游戏内商店时装、礼盒与协议商店上新，属普通版本更新与游戏内售卖，未涉及IP联动或线下活动。"
+      }
+    ]
+  }
+}

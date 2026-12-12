@@ -1,0 +1,47 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80181985",
+  "media_hashes": [
+    "b4cb12facb32a051f6bae4077a9ba61f51273c2ad8784838e7ec89a2ad1ed6e0",
+    "9b008f350c1f2b773d3b8d775dbe88fcc2d61568fc125de3641705d1cf01914b",
+    "b8c56c42a46eb6d667f094260f820b9f6e17b19e993b2fcdaccd49b3b144448a",
+    "e49f6984d1aaf1ccb216d594b7e7bdec229a6dc3441b0f5d66afd204b1713181",
+    "ccb81a15f8ddc06b40129126fcced5555163225e524281c181dbba5221dc9f95",
+    "37c013cd0a4f2a21d3a003a401489345def2308064735e4188379a3deadb9a79",
+    "510b16b876a41f7f87860d4b1d2f370d9adf6488b0f362f74d790b62e585c5b7",
+    "729a187fcc081eb7f4933e79fbb6b04ae3dc5d1f9d89bd8bdc5d1233410b0fd0",
+    "45f40095ab2af33c78aeeabc4d6019f2a24d52e7492321466e802ce54d58ca8a",
+    "3bfa1a7e073192512376be9fdcf52aa933915053577a50f7f518d6bed3a56e7b"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/64a516717204d1f2edbd4f1913ea55b3_7201597883127053748.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/472c377375dfd46ae8948d261649b3b3_396659502356967011.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/24d8f0d7b4d9aa62eff8e223690ca046_7403213561982481231.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/2af187aeb40d2c5715d2e374882368c7_6013458057581330461.gif",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/fdbf4d8eef1c8c6baf097568daed5ebc_8769014036350274304.gif",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/6087a31366ec4d6c5e8903148b2252e3_1213978807868565761.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/c6e12444c06dc71a1d9f28367d68fc1d_2827478106844339395.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/b288662cd8bc23742637f2e9d48d1791_2676422606957639541.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/8b4f0c65caf6e63a14f8d8605b7b83dd_2763282230521344545.gif",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/ca52b0fbae49316c8bc8a939218e2a11_4701705999647662185.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80181985",
+    "content_hash": "ffd30fd62607cf4a415d8ee9c06086d25e2e3acd644a6d9a442cfbd176f74328",
+    "excerpt": "商店上新  | V4.8 来自胶卷的旅客\n4.8版本中，游戏内商店将会上架「爻光」全新时装「时若浮光」！全新组合礼盒「邦邦来袭」与开拓穿搭背部「偶像能量」也将上架！",
+    "first_seen_at": "2026-12-12T06:23:23.571467Z",
+    "id": "miyoushe-80181985",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-11T11:50:10Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80181985"
+  },
+  "text": "商店上新  | V4.8 来自胶卷的旅客\n4.8版本中，游戏内商店将会上架「爻光」全新时装「时若浮光」！全新组合礼盒「邦邦来袭」与开拓穿搭背部「偶像能量」也将上架！"
+}

@@ -1,0 +1,21 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-a314c0a33822584c633f45bd"
+  ],
+  "due_date": "2026-12-12",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "campaign:状态": "active"
+  },
+  "id": "notice-69b7a9890040a834596761ed",
+  "kind": "announcement",
+  "semantic_key": "notice-69b7a9890040a834596761ed",
+  "summary": "新联动：详情待公布"
+}

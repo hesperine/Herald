@@ -1,0 +1,17 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": null,
+  "campaign_notice": false,
+  "candidate_id": "candidate-7237c81b3c24ec8f63ff1a76",
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2026-12-12",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {},
+  "id": "candidate-7237c81b3c24ec8f63ff1a76",
+  "kind": "announcement",
+  "semantic_key": "candidate-7237c81b3c24ec8f63ff1a76",
+  "summary": "发现联动相关信息（待解析，请以原帖为准）"
+}

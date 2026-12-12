@@ -1,0 +1,12 @@
+{
+  "activity_id": "activity-5dffa71f92857044",
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "detected_at": "2026-12-12T06:23:23.571467Z",
+  "field_paths": [],
+  "id": "chg-2390f31eff99cf98",
+  "kind": "new_activity",
+  "published_at": "2026-09-20T12:20:08Z",
+  "semantic_key": "campaign-088817ae96bf8f7f-afce333c:new-activity-activity-5dffa71f92857044",
+  "source_ids": [],
+  "summary": "新增活动：「萌物大乱斗」线下展览"
+}

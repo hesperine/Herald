@@ -1,0 +1,16 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "detected_at": "2026-12-12T06:23:23.571467Z",
+  "field_paths": [
+    "title"
+  ],
+  "id": "chg-d2566f054d32c0dc",
+  "kind": "field_updated",
+  "published_at": "2026-09-20T12:20:08Z",
+  "semantic_key": "campaign-088817ae96bf8f7f-afce333c:revision-2-title",
+  "source_ids": [
+    "miyoushe-80182214"
+  ],
+  "summary": "更新：title"
+}

@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-5dffa71f92857044--start",
+  "activity_id": "activity-5dffa71f92857044",
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2026-12-17",
+  "expected_at": "2026-12-18T00:00:00+08:00",
+  "expected_date": "2026-12-18",
+  "facts": {},
+  "id": "job-865327408e93d776f3fc",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-5dffa71f92857044:activity-5dffa71f92857044--start:day_before:2026-12-18T00:00:00+08:00",
+  "summary": "明天开始：「萌物大乱斗」线下展览开始"
+}

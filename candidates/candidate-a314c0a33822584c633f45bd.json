@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
+  "campaign_ids": [
+    "campaign-49baa02716d8261f-8d5fdb43"
+  ],
+  "detected_at": "2026-12-12T06:23:23.571467Z",
+  "facts": {},
+  "id": "candidate-a314c0a33822584c633f45bd",
+  "ip_name": "崩坏：星穹铁道",
+  "ip_slug": "honkai-star-rail",
+  "public_text": "《崩坏：星穹铁道》× 加多宝联名即将上线！\n亲爱的开拓者，《崩坏：星穹铁道》× 加多宝联名将于1月13日上线！\n和虚照、砂金一起，把好运带回家~",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "288909600",
+      "account_name": "崩坏星穹铁道",
+      "canonical_content_id": "80182089",
+      "content_hash": "e66a8057e4f059d32c44f40d831fac9ff83dbcd39de6eb0ef5a49d3d45787bb8",
+      "excerpt": "《崩坏：星穹铁道》× 加多宝联名即将上线！\n亲爱的开拓者，《崩坏：星穹铁道》× 加多宝联名将于1月13日上线！\n和虚照、砂金一起，把好运带回家~",
+      "first_seen_at": "2026-12-12T06:23:23.571467Z",
+      "id": "miyoushe-80182089",
+      "is_official": true,
+      "kind": "miyoushe",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-11T11:55:09Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.miyoushe.com/sr/article/80182089"
+    }
+  ],
+  "status": "structured"
+}

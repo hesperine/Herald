@@ -1,0 +1,31 @@
+{
+  "extracted_media_text": [],
+  "id": "website-honkai-star-rail-official-168289",
+  "media_hashes": [
+    "f5165bf228766e1b7885b8f7cc03cd56c1c00a878f3d0788f225d637c4fba04d"
+  ],
+  "media_urls": [
+    "https://fastcdn.mihoyo.com/content-v2/hkrpg/168289/c4f9c41a456b501c3d91db8bddeb3d7c_5541520412536561919.jpg"
+  ],
+  "outbound_urls": [
+    "https://act.mihoyo.com/puzzle/hkrpg/e20261204version_958882571e/index.html?game_biz=hkrpg_cn&mhy_presentation_style=fullscreen&mhy_landscape=true&mhy_hide_status_bar=true&mode=fullscreen&win_mode=fullscreen&utm_source=mkt&utm_medium=gw"
+  ],
+  "source": {
+    "account_id": "honkai-star-rail-official",
+    "account_name": "崩坏：星穹铁道官方公告",
+    "canonical_content_id": "168289",
+    "content_hash": "6a665fc6d80cf7f8841d35dee2b953f8231e48349d547fa0fb9d3320bc74fbda",
+    "excerpt": "4.8版本「来自胶卷的旅客」专题展示页现已上线\n亲爱的开拓者，4.8版本「来自胶卷的旅客」专题展示页现已上线，一起看看新版本都有哪些内容吧！\n>>>点击前往<<<\n终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来……",
+    "first_seen_at": "2026-12-12T06:23:23.571467Z",
+    "id": "website-honkai-star-rail-official-168289",
+    "is_official": true,
+    "kind": "website",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-11T20:25:00+08:00",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://sr.mihoyo.com/news/168289"
+  },
+  "text": "4.8版本「来自胶卷的旅客」专题展示页现已上线\n亲爱的开拓者，4.8版本「来自胶卷的旅客」专题展示页现已上线，一起看看新版本都有哪些内容吧！\n>>>点击前往<<<\n终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来……"
+}

@@ -1,0 +1,56 @@
+{
+  "activities": [],
+  "activity_redirects": {},
+  "announced_at": "2026-12-11T11:55:09Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "partner": {
+      "content_hash": "e66a8057e4f059d32c44f40d831fac9ff83dbcd39de6eb0ef5a49d3d45787bb8",
+      "observation_id": "miyoushe-80182089",
+      "published_at": "2026-12-11T11:55:09Z",
+      "quote": "《崩坏：星穹铁道》× 加多宝联名将于1月13日上线！",
+      "source_id": "miyoushe-80182089"
+    },
+    "title": {
+      "content_hash": "e66a8057e4f059d32c44f40d831fac9ff83dbcd39de6eb0ef5a49d3d45787bb8",
+      "observation_id": "miyoushe-80182089",
+      "published_at": "2026-12-11T11:55:09Z",
+      "quote": "《崩坏：星穹铁道》× 加多宝联名即将上线！",
+      "source_id": "miyoushe-80182089"
+    }
+  },
+  "first_seen_at": "2026-12-12T06:23:23.571467Z",
+  "id": "campaign-49baa02716d8261f-8d5fdb43",
+  "ip_name": "崩坏：星穹铁道",
+  "ip_slug": "honkai-star-rail",
+  "partner": "加多宝",
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "288909600",
+      "account_name": "崩坏星穹铁道",
+      "canonical_content_id": "80182089",
+      "content_hash": "e66a8057e4f059d32c44f40d831fac9ff83dbcd39de6eb0ef5a49d3d45787bb8",
+      "excerpt": "《崩坏：星穹铁道》× 加多宝联名即将上线！\n亲爱的开拓者，《崩坏：星穹铁道》× 加多宝联名将于1月13日上线！\n和虚照、砂金一起，把好运带回家~",
+      "first_seen_at": "2026-12-12T06:23:23.571467Z",
+      "id": "miyoushe-80182089",
+      "is_official": true,
+      "kind": "miyoushe",
+      "media_hashes": [
+        "1d1aef1f8de9a41489ef9e399b901e9adc39874020acccba7b99913df43193c3"
+      ],
+      "media_urls": [
+        "https://upload-bbs.miyoushe.com/upload/2026/12/11/288909600/660c49ab4dd445e936c326fb6cb1eedd_4329498839366438808.png"
+      ],
+      "published_at": "2026-12-11T11:55:09Z",
+      "summary": "官方宣布《崩坏：星穹铁道》×加多宝联名将于1月13日上线，虚照、砂金参与，把好运带回家。",
+      "updated_at": null,
+      "url": "https://www.miyoushe.com/sr/article/80182089"
+    }
+  ],
+  "status": "details_pending",
+  "title": "《崩坏：星穹铁道》× 加多宝联名",
+  "updated_at": "2026-12-12T06:23:23.571467Z"
+}

@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
+  "detected_at": "2026-12-12T06:23:23.571467Z",
+  "field_paths": [],
+  "id": "chg-0660bf797ba0781b",
+  "kind": "new_campaign",
+  "published_at": "2026-12-11T11:55:09Z",
+  "semantic_key": "campaign-49baa02716d8261f-8d5fdb43:new-campaign",
+  "source_ids": [
+    "miyoushe-80182089"
+  ],
+  "summary": "新增联动：《崩坏：星穹铁道》× 加多宝联名"
+}

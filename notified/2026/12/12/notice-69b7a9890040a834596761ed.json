@@ -1,0 +1,16 @@
+{
+  "campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [
+    "candidate-a314c0a33822584c633f45bd"
+  ],
+  "delivery_day": "2026-12-12",
+  "facts": {
+    "campaign:状态": "active"
+  },
+  "job_id": "notice-69b7a9890040a834596761ed",
+  "public_text": "",
+  "semantic_key": "notice-69b7a9890040a834596761ed",
+  "sent_at": "2026-12-12T06:24:33.361152Z"
+}

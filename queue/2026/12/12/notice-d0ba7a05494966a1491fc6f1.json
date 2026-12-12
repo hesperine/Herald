@@ -1,0 +1,40 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-6bde414248dfa10f2f8daddb",
+    "candidate-d286985044d502e2ede9a4f7"
+  ],
+  "due_date": "2026-12-12",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "action-e2bfe765ddd12af1:事项": "现场活动周边预约",
+    "action-e2bfe765ddd12af1:已取消": "False",
+    "action-e2bfe765ddd12af1:已结束": "False",
+    "action-e2bfe765ddd12af1:数量限制": "限量",
+    "action-e2bfe765ddd12af1:规则": "现场活动周边通过预约形式限量发放，详情见图片。",
+    "action-e2bfe765ddd12af1:适用范围": "现场活动周边",
+    "action-e2bfe765ddd12af1:需预约": "True",
+    "activity-1cdafb1ec747fedf:开始日期": "2026-04-08",
+    "activity-1cdafb1ec747fedf:活动": "艾莲与耀嘉音版本上线",
+    "activity-1cdafb1ec747fedf:状态": "active",
+    "activity-5dffa71f92857044:地点:address": "徐汇区鑫耀·光环Live东区b1中庭",
+    "activity-5dffa71f92857044:地点:city": "上海市",
+    "activity-5dffa71f92857044:地点:name": "鑫耀·光环Live东区b1中庭",
+    "activity-5dffa71f92857044:开始日期": "2026-12-18",
+    "activity-5dffa71f92857044:截止日期": "2026-12-23",
+    "activity-5dffa71f92857044:活动": "「萌物大乱斗」线下展览",
+    "activity-5dffa71f92857044:状态": "active",
+    "activity-5dffa71f92857044:规则": "现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。",
+    "campaign:状态": "active"
+  },
+  "id": "notice-d0ba7a05494966a1491fc6f1",
+  "kind": "update",
+  "semantic_key": "notice-d0ba7a05494966a1491fc6f1",
+  "summary": "活动更新\n「萌物大乱斗」线下展览\n开始日期：2026-12-18\n截止日期：2026-12-23\n规则：现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。\n地点:city：上海市\n地点:name：鑫耀·光环Live东区b1中庭\n地点:address：徐汇区鑫耀·光环Live东区b1中庭\n「萌物大乱斗」线下展览 / 现场活动周边预约\n规则：现场活动周边通过预约形式限量发放，详情见图片。\n适用范围：现场活动周边\n数量限制：限量\n需预约：是"
+}
