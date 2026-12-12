@@ -3,10 +3,48 @@
     {
       "activity": null,
       "activity_id": null,
-      "campaign_id": "campaign-253df7b84b51b79b-db7b5f9e",
+      "campaign_id": "candidate-7237c81b3c24ec8f63ff1a76",
+      "campaign_notice": false,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "unconfirmed",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "原帖核查：内容为4.8版本游戏内商店时装、礼盒与协议商店上新，属普通版本更新与游戏内售卖，未涉及IP联动或线下活动。"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "honkai-star-rail-official",
+          "account_name": "崩坏：星穹铁道官方公告",
+          "canonical_content_id": "168290",
+          "content_hash": "842547c94be2d226016c4abb22d5fcf9c0e6552dd79d403ec63192749f04ac09",
+          "excerpt": "4.8版本商店上新\n亲爱的开拓者：4.8版本中，游戏内商店将会上架「爻光」的全新时装「时若浮光」！此外，全新组合礼盒「邦邦来袭」与开拓穿搭背部「偶像能量」也将特惠上架，购买组合礼盒可获得主题名片、聊天气泡等内容！\n▌爻光时装「时若浮光」特惠上架\n4.8版本更新后，时装「时若浮光」上架，限时售价古老梦华*1350。\n■特惠时间\n2026/12/23 4.8版本更新后 - 2027/02/01 03:59\n■时装说明\n●特惠活动期间，时装「时若浮光」限时售价古老梦华*1350，活动结束后恢复原价古老梦华*1680。\n●「时若浮光」仅限「爻光•欢愉」使用。\n●获得时装后可获得对应时装头像。\n●该时装仅限持有1件，无法重复获取。\n●更换「时若浮光」后，在探索、战斗时爻光将穿着对应时装。\n●无论是否更换时装，不会影响对应角色在剧情演出中的穿着。\n▌组合礼盒「邦邦来袭」特惠上架\n4.8版本更新后，组合礼盒「邦邦来袭」上架，购买即可获得名片「银河有邦布」、聊天气泡「鲨鱼出没」、头像「伊埃斯」「鲨牙布」「咔嚓仔」。\n■特惠价格\n980星琼\n■特惠时间\n2026/12/23 4.8版本更新后 - 202",
+          "first_seen_at": "2026-12-12T06:23:23.571467Z",
+          "id": "website-honkai-star-rail-official-168290",
+          "is_official": true,
+          "kind": "website",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-11T19:50:00+08:00",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://sr.mihoyo.com/news/168290"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
       "campaign_notice": true,
-      "campaign_title": "《崩坏：星穹铁道》×《FINAL FANTASY VII Remake Series》联动",
-      "detail_campaign_id": "campaign-253df7b84b51b79b-db7b5f9e",
+      "campaign_title": "《崩坏：星穹铁道》× 加多宝联名",
+      "detail_campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
       "extraction_status": null,
       "ip_name": "崩坏：星穹铁道",
       "reasons": [
@@ -22,26 +60,91 @@
         {
           "account_id": "288909600",
           "account_name": "崩坏星穹铁道",
-          "canonical_content_id": "80173084",
-          "content_hash": "49ba2708d268d733114a8c21bc54dd56a6be979e835eeda87ef412390ef4d51e",
-          "excerpt": "《崩坏：星穹铁道》×《FFVIIR Series》联动预告\n亲爱的开拓者，《崩坏：星穹铁道》× 《FINAL FANTASY VII Remake Series》 联动将于2027年夏季上线，敬请期待！",
-          "first_seen_at": "2026-12-11T06:25:12.677485Z",
-          "id": "miyoushe-80173084",
+          "canonical_content_id": "80182089",
+          "content_hash": "e66a8057e4f059d32c44f40d831fac9ff83dbcd39de6eb0ef5a49d3d45787bb8",
+          "excerpt": "《崩坏：星穹铁道》× 加多宝联名即将上线！\n亲爱的开拓者，《崩坏：星穹铁道》× 加多宝联名将于1月13日上线！\n和虚照、砂金一起，把好运带回家~",
+          "first_seen_at": "2026-12-12T06:23:23.571467Z",
+          "id": "miyoushe-80182089",
           "is_official": true,
           "kind": "miyoushe",
           "media_hashes": [
-            "56ec6a99f826853cd9fc627d60ba46d107e32714cf1b27ba070becbdf9fe4d64"
+            "1d1aef1f8de9a41489ef9e399b901e9adc39874020acccba7b99913df43193c3"
           ],
           "media_urls": [
-            "https://upload-bbs.miyoushe.com/upload/2026/12/11/288909600/b2d151a59bd89dc9ef4730d5aace568a_2448933068092356013.jpg"
+            "https://upload-bbs.miyoushe.com/upload/2026/12/11/288909600/660c49ab4dd445e936c326fb6cb1eedd_4329498839366438808.png"
           ],
-          "published_at": "2026-12-11T03:45:49Z",
-          "summary": "官方发布《崩坏：星穹铁道》与《FINAL FANTASY VII Remake Series》联动预告，宣布联动将于2027年夏季上线。",
+          "published_at": "2026-12-11T11:55:09Z",
+          "summary": "官方宣布《崩坏：星穹铁道》×加多宝联名将于1月13日上线，虚照、砂金参与，把好运带回家。",
           "updated_at": null,
-          "url": "https://www.miyoushe.com/sr/article/80173084"
+          "url": "https://www.miyoushe.com/sr/article/80182089"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_notice": true,
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "detail_campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "update",
+          "summary": "活动更新\n「萌物大乱斗」线下展览\n开始日期：2026-12-18\n截止日期：2026-12-23\n规则：现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。\n地点:city：上海市\n地点:name：鑫耀·光环Live东区b1中庭\n地点:address：徐汇区鑫耀·光环Live东区b1中庭\n「萌物大乱斗」线下展览 / 现场活动周边预约\n规则：现场活动周边通过预约形式限量发放，详情见图片。\n适用范围：现场活动周边\n数量限制：限量\n需预约：是"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "288909600",
+          "account_name": "崩坏星穹铁道",
+          "canonical_content_id": "78286787",
+          "content_hash": "7acbf1cfb57a05a2bc8a759a0f4d477a6eecf8b48fbd135b4a2a24c4997db706",
+          "excerpt": "快讯！艾莲与耀嘉音即将登陆星穹列车！\n《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音在星穹铁道的冒险故事即将拉开帷幕。更多惊喜，敬请期待~",
+          "first_seen_at": "2026-09-21T04:53:13.112293Z",
+          "id": "miyoushe-78286787",
+          "is_official": true,
+          "kind": "miyoushe",
+          "media_hashes": [
+            "de83de8a830febd4becc4c666c5394f8327da3432fcc0870e5594895f0c80cf5"
+          ],
+          "media_urls": [
+            "https://upload-bbs.miyoushe.com/upload/2026/09/20/288909600/6cf461d9983498dd51b56c0bd47a7c2f_9125710034465571852.png"
+          ],
+          "published_at": "2026-09-20T12:20:08Z",
+          "summary": "官方宣布《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音将登陆星穹列车，更多内容待公布。",
+          "updated_at": null,
+          "url": "https://www.miyoushe.com/sr/article/78286787"
+        },
+        {
+          "account_id": "288909600",
+          "account_name": "崩坏星穹铁道",
+          "canonical_content_id": "80182214",
+          "content_hash": "5762e8400a5af7531b768ea341fa29933cad65e311bf54342f7e66f483bf67ae",
+          "excerpt": "「萌物大乱斗」线下展览活动情报\n「萌物大乱斗」线下展览活动即将开启，欢迎开拓者前往打卡~\n \n▌角色&萌物，欢乐聚首\n12月18日-12月23日，活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出，部分角色与萌物伙伴将现身活动现场，与开拓者欢乐聚首。\n*现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。\n \n▌常驻造型方案，由你决定\n活动期间，现场将展出「绝了老铁」与「老铁绝了」两版气模造型，每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型，后续将于鑫耀·光环Live草坪长期展示，作为《崩坏：星穹铁道》×《绝区零》联动纪念。\n欢迎开拓者预约活动，前往现场投下宝贵一票~\n \n———————————————————\n点击图片查看更多活动详情。",
+          "first_seen_at": "2026-12-12T06:23:23.571467Z",
+          "id": "miyoushe-80182214",
+          "is_official": true,
+          "kind": "miyoushe",
+          "media_hashes": [
+            "8be2299934bc63100ff8918e1998e2e64e59de6df23885ba9010fc07825d1ecc",
+            "acf470c857fdc50666e9279bf2b974f8a4d8745e6abf7d4d976e6cd7c76c1d36"
+          ],
+          "media_urls": [
+            "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/e5893686e8ecdc5fb69f9b39bc3dbc69_315769358157174905.png",
+            "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/389baa45a1319b78605bdbb35d7abc52_2025285747147740935.png"
+          ],
+          "published_at": "2026-12-11T12:00:14Z",
+          "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
+          "updated_at": null,
+          "url": "https://www.miyoushe.com/sr/article/80182214"
         }
       ]
     }
   ],
-  "date": "2026-12-11"
+  "date": "2026-12-12"
 }

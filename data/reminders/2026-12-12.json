@@ -1,0 +1,85 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-7237c81b3c24ec8f63ff1a76",
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_url": null,
+      "extraction_status": "unconfirmed",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "原帖核查：内容为4.8版本游戏内商店时装、礼盒与协议商店上新，属普通版本更新与游戏内售卖，未涉及IP联动或线下活动。"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏：星穹铁道官方公告",
+          "summary": null,
+          "url": "https://sr.mihoyo.com/news/168290"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-49baa02716d8261f-8d5fdb43",
+      "campaign_title": "《崩坏：星穹铁道》× 加多宝联名",
+      "detail_url": "event.html?id=campaign-49baa02716d8261f-8d5fdb43",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动：详情待公布"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方宣布《崩坏：星穹铁道》×加多宝联名将于1月13日上线，虚照、砂金参与，把好运带回家。",
+          "url": "https://www.miyoushe.com/sr/article/80182089"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "detail_url": "event.html?id=campaign-088817ae96bf8f7f-afce333c",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "update",
+          "summary": "活动更新\n「萌物大乱斗」线下展览\n开始日期：2026-12-18\n截止日期：2026-12-23\n规则：现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。\n地点:city：上海市\n地点:name：鑫耀·光环Live东区b1中庭\n地点:address：徐汇区鑫耀·光环Live东区b1中庭\n「萌物大乱斗」线下展览 / 现场活动周边预约\n规则：现场活动周边通过预约形式限量发放，详情见图片。\n适用范围：现场活动周边\n数量限制：限量\n需预约：是"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方宣布《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音将登陆星穹列车，更多内容待公布。",
+          "url": "https://www.miyoushe.com/sr/article/78286787"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
+          "url": "https://www.miyoushe.com/sr/article/80182214"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-12"
+}

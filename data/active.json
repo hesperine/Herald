@@ -2,6 +2,45 @@
   "campaigns": [
     {
       "activities": [],
+      "id": "campaign-49baa02716d8261f-8d5fdb43",
+      "ip_name": "崩坏：星穹铁道",
+      "ip_slug": "honkai-star-rail",
+      "partner": "加多宝",
+      "status": "details_pending",
+      "title": "《崩坏：星穹铁道》× 加多宝联名",
+      "updated_at": "2026-12-12T06:23:23.571467+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
+          "id": "activity-1cdafb1ec747fedf",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "艾莲与耀嘉音版本上线"
+        },
+        {
+          "end_at": null,
+          "id": "activity-5dffa71f92857044",
+          "kind": "exhibition",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「萌物大乱斗」线下展览"
+        }
+      ],
+      "id": "campaign-088817ae96bf8f7f-afce333c",
+      "ip_name": "崩坏：星穹铁道",
+      "ip_slug": "honkai-star-rail",
+      "partner": "绝区零",
+      "status": "announced",
+      "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "updated_at": "2026-12-12T06:23:23.571467+00:00"
+    },
+    {
+      "activities": [],
       "id": "campaign-253df7b84b51b79b-db7b5f9e",
       "ip_name": "崩坏：星穹铁道",
       "ip_slug": "honkai-star-rail",
@@ -256,26 +295,6 @@
       "updated_at": "2026-09-21T04:53:13.112293+00:00"
     },
     {
-      "activities": [
-        {
-          "end_at": null,
-          "id": "activity-1cdafb1ec747fedf",
-          "kind": "in_game",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "艾莲与耀嘉音版本上线"
-        }
-      ],
-      "id": "campaign-088817ae96bf8f7f-afce333c",
-      "ip_name": "崩坏：星穹铁道",
-      "ip_slug": "honkai-star-rail",
-      "partner": "绝区零",
-      "status": "details_pending",
-      "title": "崩坏：星穹铁道 × 绝区零",
-      "updated_at": "2026-09-21T04:53:13.112293+00:00"
-    },
-    {
       "activities": [],
       "id": "campaign-3e088f098cbc4865-a12dda08",
       "ip_name": "崩坏：星穹铁道",
@@ -316,6 +335,173 @@
     }
   ],
   "cards": [
+    {
+      "activity": {
+        "actions": [
+          {
+            "at": null,
+            "cancelled": false,
+            "end_at": null,
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[0].kind",
+                "quote": "现场活动周边将通过预约形式限量发放",
+                "source_id": "miyoushe-80182214"
+              },
+              {
+                "field_path": "activities[0].actions[0].rules",
+                "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
+                "source_id": "miyoushe-80182214"
+              },
+              {
+                "field_path": "activities[0].actions[0].quantity_limit",
+                "quote": "限量发放",
+                "source_id": "miyoushe-80182214"
+              },
+              {
+                "field_path": "activities[0].actions[0].requires_reservation",
+                "quote": "欢迎开拓者预约活动",
+                "source_id": "miyoushe-80182214"
+              }
+            ],
+            "id": "action-e2bfe765ddd12af1",
+            "kind": "reservation_open",
+            "platform": null,
+            "quantity_limit": "限量",
+            "requires_reservation": true,
+            "requires_rush": null,
+            "rules": "现场活动周边通过预约形式限量发放，详情见图片。",
+            "scope": "现场活动周边",
+            "start_date": null,
+            "title": "现场活动周边预约",
+            "url": null
+          }
+        ],
+        "end_at": null,
+        "end_date": "2026-12-23",
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "「萌物大乱斗」线下展览",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].kind",
+            "quote": "活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].start_date",
+            "quote": "12月18日-12月23日",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].end_date",
+            "quote": "12月18日-12月23日",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].venues[0].name",
+            "quote": "鑫耀·光环Live东区b1中庭",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].venues[0].city",
+            "quote": "上海市徐汇区",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].venues[0].address",
+            "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "现场活动周边将通过预约形式限量发放",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "每位预约玩家限投一票给「绝了老铁」或「老铁绝了」",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].actions[0].kind",
+            "quote": "现场活动周边将通过预约形式限量发放",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].actions[0].rules",
+            "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].actions[0].quantity_limit",
+            "quote": "限量发放",
+            "source_id": "miyoushe-80182214"
+          },
+          {
+            "field_path": "activities[0].actions[0].requires_reservation",
+            "quote": "欢迎开拓者预约活动",
+            "source_id": "miyoushe-80182214"
+          }
+        ],
+        "id": "activity-5dffa71f92857044",
+        "kind": "exhibition",
+        "related_offers": null,
+        "rules": "现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。",
+        "start_at": null,
+        "start_date": "2026-12-18",
+        "status": "details_pending",
+        "title": "「萌物大乱斗」线下展览",
+        "uncertainties": [
+          "现场周边预约详情需查看图片，正文未说明预约开放时间与具体规则。",
+          "投票具体方式与截止时刻未说明。"
+        ],
+        "venues": [
+          {
+            "address": "徐汇区鑫耀·光环Live东区b1中庭",
+            "business_hours": null,
+            "city": "上海市",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[0].name",
+                "quote": "鑫耀·光环Live东区b1中庭",
+                "source_id": "miyoushe-80182214"
+              },
+              {
+                "field_path": "activities[0].venues[0].city",
+                "quote": "上海市徐汇区",
+                "source_id": "miyoushe-80182214"
+              },
+              {
+                "field_path": "activities[0].venues[0].address",
+                "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
+                "source_id": "miyoushe-80182214"
+              }
+            ],
+            "id": "venue-d2286e994c860b6c",
+            "name": "鑫耀·光环Live东区b1中庭",
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "ip_name": "崩坏：星穹铁道",
+      "next": {
+        "at": "2026-12-18T00:00:00+08:00",
+        "date": "2026-12-18",
+        "title": "「萌物大乱斗」线下展览开始"
+      },
+      "url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-5dffa71f92857044"
+    },
     {
       "activity": {
         "actions": [
@@ -634,7 +820,7 @@
         "venues": []
       },
       "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
-      "campaign_title": "崩坏：星穹铁道 × 绝区零",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
       "ip_name": "崩坏：星穹铁道",
       "next": null,
       "url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-1cdafb1ec747fedf"
@@ -1446,5 +1632,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-11T17:38:35.635022+08:00"
+  "generated_at": "2026-12-12T14:24:33.361152+08:00"
 }

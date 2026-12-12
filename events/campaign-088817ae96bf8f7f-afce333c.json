@@ -28,6 +28,162 @@
         "具体上线时间待确认，原文仅预告4.8版本。"
       ],
       "venues": []
+    },
+    {
+      "actions": [
+        {
+          "at": null,
+          "cancelled": false,
+          "end_at": null,
+          "end_condition": null,
+          "end_date": null,
+          "ended": false,
+          "evidence": [
+            {
+              "field_path": "activities[0].actions[0].kind",
+              "quote": "现场活动周边将通过预约形式限量发放",
+              "source_id": "miyoushe-80182214"
+            },
+            {
+              "field_path": "activities[0].actions[0].rules",
+              "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
+              "source_id": "miyoushe-80182214"
+            },
+            {
+              "field_path": "activities[0].actions[0].quantity_limit",
+              "quote": "限量发放",
+              "source_id": "miyoushe-80182214"
+            },
+            {
+              "field_path": "activities[0].actions[0].requires_reservation",
+              "quote": "欢迎开拓者预约活动",
+              "source_id": "miyoushe-80182214"
+            }
+          ],
+          "id": "action-e2bfe765ddd12af1",
+          "kind": "reservation_open",
+          "platform": null,
+          "quantity_limit": "限量",
+          "requires_reservation": true,
+          "requires_rush": null,
+          "rules": "现场活动周边通过预约形式限量发放，详情见图片。",
+          "scope": "现场活动周边",
+          "start_date": null,
+          "title": "现场活动周边预约",
+          "url": null
+        }
+      ],
+      "end_at": null,
+      "end_date": "2026-12-23",
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "「萌物大乱斗」线下展览",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].kind",
+          "quote": "活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].start_date",
+          "quote": "12月18日-12月23日",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].end_date",
+          "quote": "12月18日-12月23日",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].venues[0].name",
+          "quote": "鑫耀·光环Live东区b1中庭",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].venues[0].city",
+          "quote": "上海市徐汇区",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].venues[0].address",
+          "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "现场活动周边将通过预约形式限量发放",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "每位预约玩家限投一票给「绝了老铁」或「老铁绝了」",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].actions[0].kind",
+          "quote": "现场活动周边将通过预约形式限量发放",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].actions[0].rules",
+          "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].actions[0].quantity_limit",
+          "quote": "限量发放",
+          "source_id": "miyoushe-80182214"
+        },
+        {
+          "field_path": "activities[0].actions[0].requires_reservation",
+          "quote": "欢迎开拓者预约活动",
+          "source_id": "miyoushe-80182214"
+        }
+      ],
+      "id": "activity-5dffa71f92857044",
+      "kind": "exhibition",
+      "related_offers": null,
+      "rules": "现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。",
+      "start_at": null,
+      "start_date": "2026-12-18",
+      "status": "details_pending",
+      "title": "「萌物大乱斗」线下展览",
+      "uncertainties": [
+        "现场周边预约详情需查看图片，正文未说明预约开放时间与具体规则。",
+        "投票具体方式与截止时刻未说明。"
+      ],
+      "venues": [
+        {
+          "address": "徐汇区鑫耀·光环Live东区b1中庭",
+          "business_hours": null,
+          "city": "上海市",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[0].name",
+              "quote": "鑫耀·光环Live东区b1中庭",
+              "source_id": "miyoushe-80182214"
+            },
+            {
+              "field_path": "activities[0].venues[0].city",
+              "quote": "上海市徐汇区",
+              "source_id": "miyoushe-80182214"
+            },
+            {
+              "field_path": "activities[0].venues[0].address",
+              "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
+              "source_id": "miyoushe-80182214"
+            }
+          ],
+          "id": "venue-d2286e994c860b6c",
+          "name": "鑫耀·光环Live东区b1中庭",
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        }
+      ]
     }
   ],
   "activity_redirects": {},
@@ -55,12 +211,19 @@
       "quote": "艾莲与耀嘉音",
       "source_id": "miyoushe-78286787"
     },
+    "status": {
+      "content_hash": "5762e8400a5af7531b768ea341fa29933cad65e311bf54342f7e66f483bf67ae",
+      "observation_id": "miyoushe-80182214",
+      "published_at": "2026-12-11T12:00:14Z",
+      "quote": "「萌物大乱斗」线下展览活动即将开启",
+      "source_id": "miyoushe-80182214"
+    },
     "title": {
-      "content_hash": "7acbf1cfb57a05a2bc8a759a0f4d477a6eecf8b48fbd135b4a2a24c4997db706",
-      "observation_id": "miyoushe-78286787",
-      "published_at": "2026-09-20T12:20:08Z",
-      "quote": "《崩坏：星穹铁道》×《绝区零》联动",
-      "source_id": "miyoushe-78286787"
+      "content_hash": "5762e8400a5af7531b768ea341fa29933cad65e311bf54342f7e66f483bf67ae",
+      "observation_id": "miyoushe-80182214",
+      "published_at": "2026-12-11T12:00:14Z",
+      "quote": "「萌物大乱斗」线下展览活动即将开启",
+      "source_id": "miyoushe-80182214"
     }
   },
   "first_seen_at": "2026-09-21T04:53:13.112293Z",
@@ -77,14 +240,35 @@
       "source_id": "miyoushe-78286787",
       "source_media_hash": "de83de8a830febd4becc4c666c5394f8327da3432fcc0870e5594895f0c80cf5",
       "source_url": "https://upload-bbs.miyoushe.com/upload/2026/09/20/288909600/6cf461d9983498dd51b56c0bd47a7c2f_9125710034465571852.png"
+    },
+    {
+      "account_name": "崩坏星穹铁道",
+      "asset_path": "assets/media/6092d0b36cef3a90191cae19f7164513494a5bcd5a560b2be86a18e322804c18.png",
+      "content_type": "image/png",
+      "sha256": "6092d0b36cef3a90191cae19f7164513494a5bcd5a560b2be86a18e322804c18",
+      "size_bytes": 452220,
+      "source_id": "miyoushe-80182214",
+      "source_media_hash": "8be2299934bc63100ff8918e1998e2e64e59de6df23885ba9010fc07825d1ecc",
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/e5893686e8ecdc5fb69f9b39bc3dbc69_315769358157174905.png"
+    },
+    {
+      "account_name": "崩坏星穹铁道",
+      "asset_path": "assets/media/03b1bda6aa9b6777bc2173d0063ba545841a3b7365cd212a2f1808afc8c11fac.png",
+      "content_type": "image/png",
+      "sha256": "03b1bda6aa9b6777bc2173d0063ba545841a3b7365cd212a2f1808afc8c11fac",
+      "size_bytes": 5530141,
+      "source_id": "miyoushe-80182214",
+      "source_media_hash": "acf470c857fdc50666e9279bf2b974f8a4d8745e6abf7d4d976e6cd7c76c1d36",
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/389baa45a1319b78605bdbb35d7abc52_2025285747147740935.png"
     }
   ],
   "partner": "绝区零",
   "reachability": {
-    "activity-1cdafb1ec747fedf": "unknown"
+    "activity-1cdafb1ec747fedf": "unknown",
+    "activity-5dffa71f92857044": "unknown"
   },
   "redirected_to": null,
-  "revision": 1,
+  "revision": 2,
   "scope_reviews": [],
   "sources": [
     {
@@ -107,9 +291,32 @@
       "summary": "官方宣布《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音将登陆星穹列车，更多内容待公布。",
       "updated_at": null,
       "url": "https://www.miyoushe.com/sr/article/78286787"
+    },
+    {
+      "account_id": "288909600",
+      "account_name": "崩坏星穹铁道",
+      "canonical_content_id": "80182214",
+      "content_hash": "5762e8400a5af7531b768ea341fa29933cad65e311bf54342f7e66f483bf67ae",
+      "excerpt": "「萌物大乱斗」线下展览活动情报\n「萌物大乱斗」线下展览活动即将开启，欢迎开拓者前往打卡~\n \n▌角色&萌物，欢乐聚首\n12月18日-12月23日，活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出，部分角色与萌物伙伴将现身活动现场，与开拓者欢乐聚首。\n*现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。\n \n▌常驻造型方案，由你决定\n活动期间，现场将展出「绝了老铁」与「老铁绝了」两版气模造型，每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型，后续将于鑫耀·光环Live草坪长期展示，作为《崩坏：星穹铁道》×《绝区零》联动纪念。\n欢迎开拓者预约活动，前往现场投下宝贵一票~\n \n———————————————————\n点击图片查看更多活动详情。",
+      "first_seen_at": "2026-12-12T06:23:23.571467Z",
+      "id": "miyoushe-80182214",
+      "is_official": true,
+      "kind": "miyoushe",
+      "media_hashes": [
+        "8be2299934bc63100ff8918e1998e2e64e59de6df23885ba9010fc07825d1ecc",
+        "acf470c857fdc50666e9279bf2b974f8a4d8745e6abf7d4d976e6cd7c76c1d36"
+      ],
+      "media_urls": [
+        "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/e5893686e8ecdc5fb69f9b39bc3dbc69_315769358157174905.png",
+        "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/389baa45a1319b78605bdbb35d7abc52_2025285747147740935.png"
+      ],
+      "published_at": "2026-12-11T12:00:14Z",
+      "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
+      "updated_at": null,
+      "url": "https://www.miyoushe.com/sr/article/80182214"
     }
   ],
-  "status": "details_pending",
-  "title": "崩坏：星穹铁道 × 绝区零",
-  "updated_at": "2026-09-21T04:53:13.112293Z"
+  "status": "announced",
+  "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+  "updated_at": "2026-12-12T06:23:23.571467Z"
 }

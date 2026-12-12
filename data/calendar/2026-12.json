@@ -1,0 +1,26 @@
+{
+  "days": {
+    "2026-12-18": [
+      {
+        "action_id": "activity-5dffa71f92857044--start",
+        "activity_id": "activity-5dffa71f92857044",
+        "at": "2026-12-18T00:00:00+08:00",
+        "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+        "ip_name": "崩坏：星穹铁道",
+        "kind": "event_start",
+        "title": "「萌物大乱斗」线下展览开始"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "action_id": "activity-5dffa71f92857044--end",
+        "activity_id": "activity-5dffa71f92857044",
+        "at": "2026-12-23T00:00:00+08:00",
+        "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+        "ip_name": "崩坏：星穹铁道",
+        "kind": "event_end",
+        "title": "「萌物大乱斗」线下展览结束"
+      }
+    ]
+  }
+}
