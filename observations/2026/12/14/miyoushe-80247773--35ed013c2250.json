@@ -1,0 +1,39 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80247773",
+  "media_hashes": [
+    "31ecc721c829622887cd120213939fb845181beea14c6488a2bfcd15bd809849",
+    "2947697775dcf99a49394f7380fa665ea4174afbe82e8b7c314d153a5b21daec",
+    "cea971a9cea51492a2cb9ac4dae926c3b9ec3e35781c949f419494d9795f05de",
+    "42286ef6de465a035640f61e579babeb11255d48a53b189c1e8b6cc9b7c118f2",
+    "2100737a78f4ff0b6da789205134817e6f76f52a2ff0bc0cccd17f10be22922e",
+    "e02bf0479892ff297f7b9f874662badfd7df01692875f79eda652379a3bc41b8"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/41d35d52b1e98449634ac79d2ba42115_370157783737883116.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/714fa206918ccab7c944540429b573b1_3337334448929482044.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/7e98df5208e7b2a4d7dd5e2a156d1f26_2873723406627515715.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/9d6681b02eafbb98243911eea2af6c58_2898261217828121082.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/bf5dc9ca6d5d4261d0c81f2473202349_7090520049709605857.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/e91d3dcfdf55babc3225538e8316768d_4238793588921950125.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80247773",
+    "content_hash": "35ed013c2250a34c322dc68f534d227c840703abe8ea232b17b2733a427e6893",
+    "excerpt": "开发者电台 | 免费兑换5星角色、玩法更新预告\n新的一期开发者电台来啦~快来看看都有哪些新情报！",
+    "first_seen_at": "2026-12-14T04:08:46.175929Z",
+    "id": "miyoushe-80247773",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-14T04:00:24Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80247773"
+  },
+  "text": "开发者电台 | 免费兑换5星角色、玩法更新预告\n新的一期开发者电台来啦~快来看看都有哪些新情报！"
+}
