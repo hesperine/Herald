@@ -351,6 +351,20 @@
       "source_url": "https://bbs.hycdn.cn/image/common/20261209/113/6b18c6b46027bfca88010f6e_004865de.webp"
     },
     {
+      "asset_path": "assets/media/873580529802ccebfb9336840817b1d5e3f98c28657b1761056956fdcc4fa735.webp",
+      "content_type": "image/webp",
+      "sha256": "873580529802ccebfb9336840817b1d5e3f98c28657b1761056956fdcc4fa735",
+      "size_bytes": 1712876,
+      "source_url": "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbf63a1392fe6f8209de5_e71aef33.webp"
+    },
+    {
+      "asset_path": "assets/media/1a1a6a8941c1a3166e4d207f5163ac66821b7f0ec459c753a772ecf902cd6559.webp",
+      "content_type": "image/webp",
+      "sha256": "1a1a6a8941c1a3166e4d207f5163ac66821b7f0ec459c753a772ecf902cd6559",
+      "size_bytes": 1015362,
+      "source_url": "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbfa43e091b9cf75a3b46_65de0095.webp"
+    },
+    {
       "asset_path": "assets/media/b654cd319390dc8321b2f4a456dc7a5cfc260aa2af31925106b50bde54cd1fe3.png",
       "content_type": "image/png",
       "sha256": "b654cd319390dc8321b2f4a456dc7a5cfc260aa2af31925106b50bde54cd1fe3",

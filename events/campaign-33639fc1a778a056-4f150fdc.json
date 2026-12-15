@@ -1,0 +1,504 @@
+{
+  "activities": [
+    {
+      "actions": [
+        {
+          "at": "2026-12-15T19:00:00+08:00",
+          "cancelled": false,
+          "end_at": null,
+          "end_condition": null,
+          "end_date": null,
+          "ended": false,
+          "evidence": [
+            {
+              "field_path": "activities[0].actions[0].at",
+              "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+              "source_id": "skland-6561926"
+            },
+            {
+              "field_path": "activities[0].actions[0].platform",
+              "quote": "本次票务和bilibili会员购合作。",
+              "source_id": "skland-6561926"
+            },
+            {
+              "field_path": "activities[0].actions[0].url",
+              "quote": "购票链接：https://show.bilibili.com/platform/detail.html?id=1008061",
+              "source_id": "skland-6561926"
+            },
+            {
+              "field_path": "activities[0].actions[0].rules",
+              "quote": "部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "action-49842adb911f1367",
+          "kind": "sale_open",
+          "platform": "bilibili会员购",
+          "quantity_limit": null,
+          "requires_reservation": null,
+          "requires_rush": null,
+          "rules": "本次票务和bilibili会员购合作。部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。",
+          "scope": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」第二轮售票",
+          "start_date": null,
+          "title": "第二轮售票",
+          "url": "https://show.bilibili.com/platform/detail.html?id=1008061"
+        }
+      ],
+      "end_at": null,
+      "end_date": "2027-01-03",
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].start_date",
+          "quote": "「镌宇留声-日场」：1月1日-1月3日 12:00",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].end_date",
+          "quote": "「镌宇留声-日场」：1月1日-1月3日 12:00",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "演出共计3天，每天有日场和夜场各1场演出，共计6场次，每场演出为相同内容，请管理员合理规划出行时间，不宜过早或过晚抵达。",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "本次演出为非选座电子票，依照您的付款时间顺序出票，如果您同一订单下购买多张票，正式开票后，系统将会优先为您选择相连座位。",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "本次购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "活动售票通道关闭前48小时（即12月30日12:00以后），将停止退票。",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "本次伴手礼将以身份证核销领取的方式发放，请遵从工作人员的引导到对应窗口有序排队领取。",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].venues[0].name",
+          "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].venues[0].city",
+          "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].venues[0].address",
+          "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].actions[0].at",
+          "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].actions[0].platform",
+          "quote": "本次票务和bilibili会员购合作。",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].actions[0].url",
+          "quote": "购票链接：https://show.bilibili.com/platform/detail.html?id=1008061",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[0].actions[0].rules",
+          "quote": "部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。",
+          "source_id": "skland-6561926"
+        }
+      ],
+      "id": "activity-fae63b954ff5dc43",
+      "kind": "other",
+      "related_offers": null,
+      "rules": "演出共计3天，每天有日场和夜场各1场演出，共计6场次，每场演出为相同内容。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。本次伴手礼将以身份证核销领取的方式发放。",
+      "start_at": null,
+      "start_date": "2027-01-01",
+      "status": "details_pending",
+      "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」",
+      "uncertainties": [
+        "演出具体开始时刻未单独给出，仅给出日场12:00、夜场19:30的场次时间。",
+        "部分区域内的座位本轮暂不开放售票，后续开放销售时间未公布。"
+      ],
+      "venues": [
+        {
+          "address": "上海市浦东新区博成路850号",
+          "business_hours": null,
+          "city": "上海",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[0].name",
+              "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+              "source_id": "skland-6561926"
+            },
+            {
+              "field_path": "activities[0].venues[0].city",
+              "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+              "source_id": "skland-6561926"
+            },
+            {
+              "field_path": "activities[0].venues[0].address",
+              "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "venue-c33515ad2b1b0ac5",
+          "name": "上海世博展览馆H1馆",
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        }
+      ]
+    },
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[1].title",
+          "quote": "【2027终末回响-镌宇留声】系列部分主题周边将于周年主题快闪店（北京、上海、广州、深圳、重庆）同步贩售",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[1].venues[0].city",
+          "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[1].venues[1].city",
+          "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[1].venues[2].city",
+          "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[1].venues[3].city",
+          "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+          "source_id": "skland-6561926"
+        },
+        {
+          "field_path": "activities[1].venues[4].city",
+          "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+          "source_id": "skland-6561926"
+        }
+      ],
+      "id": "activity-926211bf62d60de0",
+      "kind": "popup",
+      "related_offers": null,
+      "rules": "「2027终末回响-镌宇留声」系列部分主题周边将于周年主题快闪店同步贩售。",
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "周年主题快闪店",
+      "uncertainties": [
+        "快闪店具体日期、各城市门店地址及营业时间未公布。",
+        "同步贩售的周边具体品类未公布。"
+      ],
+      "venues": [
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "北京",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[1].venues[0].city",
+              "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "venue-b0ead25bb104b194",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "上海",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[1].venues[1].city",
+              "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "venue-df3a7c0a1b616ae2",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "广州",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[1].venues[2].city",
+              "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "venue-4d5b3c1fb1cc627f",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "深圳",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[1].venues[3].city",
+              "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "venue-4aa138eb61cf390d",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "重庆",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[1].venues[4].city",
+              "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+              "source_id": "skland-6561926"
+            }
+          ],
+          "id": "venue-6116ef5ca071ce46",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        }
+      ]
+    }
+  ],
+  "activity_redirects": {},
+  "announced_at": "2026-12-14T10:15:37Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "activities.activity-926211bf62d60de0.title": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "【2027终末回响-镌宇留声】系列部分主题周边将于周年主题快闪店（北京、上海、广州、深圳、重庆）同步贩售",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-926211bf62d60de0.venues.venue-4aa138eb61cf390d.city": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-926211bf62d60de0.venues.venue-4d5b3c1fb1cc627f.city": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-926211bf62d60de0.venues.venue-6116ef5ca071ce46.city": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-926211bf62d60de0.venues.venue-b0ead25bb104b194.city": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-926211bf62d60de0.venues.venue-df3a7c0a1b616ae2.city": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "周年主题快闪店（北京、上海、广州、深圳、重庆）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.at": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.platform": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "本次票务和bilibili会员购合作。",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.rules": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.url": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "购票链接：https://show.bilibili.com/platform/detail.html?id=1008061",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.end_date": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "「镌宇留声-日场」：1月1日-1月3日 12:00",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.rules": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "本次伴手礼将以身份证核销领取的方式发放，请遵从工作人员的引导到对应窗口有序排队领取。",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.start_date": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "「镌宇留声-日场」：1月1日-1月3日 12:00",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.title": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.venues.venue-c33515ad2b1b0ac5.address": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.venues.venue-c33515ad2b1b0ac5.city": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+      "source_id": "skland-6561926"
+    },
+    "activities.activity-fae63b954ff5dc43.venues.venue-c33515ad2b1b0ac5.name": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+      "source_id": "skland-6561926"
+    },
+    "title": {
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "observation_id": "skland-6561926",
+      "published_at": "2026-12-14T10:15:37Z",
+      "quote": "「2027终末回响-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+      "source_id": "skland-6561926"
+    }
+  },
+  "first_seen_at": "2026-12-15T10:35:17.453051Z",
+  "id": "campaign-33639fc1a778a056-4f150fdc",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "media": [
+    {
+      "account_name": "明日方舟终末地",
+      "asset_path": "assets/media/873580529802ccebfb9336840817b1d5e3f98c28657b1761056956fdcc4fa735.webp",
+      "content_type": "image/webp",
+      "sha256": "873580529802ccebfb9336840817b1d5e3f98c28657b1761056956fdcc4fa735",
+      "size_bytes": 1712876,
+      "source_id": "skland-6561926",
+      "source_media_hash": "39db10268dfcadee2c34afcd36c0867ef5cdfbdc4ce2d840019d52f804124137",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbf63a1392fe6f8209de5_e71aef33.webp"
+    },
+    {
+      "account_name": "明日方舟终末地",
+      "asset_path": "assets/media/1a1a6a8941c1a3166e4d207f5163ac66821b7f0ec459c753a772ecf902cd6559.webp",
+      "content_type": "image/webp",
+      "sha256": "1a1a6a8941c1a3166e4d207f5163ac66821b7f0ec459c753a772ecf902cd6559",
+      "size_bytes": 1015362,
+      "source_id": "skland-6561926",
+      "source_media_hash": "9e3ed2aa408f1ef52cae0bae34d60b5dd0a3b7b1185e6644826563358fc467f5",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbfa43e091b9cf75a3b46_65de0095.webp"
+    }
+  ],
+  "partner": null,
+  "reachability": {
+    "activity-926211bf62d60de0": "unknown",
+    "activity-fae63b954ff5dc43": "unknown"
+  },
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6561926",
+      "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+      "excerpt": "「2027终末回响-镌宇留声」将于【12月15日 19:00】开启第二轮售票！\n「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！\n购票链接：https://show.bilibili.com/platform/detail.html?id=1008061\n【活动地点】\n上海丨世博展览馆H1馆（上海市浦东新区博成路850号）\n【活动时间】\n「镌宇留声-日场」：1月1日-1月3日 12:00\n「镌宇留声-夜场」：1月1日-1月3日 19:30\n【票务相关】\n*本次票务和bilibili会员购合作。\n*部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。\n*本次演出为非选座电子票，依照您的付款时间顺序出票，如果您同一订单下购买多张票，正式开票后，系统将会优先为您选择相连座位。\n【温馨提醒】\n1. 请各位购票前务必确认票档和相关购票须知，并提前在对应票务平台后台添加完整的个人购票信息，以方便购票。\n2. 本次购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场，请切",
+      "first_seen_at": "2026-12-15T10:35:17.453051Z",
+      "id": "skland-6561926",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "39db10268dfcadee2c34afcd36c0867ef5cdfbdc4ce2d840019d52f804124137",
+        "9e3ed2aa408f1ef52cae0bae34d60b5dd0a3b7b1185e6644826563358fc467f5"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbf63a1392fe6f8209de5_e71aef33.webp",
+        "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbfa43e091b9cf75a3b46_65de0095.webp"
+      ],
+      "published_at": "2026-12-14T10:15:37Z",
+      "summary": "官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6561926"
+    }
+  ],
+  "status": "details_pending",
+  "title": "2027终末回响-镌宇留声",
+  "updated_at": "2026-12-15T10:35:17.453051Z"
+}
