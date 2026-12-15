@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6561353",
+  "media_hashes": [
+    "0f803fc7ae978797067edac3a387d220e80f6b2abdbde8bdd359689b808cfed2"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261214/115/6b1f5ae589cad77945b664f2_004865de.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6561353",
+    "content_hash": "01d898bdfe25b7c801500fb7fb180823dab90915b44fde7f7293e5f4391dc359",
+    "excerpt": "◤保全派驻◢ 派驻周期「追溯安保派驻」",
+    "first_seen_at": "2026-12-15T10:35:17.453051Z",
+    "id": "skland-6561353",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-14T08:00:09Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6561353"
+  },
+  "text": "◤保全派驻◢ 派驻周期「追溯安保派驻」"
+}

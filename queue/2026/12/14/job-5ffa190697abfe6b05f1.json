@@ -1,0 +1,17 @@
+{
+  "action_id": "action-49842adb911f1367",
+  "activity_id": "activity-fae63b954ff5dc43",
+  "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2026-12-14",
+  "expected_at": "2026-12-15T19:00:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-5ffa190697abfe6b05f1",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-fae63b954ff5dc43:action-49842adb911f1367:day_before:2026-12-15T19:00:00+08:00",
+  "summary": "明天开售：第二轮售票"
+}

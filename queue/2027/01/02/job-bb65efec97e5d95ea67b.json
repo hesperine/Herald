@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-fae63b954ff5dc43--end",
+  "activity_id": "activity-fae63b954ff5dc43",
+  "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-02",
+  "expected_at": "2027-01-03T00:00:00+08:00",
+  "expected_date": "2027-01-03",
+  "facts": {},
+  "id": "job-bb65efec97e5d95ea67b",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-fae63b954ff5dc43:activity-fae63b954ff5dc43--end:deadline:2027-01-03T00:00:00+08:00",
+  "summary": "明天截止：「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束"
+}

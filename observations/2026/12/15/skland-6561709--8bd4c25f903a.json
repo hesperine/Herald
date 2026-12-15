@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6561709",
+  "media_hashes": [
+    "ff7f69831cae9c61535c4bd1a325b03b543e35cd2470701ee9043f5083863d90"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261214/113/6b1f9f22989a59d8fcd13a4f_65de0095.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6561709",
+    "content_hash": "8bd4c25f903aae251832ea7ed6de32e547f0436bba79adafc340fa66ca82e436",
+    "excerpt": "《明日方舟：终末地》确认登陆Apple Mac平台！\n《明日方舟：终末地》确认登陆Apple Mac平台！\n敬请期待",
+    "first_seen_at": "2026-12-15T10:35:17.453051Z",
+    "id": "skland-6561709",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-14T10:30:15Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6561709"
+  },
+  "text": "《明日方舟：终末地》确认登陆Apple Mac平台！\n《明日方舟：终末地》确认登陆Apple Mac平台！\n敬请期待"
+}

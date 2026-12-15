@@ -1,0 +1,37 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80273184",
+  "media_hashes": [
+    "a03003548e1547867758020c43a33d78d219e48e8de4cf6334924bddf222c279",
+    "60a8b172b8e3abed70ad845c4ac3507aa80952a124deb37fca038900ab457027",
+    "cb0800d9266730e6382c2907fcb4e1e3d006b830edb917b0fb69d3a015968c67",
+    "f878ea7bd73feaee6549a394c24f0dfdc24037043c609707dee2ad32920b3c71",
+    "7db1583bebc8dbc98e6292418e8b450825c9710253b7c3227e63b43635ce3e4b"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/5d92751779d7560adcc471ace0767c46_4223894551437713946.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/afaa2b3d2e0ac77419b37c8014c6a02e_8198754431807956352.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/a51c7a98147748f331efd0768793894f_3262017200740700537.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/14/288909600/824e7e546037397089d24a39c779b6d6_3051747039121550596.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/15/288909600/7da5c2551036f5e99147fccbdb4e902e_8555142055285452911.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80273184",
+    "content_hash": "de9be21c0aabc023e57d06fe96889b37f9162d9d2bf9b4f570d1566b8af50c3c",
+    "excerpt": "「找到我，和我身后的……」\n就让「终末」，借给你半分钟的视界吧。",
+    "first_seen_at": "2026-12-15T10:35:17.453051Z",
+    "id": "miyoushe-80273184",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-15T04:00:15Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80273184"
+  },
+  "text": "「找到我，和我身后的……」\n就让「终末」，借给你半分钟的视界吧。"
+}

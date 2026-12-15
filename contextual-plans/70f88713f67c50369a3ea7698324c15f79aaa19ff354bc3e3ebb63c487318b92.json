@@ -1,0 +1,18 @@
+{
+  "completed": {
+    "0": "campaign-33639fc1a778a056-4f150fdc"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6561926"
+        ],
+        "partner": null,
+        "phrase": "《明日方舟：终末地》「2027终末回响-镌宇留声」专场演出及周年主题快闪"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

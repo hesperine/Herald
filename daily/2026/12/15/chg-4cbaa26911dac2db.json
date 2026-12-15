@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+  "detected_at": "2026-12-15T10:35:17.453051Z",
+  "field_paths": [],
+  "id": "chg-4cbaa26911dac2db",
+  "kind": "new_campaign",
+  "published_at": "2026-12-14T10:15:37Z",
+  "semantic_key": "campaign-33639fc1a778a056-4f150fdc:new-campaign",
+  "source_ids": [
+    "skland-6561926"
+  ],
+  "summary": "新增联动：2027终末回响-镌宇留声"
+}
