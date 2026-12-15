@@ -11,13 +11,6 @@
       "ip_name": "明日方舟：终末地",
       "reasons": [
         {
-          "action_id": "action-49842adb911f1367",
-          "date_only": null,
-          "expected_at": "2026-12-15T19:00:00+08:00",
-          "kind": "day_before",
-          "summary": "明天开售：第二轮售票"
-        },
-        {
           "action_id": null,
           "date_only": null,
           "expected_at": null,
