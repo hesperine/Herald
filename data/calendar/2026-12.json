@@ -1,16 +1,5 @@
 {
   "days": {
-    "2026-12-15": [
-      {
-        "action_id": "action-49842adb911f1367",
-        "activity_id": "activity-fae63b954ff5dc43",
-        "at": "2026-12-15T19:00:00+08:00",
-        "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
-        "ip_name": "明日方舟：终末地",
-        "kind": "sale_open",
-        "title": "第二轮售票"
-      }
-    ],
     "2026-12-18": [
       {
         "action_id": "activity-5dffa71f92857044--start",
