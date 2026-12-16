@@ -1,0 +1,37 @@
+{
+  "cards": [
+    {
+      "activity": {
+        "title": "「萌物大乱斗」线下展览"
+      },
+      "activity_id": "activity-5dffa71f92857044",
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "detail_url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-5dffa71f92857044",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": "activity-5dffa71f92857044--start",
+          "date_only": "2026-12-18",
+          "expected_at": "2026-12-18T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：「萌物大乱斗」线下展览开始"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方宣布《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音将登陆星穹列车，更多内容待公布。",
+          "url": "https://www.miyoushe.com/sr/article/78286787"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
+          "url": "https://www.miyoushe.com/sr/article/80182214"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17"
+}
