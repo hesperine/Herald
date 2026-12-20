@@ -4,6 +4,35 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-1cdafb1ec747fedf",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "艾莲与耀嘉音版本上线"
+        },
+        {
+          "end_at": null,
+          "id": "activity-5dffa71f92857044",
+          "kind": "exhibition",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「萌物大乱斗」线下展览"
+        }
+      ],
+      "id": "campaign-088817ae96bf8f7f-afce333c",
+      "ip_name": "崩坏：星穹铁道",
+      "ip_slug": "honkai-star-rail",
+      "partner": "绝区零",
+      "status": "details_pending",
+      "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "updated_at": "2026-12-20T17:37:23.188773+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-fae63b954ff5dc43",
           "kind": "other",
           "reachability": "unknown",
@@ -37,35 +66,6 @@
       "partner": "加多宝",
       "status": "details_pending",
       "title": "《崩坏：星穹铁道》× 加多宝联名",
-      "updated_at": "2026-12-12T06:23:23.571467+00:00"
-    },
-    {
-      "activities": [
-        {
-          "end_at": null,
-          "id": "activity-1cdafb1ec747fedf",
-          "kind": "in_game",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "艾莲与耀嘉音版本上线"
-        },
-        {
-          "end_at": null,
-          "id": "activity-5dffa71f92857044",
-          "kind": "exhibition",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "「萌物大乱斗」线下展览"
-        }
-      ],
-      "id": "campaign-088817ae96bf8f7f-afce333c",
-      "ip_name": "崩坏：星穹铁道",
-      "ip_slug": "honkai-star-rail",
-      "partner": "绝区零",
-      "status": "announced",
-      "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
       "updated_at": "2026-12-12T06:23:23.571467+00:00"
     },
     {
@@ -1986,5 +1986,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-20T05:57:52.729120+08:00"
+  "generated_at": "2026-12-21T01:38:47.652789+08:00"
 }

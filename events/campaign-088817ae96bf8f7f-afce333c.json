@@ -260,6 +260,16 @@
       "source_id": "miyoushe-80182214",
       "source_media_hash": "acf470c857fdc50666e9279bf2b974f8a4d8745e6abf7d4d976e6cd7c76c1d36",
       "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/389baa45a1319b78605bdbb35d7abc52_2025285747147740935.png"
+    },
+    {
+      "account_name": "崩坏星穹铁道",
+      "asset_path": "assets/media/f75f573d143163924a7f3a9c95312380b46f1aa524f80351c056be18d5b10444.png",
+      "content_type": "image/png",
+      "sha256": "f75f573d143163924a7f3a9c95312380b46f1aa524f80351c056be18d5b10444",
+      "size_bytes": 3677764,
+      "source_id": "miyoushe-80409124",
+      "source_media_hash": "eb5c032d5e13dbf4b0e94b52dce30f2464048ddc1f22ee9037b4d7cca1755c2b",
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/20/288909600/0d8dbf560d05b1ee1fe17dfc4e65e992_4031840082325603134.png"
     }
   ],
   "partner": "绝区零",
@@ -268,7 +278,7 @@
     "activity-5dffa71f92857044": "unknown"
   },
   "redirected_to": null,
-  "revision": 2,
+  "revision": 3,
   "scope_reviews": [],
   "sources": [
     {
@@ -314,9 +324,30 @@
       "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
       "updated_at": null,
       "url": "https://www.miyoushe.com/sr/article/80182214"
+    },
+    {
+      "account_id": "288909600",
+      "account_name": "崩坏星穹铁道",
+      "canonical_content_id": "80409124",
+      "content_hash": "812225f9c46bfd9e3056b4314d1d8e695d3381b8a9a3dede29982423593d7724",
+      "excerpt": "《崩坏：星穹铁道》×《绝区零》联动PV：「戏剧之王」\n「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽",
+      "first_seen_at": "2026-12-20T17:37:23.188773Z",
+      "id": "miyoushe-80409124",
+      "is_official": true,
+      "kind": "miyoushe",
+      "media_hashes": [
+        "eb5c032d5e13dbf4b0e94b52dce30f2464048ddc1f22ee9037b4d7cca1755c2b"
+      ],
+      "media_urls": [
+        "https://upload-bbs.miyoushe.com/upload/2026/12/20/288909600/0d8dbf560d05b1ee1fe17dfc4e65e992_4031840082325603134.png"
+      ],
+      "published_at": "2026-12-20T04:00:14Z",
+      "summary": "官方发布《崩坏：星穹铁道》×《绝区零》联动PV「戏剧之王」，并公布艾莲、耀嘉音、星神★阿哈、爻光、帕姆等中文配音信息。",
+      "updated_at": null,
+      "url": "https://www.miyoushe.com/sr/article/80409124"
     }
   ],
-  "status": "announced",
+  "status": "details_pending",
   "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
-  "updated_at": "2026-12-12T06:23:23.571467Z"
+  "updated_at": "2026-12-20T17:37:23.188773Z"
 }
