@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "campaign_ids": [
+    "campaign-088817ae96bf8f7f-afce333c"
+  ],
+  "detected_at": "2026-12-20T17:37:23.188773Z",
+  "facts": {},
+  "id": "candidate-9698e5408fe4b3f8f1bca8c2",
+  "ip_name": "崩坏：星穹铁道",
+  "ip_slug": "honkai-star-rail",
+  "public_text": "《崩坏：星穹铁道》×《绝区零》联动PV：「戏剧之王」\n「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "288909600",
+      "account_name": "崩坏星穹铁道",
+      "canonical_content_id": "80409124",
+      "content_hash": "812225f9c46bfd9e3056b4314d1d8e695d3381b8a9a3dede29982423593d7724",
+      "excerpt": "《崩坏：星穹铁道》×《绝区零》联动PV：「戏剧之王」\n「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽",
+      "first_seen_at": "2026-12-20T17:37:23.188773Z",
+      "id": "miyoushe-80409124",
+      "is_official": true,
+      "kind": "miyoushe",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-20T04:00:14Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.miyoushe.com/sr/article/80409124"
+    }
+  ],
+  "status": "structured"
+}
