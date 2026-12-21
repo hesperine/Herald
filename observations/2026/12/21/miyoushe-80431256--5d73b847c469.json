@@ -1,0 +1,39 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80431256",
+  "media_hashes": [
+    "9bc79c1043bd77a911197376bd0d2a88c95af6e0047f24b14d8394ce73eb1755",
+    "fe6b8062c5e165fd2f83b40e314598df84920f65a60e7f4c7787ba83095ef514",
+    "7179295719fba7f1d0b7cf885a039a449a88bf6835d1e038270129f814426a70",
+    "8e071a2ccbecc95b25b1bf813ce3c08a93a0a7a295a54816bb2a5523b26a4f20",
+    "1f18bc8973a46272fb3d6e980b563368f063417048c17d8141cc1be787f1029b",
+    "022147bcb6c38683060a41beec2412445da312ad7c9173cf25063bdaef0e66ca"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/116256e6e67095e1572134c6bd03687c_6145899680333962468.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/882f079bde9145c12e6003fbba9e9b72_3424048785878804534.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/12e4e8486d77faaa7dad45f5ae672eb3_4698012797675156528.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/403dbe8ced4f62edd7a48da6d9848329_260352790474177962.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/344bc3c777adeed494b88410204f655d_6921235378455985924.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/0bf1ea3d9ce51b3c178ca0fb864f604d_7749795324284073678.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80431256",
+    "content_hash": "5d73b847c469af8abc00f81c97c040f66437a5ef973074465ccccbabdbfa1ef4",
+    "excerpt": "「列车贪吃派对（测试版）」全新AI玩法试验来袭！\n在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~\n快来了解相关资讯吧！",
+    "first_seen_at": "2026-12-21T21:28:16.856206Z",
+    "id": "miyoushe-80431256",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-21T04:00:16Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80431256"
+  },
+  "text": "「列车贪吃派对（测试版）」全新AI玩法试验来袭！\n在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~\n快来了解相关资讯吧！"
+}

@@ -1,0 +1,14 @@
+{
+  "campaigns_created": 0,
+  "campaigns_updated": 0,
+  "duplicates": 1,
+  "emails_sent": 1,
+  "finished_at": "2026-12-21T21:30:48.724158Z",
+  "jobs_created": 0,
+  "notifications_sent": 1,
+  "observations": 12,
+  "started_at": "2026-12-21T21:28:16.856206Z",
+  "warnings": [
+    "official source fetch failed: website-genshin-impact-official"
+  ]
+}
