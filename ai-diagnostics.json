@@ -3,15 +3,15 @@
     {
       "attempt": 1,
       "code": "ok",
-      "elapsed_seconds": 5.556,
+      "elapsed_seconds": 9.715,
       "finish_reason": "stop",
       "http_status": 200,
       "operation": "resolve_campaign",
       "stage": "validated",
       "usage": {
-        "completion_tokens": 1963,
+        "completion_tokens": 2131,
         "prompt_tokens": 11950,
-        "total_tokens": 13913
+        "total_tokens": 14081
       }
     },
     {
@@ -23,5 +23,5 @@
       "stage": "reconciliation"
     }
   ],
-  "run_at": "2026-12-22T20:40:02.938178+00:00"
+  "run_at": "2026-12-22T23:45:10.556356+00:00"
 }
