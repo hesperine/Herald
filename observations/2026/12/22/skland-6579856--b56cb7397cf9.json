@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6579856",
+  "media_hashes": [
+    "76a5b76f9c52f925a8cec6fa94a4c32b359d79c6bc32706aea0927d6bbff909c"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261222/130/6b29fae34a28d3f5f7668878_91c496d2.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7232373607086",
+    "account_name": "明日方舟终末地山团团",
+    "canonical_content_id": "6579856",
+    "content_hash": "b56cb7397cf91e44913fabcbf0984271e33dcba4072354f6bfb99a6dfacf7794",
+    "excerpt": "我是这个世界上最认真工作的团子.jpg",
+    "first_seen_at": "2026-12-22T19:49:38.884771Z",
+    "id": "skland-6579856",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-22T05:00:13Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6579856"
+  },
+  "text": "我是这个世界上最认真工作的团子.jpg"
+}

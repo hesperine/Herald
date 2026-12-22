@@ -1,0 +1,41 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80450321",
+  "media_hashes": [
+    "ca3929b11451459cf76386c376659214632f0116e6b90e4a7f5cf6cf840f9539",
+    "08006855484bc0d91c461777749e4c04d6dea7192a90d277727179be756cd37c",
+    "e64410b9a180297a562865f5cccb3160931e0f6e1e85e6197451493467ab7f03",
+    "1b41524a3f88396629cad86c9cf0f5ca8217c11b2658d3710bc900ce50e0707c",
+    "3dacb2dd58efa0c84ded267222e9787dedcac38f23f6bad49eb23d631e73b52a",
+    "b53bdc12ea0874179c38c038d9bb81c947a65e1671146b9bd65a2aa3768317eb",
+    "2fcf2058187b465cfc71059bee22fb11de5aa0c75ac7a659b497de58327ddf1a"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/501432d3867ba2e92290d58ffc8a10cd_4892337668022605471.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/fb0de6899cb48911b64c278b90025651_4483578774239505365.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/8ed9563892e54e5cfc1f688c05b85680_2064457224131271124.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/f05ac744825bb0c53be5952fe59df3e4_1954616491594993482.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/0d3ed53a91eb966d8ee26a44b78d7dcb_4512096354917191261.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/adc90f7bb5651f531e4ddc7af3dafcd5_2979843349603929782.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/b649ca0acfcf66ebcd70fe4dfc63de0c_5849613936518486837.png"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80450321",
+    "content_hash": "03b07058adbbfeb0ae9bd00396379ea00c081cfb79b6cac98d0979a3e20f5555",
+    "excerpt": "二相乐园游梦记\n一场本该悠闲的度假，邂逅一次始料未及的危机：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误入失控的舞台，一场跨界合奏曲也即将奏响……",
+    "first_seen_at": "2026-12-22T19:49:38.884771Z",
+    "id": "miyoushe-80450321",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-22T04:00:12Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80450321"
+  },
+  "text": "二相乐园游梦记\n一场本该悠闲的度假，邂逅一次始料未及的危机：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误入失控的舞台，一场跨界合奏曲也即将奏响……"
+}
