@@ -1,246 +1,136 @@
 {
   "cards": [
     {
-      "activity": {
-        "actions": [
-          {
-            "at": null,
-            "cancelled": false,
-            "end_at": null,
-            "end_condition": null,
-            "end_date": null,
-            "ended": false,
-            "evidence": [
-              {
-                "field_path": "activities[0].actions[0].kind",
-                "quote": "现场活动周边将通过预约形式限量发放",
-                "source_id": "miyoushe-80182214"
-              },
-              {
-                "field_path": "activities[0].actions[0].rules",
-                "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
-                "source_id": "miyoushe-80182214"
-              },
-              {
-                "field_path": "activities[0].actions[0].quantity_limit",
-                "quote": "限量发放",
-                "source_id": "miyoushe-80182214"
-              },
-              {
-                "field_path": "activities[0].actions[0].requires_reservation",
-                "quote": "欢迎开拓者预约活动",
-                "source_id": "miyoushe-80182214"
-              }
-            ],
-            "id": "action-e2bfe765ddd12af1",
-            "kind": "reservation_open",
-            "platform": null,
-            "quantity_limit": "限量",
-            "requires_reservation": true,
-            "requires_rush": null,
-            "rules": "现场活动周边通过预约形式限量发放，详情见图片。",
-            "scope": "现场活动周边",
-            "start_date": null,
-            "title": "现场活动周边预约",
-            "url": null
-          }
-        ],
-        "end_at": null,
-        "end_date": "2026-12-23",
-        "evidence": [
-          {
-            "field_path": "activities[0].title",
-            "quote": "「萌物大乱斗」线下展览",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].kind",
-            "quote": "活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].start_date",
-            "quote": "12月18日-12月23日",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].end_date",
-            "quote": "12月18日-12月23日",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].venues[0].name",
-            "quote": "鑫耀·光环Live东区b1中庭",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].venues[0].city",
-            "quote": "上海市徐汇区",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].venues[0].address",
-            "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].rules",
-            "quote": "现场活动周边将通过预约形式限量发放",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].rules",
-            "quote": "每位预约玩家限投一票给「绝了老铁」或「老铁绝了」",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].actions[0].kind",
-            "quote": "现场活动周边将通过预约形式限量发放",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].actions[0].rules",
-            "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].actions[0].quantity_limit",
-            "quote": "限量发放",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].actions[0].requires_reservation",
-            "quote": "欢迎开拓者预约活动",
-            "source_id": "miyoushe-80182214"
-          }
-        ],
-        "id": "activity-5dffa71f92857044",
-        "kind": "exhibition",
-        "related_offers": null,
-        "rules": "现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。",
-        "start_at": null,
-        "start_date": "2026-12-18",
-        "status": "details_pending",
-        "title": "「萌物大乱斗」线下展览",
-        "uncertainties": [
-          "现场周边预约详情需查看图片，正文未说明预约开放时间与具体规则。",
-          "投票具体方式与截止时刻未说明。"
-        ],
-        "venues": [
-          {
-            "address": "徐汇区鑫耀·光环Live东区b1中庭",
-            "business_hours": null,
-            "city": "上海市",
-            "country": "CN",
-            "evidence": [
-              {
-                "field_path": "activities[0].venues[0].name",
-                "quote": "鑫耀·光环Live东区b1中庭",
-                "source_id": "miyoushe-80182214"
-              },
-              {
-                "field_path": "activities[0].venues[0].city",
-                "quote": "上海市徐汇区",
-                "source_id": "miyoushe-80182214"
-              },
-              {
-                "field_path": "activities[0].venues[0].address",
-                "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
-                "source_id": "miyoushe-80182214"
-              }
-            ],
-            "id": "venue-d2286e994c860b6c",
-            "name": "鑫耀·光环Live东区b1中庭",
-            "nationwide": false,
-            "online_platform": null,
-            "province": null
-          }
-        ]
-      },
-      "activity_id": "activity-5dffa71f92857044",
-      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-3a8e983822d05086d39617b8",
       "campaign_notice": false,
-      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
-      "detail_campaign_id": "campaign-088817ae96bf8f7f-afce333c",
-      "extraction_status": null,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
       "ip_name": "崩坏：星穹铁道",
       "reasons": [
         {
-          "action_id": "activity-5dffa71f92857044--end",
-          "date_only": "2026-12-23",
-          "expected_at": "2026-12-23T00:00:00+08:00",
-          "kind": "deadline",
-          "summary": "明天截止：「萌物大乱斗」线下展览结束"
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本活动跃迁（其一）\n亲爱的开拓者：\n《绝区零》联动限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」与限定5星光锥「雨天请勿排班（毁灭）」「闪亮如她（同谐）」跃迁成功概率限时提升，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」与4星光锥「别让世界静下来（智识）」「决心如汗珠般闪耀（虚无）」「两个人的演唱会（存护）」跃迁成功概率限时提升，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/02/01 03:59。\n限定5星角色「知更鸟•晴歌（记忆•风）」与限定5星光锥「你将起身歌唱（记忆）」将会返场，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/01/13 11:59。\n\n▌「深海勿扰」「流光定影•雨天请勿排班」活动跃迁\n● 「深海勿扰」角色活动跃迁期间，《绝区零》联动限定5星角色「艾莲（毁灭•冰）」，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」跃迁成功概率限时提升。\n\n● 「流光定影•雨天请勿排班」光锥活动跃迁期间，限定5星光锥「雨天请勿排班（毁灭）」，4星光锥「别让世界静下来（智"
         }
       ],
       "sources": [
         {
           "account_id": "288909600",
           "account_name": "崩坏星穹铁道",
-          "canonical_content_id": "78286787",
-          "content_hash": "7acbf1cfb57a05a2bc8a759a0f4d477a6eecf8b48fbd135b4a2a24c4997db706",
-          "excerpt": "快讯！艾莲与耀嘉音即将登陆星穹列车！\n《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音在星穹铁道的冒险故事即将拉开帷幕。更多惊喜，敬请期待~",
-          "first_seen_at": "2026-09-21T04:53:13.112293Z",
-          "id": "miyoushe-78286787",
+          "canonical_content_id": "80452264",
+          "content_hash": "b7e8b8bad51b23b597feb62965a6a279343ddaff2ecb5174bea600740fefb582",
+          "excerpt": "4.8版本活动跃迁（其一）\n亲爱的开拓者：\n《绝区零》联动限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」与限定5星光锥「雨天请勿排班（毁灭）」「闪亮如她（同谐）」跃迁成功概率限时提升，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」与4星光锥「别让世界静下来（智识）」「决心如汗珠般闪耀（虚无）」「两个人的演唱会（存护）」跃迁成功概率限时提升，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/02/01 03:59。\n限定5星角色「知更鸟•晴歌（记忆•风）」与限定5星光锥「你将起身歌唱（记忆）」将会返场，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/01/13 11:59。\n\n▌「深海勿扰」「流光定影•雨天请勿排班」活动跃迁\n● 「深海勿扰」角色活动跃迁期间，《绝区零》联动限定5星角色「艾莲（毁灭•冰）」，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」跃迁成功概率限时提升。\n\n● 「流光定影•雨天请勿排班」光锥活动跃迁期间，限定5星光锥「雨天请勿排班（毁灭）」，4星光锥「别让世界静下来（智",
+          "first_seen_at": "2026-12-22T19:49:38.884771Z",
+          "id": "miyoushe-80452264",
           "is_official": true,
           "kind": "miyoushe",
-          "media_hashes": [
-            "de83de8a830febd4becc4c666c5394f8327da3432fcc0870e5594895f0c80cf5"
-          ],
-          "media_urls": [
-            "https://upload-bbs.miyoushe.com/upload/2026/09/20/288909600/6cf461d9983498dd51b56c0bd47a7c2f_9125710034465571852.png"
-          ],
-          "published_at": "2026-09-20T12:20:08Z",
-          "summary": "官方宣布《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音将登陆星穹列车，更多内容待公布。",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-22T06:00:13Z",
+          "summary": null,
           "updated_at": null,
-          "url": "https://www.miyoushe.com/sr/article/78286787"
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-5acf409cf4922205792d0552",
+      "campaign_notice": false,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本活动跃迁（其一）\n亲爱的开拓者：\n《绝区零》联动限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」与限定5星光锥「雨天请勿排班（毁灭）」「闪亮如她（同谐）」跃迁成功概率限时提升，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」与4星光锥「别让世界静下来（智识）」「决心如汗珠般闪耀（虚无）」「两个人的演唱会（存护）」跃迁成功概率限时提升，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/02/01 03:59。\n限定5星角色「知更鸟•晴歌（记忆•风）」与限定5星光锥「你将起身歌唱（记忆）」将会返场，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/01/13 11:59。\n▌「深海勿扰」「流光定影•雨天请勿排班」活动跃迁\n● 「深海勿扰」角色活动跃迁期间，《绝区零》联动限定5星角色「艾莲（毁灭•冰）」，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」跃迁成功概率限时提升。\n● 「流光定影•雨天请勿排班」光锥活动跃迁期间，限定5星光锥「雨天请勿排班（毁灭）」，4星光锥「别让世界静下来（智识）"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "honkai-star-rail-official",
+          "account_name": "崩坏：星穹铁道官方公告",
+          "canonical_content_id": "168449",
+          "content_hash": "2206b90ddefc09b1a7fc0af286cdee2c2a91957f2fb5dd3651983bac5f80fb57",
+          "excerpt": "4.8版本活动跃迁（其一）\n亲爱的开拓者：\n《绝区零》联动限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」与限定5星光锥「雨天请勿排班（毁灭）」「闪亮如她（同谐）」跃迁成功概率限时提升，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」与4星光锥「别让世界静下来（智识）」「决心如汗珠般闪耀（虚无）」「两个人的演唱会（存护）」跃迁成功概率限时提升，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/02/01 03:59。\n限定5星角色「知更鸟•晴歌（记忆•风）」与限定5星光锥「你将起身歌唱（记忆）」将会返场，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/01/13 11:59。\n▌「深海勿扰」「流光定影•雨天请勿排班」活动跃迁\n● 「深海勿扰」角色活动跃迁期间，《绝区零》联动限定5星角色「艾莲（毁灭•冰）」，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」跃迁成功概率限时提升。\n● 「流光定影•雨天请勿排班」光锥活动跃迁期间，限定5星光锥「雨天请勿排班（毁灭）」，4星光锥「别让世界静下来（智识）",
+          "first_seen_at": "2026-12-22T19:49:38.884771Z",
+          "id": "website-honkai-star-rail-official-168449",
+          "is_official": true,
+          "kind": "website",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-22T14:00:00+08:00",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://sr.mihoyo.com/news/168449"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-c8373950939385f14da74848",
+      "campaign_notice": false,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n「二相乐园游梦记」活动说明\n▌「二相乐园游梦记」开拓续闻说明\n一场本该悠闲的度假，邂逅一次始料未及的危机：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误入失控的舞台，一场跨界合奏曲也即将奏响……\n※本次的联动活动「『嗯呢』乐园交响！」会随剧情推进同步展开。\n■参与条件\n开拓等级≥3级\n※开拓者在体验过程中可能会提前接触部分场景及内容，完成开拓任务「二相乐园」-「来自胶卷的旅客」后体验更佳。\n■任务奖励\n▌「『嗯呢』乐园交响！」 活动说明\n接受耀嘉音的委托，指挥邦布们对抗失控的尘灵，并找回走散的朋友吧！完成危机悬赏，还可获得开拓穿搭-头饰「鲨气腾腾」等奖励！\n■限时活动期\n2026/12/23 4.8版本更新后 - 2027/02/01 03:59\n※限时活动结束后，「『嗯呢』乐园交响！」将收录至「常时传略」中，开拓者可前往继续体验开拓续闻及常驻玩法。\n■参与条件\n本次的联动活动「『嗯呢』乐园交响！」会随开拓续闻「二相乐园游梦记」推进同步展开。\n■活动奖励\n限时奖励\n常驻奖励\n■活动说明\n● 在「『嗯呢』乐园交响！」中，开拓者将接受耀嘉音的委托，指挥邦布们对抗失控的尘灵，并找回走散的朋友"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "honkai-star-rail-official",
+          "account_name": "崩坏：星穹铁道官方公告",
+          "canonical_content_id": "168450",
+          "content_hash": "d2238eecaaf314b472b5fe1c21fbd309e305b87687b9b954e01405f66acdfda3",
+          "excerpt": "「二相乐园游梦记」活动说明\n▌「二相乐园游梦记」开拓续闻说明\n一场本该悠闲的度假，邂逅一次始料未及的危机：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误入失控的舞台，一场跨界合奏曲也即将奏响……\n※本次的联动活动「『嗯呢』乐园交响！」会随剧情推进同步展开。\n■参与条件\n开拓等级≥3级\n※开拓者在体验过程中可能会提前接触部分场景及内容，完成开拓任务「二相乐园」-「来自胶卷的旅客」后体验更佳。\n■任务奖励\n▌「『嗯呢』乐园交响！」 活动说明\n接受耀嘉音的委托，指挥邦布们对抗失控的尘灵，并找回走散的朋友吧！完成危机悬赏，还可获得开拓穿搭-头饰「鲨气腾腾」等奖励！\n■限时活动期\n2026/12/23 4.8版本更新后 - 2027/02/01 03:59\n※限时活动结束后，「『嗯呢』乐园交响！」将收录至「常时传略」中，开拓者可前往继续体验开拓续闻及常驻玩法。\n■参与条件\n本次的联动活动「『嗯呢』乐园交响！」会随开拓续闻「二相乐园游梦记」推进同步展开。\n■活动奖励\n限时奖励\n常驻奖励\n■活动说明\n● 在「『嗯呢』乐园交响！」中，开拓者将接受耀嘉音的委托，指挥邦布们对抗失控的尘灵，并找回走散的朋友",
+          "first_seen_at": "2026-12-22T19:49:38.884771Z",
+          "id": "website-honkai-star-rail-official-168450",
+          "is_official": true,
+          "kind": "website",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-22T12:00:00+08:00",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://sr.mihoyo.com/news/168450"
         },
         {
           "account_id": "288909600",
           "account_name": "崩坏星穹铁道",
-          "canonical_content_id": "80182214",
-          "content_hash": "5762e8400a5af7531b768ea341fa29933cad65e311bf54342f7e66f483bf67ae",
-          "excerpt": "「萌物大乱斗」线下展览活动情报\n「萌物大乱斗」线下展览活动即将开启，欢迎开拓者前往打卡~\n \n▌角色&萌物，欢乐聚首\n12月18日-12月23日，活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出，部分角色与萌物伙伴将现身活动现场，与开拓者欢乐聚首。\n*现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。\n \n▌常驻造型方案，由你决定\n活动期间，现场将展出「绝了老铁」与「老铁绝了」两版气模造型，每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型，后续将于鑫耀·光环Live草坪长期展示，作为《崩坏：星穹铁道》×《绝区零》联动纪念。\n欢迎开拓者预约活动，前往现场投下宝贵一票~\n \n———————————————————\n点击图片查看更多活动详情。",
-          "first_seen_at": "2026-12-12T06:23:23.571467Z",
-          "id": "miyoushe-80182214",
+          "canonical_content_id": "80450324",
+          "content_hash": "df5e8887d92ceba3618994e514215c5351b305e99b45de9f6da14f7f6fb71eb4",
+          "excerpt": "「二相乐园游梦记」活动说明\n▌「二相乐园游梦记」开拓续闻说明\n一场本该悠闲的度假，邂逅一次始料未及的危机：尘灵席卷乐园，异乡的旅客和她们的「嗯呢」同伴误入失控的舞台，一场跨界合奏曲也即将奏响……\n※本次的联动活动「『嗯呢』乐园交响！」会随剧情推进同步展开。\n\n■参与条件\n开拓等级≥3级\n※开拓者在体验过程中可能会提前接触部分场景及内容，完成开拓任务「二相乐园」-「来自胶卷的旅客」后体验更佳。\n\n■任务奖励\n\n▌「『嗯呢』乐园交响！」 活动说明\n接受耀嘉音的委托，指挥邦布们对抗失控的尘灵，并找回走散的朋友吧！完成危机悬赏，还可获得开拓穿搭-头饰「鲨气腾腾」等奖励！\n\n■限时活动期\n2026/12/23 4.8版本更新后 - 2027/02/01 03:59\n※限时活动结束后，「『嗯呢』乐园交响！」将收录至「常时传略」中，开拓者可前往继续体验开拓续闻及常驻玩法。\n\n■参与条件\n本次的联动活动「『嗯呢』乐园交响！」会随开拓续闻「二相乐园游梦记」推进同步展开。\n\n■活动奖励\n限时奖励\n\n常驻奖励\n\n■活动说明\n● 在「『嗯呢』乐园交响！」中，开拓者将接受耀嘉音的委托，指挥邦布们对抗失控的尘灵，",
+          "first_seen_at": "2026-12-22T19:49:38.884771Z",
+          "id": "miyoushe-80450324",
           "is_official": true,
           "kind": "miyoushe",
-          "media_hashes": [
-            "8be2299934bc63100ff8918e1998e2e64e59de6df23885ba9010fc07825d1ecc",
-            "acf470c857fdc50666e9279bf2b974f8a4d8745e6abf7d4d976e6cd7c76c1d36"
-          ],
-          "media_urls": [
-            "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/e5893686e8ecdc5fb69f9b39bc3dbc69_315769358157174905.png",
-            "https://upload-bbs.miyoushe.com/upload/2026/12/10/288909600/389baa45a1319b78605bdbb35d7abc52_2025285747147740935.png"
-          ],
-          "published_at": "2026-12-11T12:00:14Z",
-          "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-22T04:00:13Z",
+          "summary": null,
           "updated_at": null,
-          "url": "https://www.miyoushe.com/sr/article/80182214"
-        },
-        {
-          "account_id": "288909600",
-          "account_name": "崩坏星穹铁道",
-          "canonical_content_id": "80409124",
-          "content_hash": "812225f9c46bfd9e3056b4314d1d8e695d3381b8a9a3dede29982423593d7724",
-          "excerpt": "《崩坏：星穹铁道》×《绝区零》联动PV：「戏剧之王」\n「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽",
-          "first_seen_at": "2026-12-20T17:37:23.188773Z",
-          "id": "miyoushe-80409124",
-          "is_official": true,
-          "kind": "miyoushe",
-          "media_hashes": [
-            "eb5c032d5e13dbf4b0e94b52dce30f2464048ddc1f22ee9037b4d7cca1755c2b"
-          ],
-          "media_urls": [
-            "https://upload-bbs.miyoushe.com/upload/2026/12/20/288909600/0d8dbf560d05b1ee1fe17dfc4e65e992_4031840082325603134.png"
-          ],
-          "published_at": "2026-12-20T04:00:14Z",
-          "summary": "官方发布《崩坏：星穹铁道》×《绝区零》联动PV「戏剧之王」，并公布艾莲、耀嘉音、星神★阿哈、爻光、帕姆等中文配音信息。",
-          "updated_at": null,
-          "url": "https://www.miyoushe.com/sr/article/80409124"
+          "url": "https://www.miyoushe.com/sr/article/80450324"
         }
       ]
     }
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
 }
