@@ -4,21 +4,41 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-ccc491a6717626a7",
+          "kind": "popup",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "明日方舟「玲珑心愿」主题线下快闪活动"
+        },
+        {
+          "end_at": null,
+          "id": "activity-723fe3c272d66618",
+          "kind": "online",
+          "reachability": "online",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "明日方舟旗舰店「玲珑心愿」线上预售"
+        }
+      ],
+      "id": "campaign-328c452b295b66f0-70f1b534",
+      "ip_name": "明日方舟",
+      "ip_slug": "arknights",
+      "partner": null,
+      "status": "details_pending",
+      "title": "明日方舟「玲珑心愿」主题线下快闪活动",
+      "updated_at": "2026-12-23T19:28:23.166024+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-1cdafb1ec747fedf",
           "kind": "in_game",
           "reachability": "unknown",
           "start_at": null,
           "status": "details_pending",
           "title": "艾莲与耀嘉音版本上线"
-        },
-        {
-          "end_at": null,
-          "id": "activity-5dffa71f92857044",
-          "kind": "exhibition",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "「萌物大乱斗」线下展览"
         }
       ],
       "id": "campaign-088817ae96bf8f7f-afce333c",
@@ -368,7 +388,7 @@
       "activity": {
         "actions": [
           {
-            "at": null,
+            "at": "2026-12-24T12:00:00+08:00",
             "cancelled": false,
             "end_at": null,
             "end_condition": null,
@@ -377,159 +397,478 @@
             "evidence": [
               {
                 "field_path": "activities[0].actions[0].kind",
-                "quote": "现场活动周边将通过预约形式限量发放",
-                "source_id": "miyoushe-80182214"
+                "quote": "第一阶段预约开启时间：2026年12月24日12:00",
+                "source_id": "skland-6580652"
               },
               {
-                "field_path": "activities[0].actions[0].rules",
-                "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
-                "source_id": "miyoushe-80182214"
+                "field_path": "activities[0].actions[0].at",
+                "quote": "第一阶段预约开启时间：2026年12月24日12:00",
+                "source_id": "skland-6580652"
               },
               {
-                "field_path": "activities[0].actions[0].quantity_limit",
-                "quote": "限量发放",
-                "source_id": "miyoushe-80182214"
+                "field_path": "activities[0].actions[0].scope",
+                "quote": "博士可通过bilibili会员购和森空岛APP进行预约",
+                "source_id": "skland-6580652"
               },
               {
                 "field_path": "activities[0].actions[0].requires_reservation",
-                "quote": "欢迎开拓者预约活动",
-                "source_id": "miyoushe-80182214"
+                "quote": "本次活动为全预约制",
+                "source_id": "skland-6580652"
               }
             ],
-            "id": "action-e2bfe765ddd12af1",
+            "id": "action-2aee51832580063e",
             "kind": "reservation_open",
-            "platform": null,
-            "quantity_limit": "限量",
+            "platform": "bilibili会员购、森空岛APP",
+            "quantity_limit": null,
             "requires_reservation": true,
             "requires_rush": null,
-            "rules": "现场活动周边通过预约形式限量发放，详情见图片。",
-            "scope": "现场活动周边",
+            "rules": "本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。",
+            "scope": "bilibili会员购和森空岛APP",
             "start_date": null,
-            "title": "现场活动周边预约",
+            "title": "第一阶段预约开启",
+            "url": null
+          },
+          {
+            "at": "2026-12-25T10:00:00+08:00",
+            "cancelled": false,
+            "end_at": "2027-01-10T18:00:00+08:00",
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[1].kind",
+                "quote": "活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[0].actions[1].at",
+                "quote": "2026年12月25日 10:00 ~ 2027年1月10日 18:00",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[0].actions[1].end_at",
+                "quote": "2026年12月25日 10:00 ~ 2027年1月10日 18:00",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[0].actions[1].rules",
+                "quote": "活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[0].actions[1].scope",
+                "quote": "1、明日方舟玲珑心愿：主题快闪",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "action-70061580e11479bc",
+            "kind": "gift",
+            "platform": "线下快闪",
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "scope": "明日方舟玲珑心愿：主题快闪",
+            "start_date": null,
+            "title": "主题快闪满赠特典迷你徽章组",
             "url": null
           }
         ],
         "end_at": null,
-        "end_date": "2026-12-23",
+        "end_date": "2027-01-10",
         "evidence": [
           {
-            "field_path": "activities[0].title",
-            "quote": "「萌物大乱斗」线下展览",
-            "source_id": "miyoushe-80182214"
-          },
-          {
             "field_path": "activities[0].kind",
-            "quote": "活动打卡装置将于上海市徐汇区鑫耀·光环Live东区b1中庭展出",
-            "source_id": "miyoushe-80182214"
+            "quote": "〓明日方舟「玲珑心愿」主题线下快闪活动〓即将开启",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].start_date",
-            "quote": "12月18日-12月23日",
-            "source_id": "miyoushe-80182214"
+            "quote": "2026年12月25日~2027年1月10日",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].end_date",
-            "quote": "12月18日-12月23日",
-            "source_id": "miyoushe-80182214"
-          },
-          {
-            "field_path": "activities[0].venues[0].name",
-            "quote": "鑫耀·光环Live东区b1中庭",
-            "source_id": "miyoushe-80182214"
+            "quote": "2026年12月25日~2027年1月10日",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].venues[0].city",
-            "quote": "上海市徐汇区",
-            "source_id": "miyoushe-80182214"
+            "quote": "北京/上海/成都",
+            "source_id": "skland-6580652"
           },
           {
-            "field_path": "activities[0].venues[0].address",
-            "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
-            "source_id": "miyoushe-80182214"
+            "field_path": "activities[0].venues[1].city",
+            "quote": "北京/上海/成都",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].venues[2].city",
+            "quote": "北京/上海/成都",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].rules",
-            "quote": "现场活动周边将通过预约形式限量发放",
-            "source_id": "miyoushe-80182214"
+            "quote": "本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].rules",
-            "quote": "每位预约玩家限投一票给「绝了老铁」或「老铁绝了」",
-            "source_id": "miyoushe-80182214"
+            "quote": "为阿米娅送上生日祝福，参与集章活动兑换奖励！",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "「玲珑心愿」主题系列商品登场！将于本次线下快闪现货先行贩售。",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].actions[0].kind",
-            "quote": "现场活动周边将通过预约形式限量发放",
-            "source_id": "miyoushe-80182214"
+            "quote": "第一阶段预约开启时间：2026年12月24日12:00",
+            "source_id": "skland-6580652"
           },
           {
-            "field_path": "activities[0].actions[0].rules",
-            "quote": "现场活动周边将通过预约形式限量发放，开拓者可查看图片了解预约详情。",
-            "source_id": "miyoushe-80182214"
+            "field_path": "activities[0].actions[0].at",
+            "quote": "第一阶段预约开启时间：2026年12月24日12:00",
+            "source_id": "skland-6580652"
           },
           {
-            "field_path": "activities[0].actions[0].quantity_limit",
-            "quote": "限量发放",
-            "source_id": "miyoushe-80182214"
+            "field_path": "activities[0].actions[0].scope",
+            "quote": "博士可通过bilibili会员购和森空岛APP进行预约",
+            "source_id": "skland-6580652"
           },
           {
             "field_path": "activities[0].actions[0].requires_reservation",
-            "quote": "欢迎开拓者预约活动",
-            "source_id": "miyoushe-80182214"
+            "quote": "本次活动为全预约制",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].actions[1].kind",
+            "quote": "活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].actions[1].at",
+            "quote": "2026年12月25日 10:00 ~ 2027年1月10日 18:00",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].actions[1].end_at",
+            "quote": "2026年12月25日 10:00 ~ 2027年1月10日 18:00",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].actions[1].rules",
+            "quote": "活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[0].actions[1].scope",
+            "quote": "1、明日方舟玲珑心愿：主题快闪",
+            "source_id": "skland-6580652"
           }
         ],
-        "id": "activity-5dffa71f92857044",
-        "kind": "exhibition",
+        "id": "activity-ccc491a6717626a7",
+        "kind": "popup",
         "related_offers": null,
-        "rules": "现场活动周边通过预约形式限量发放；每位预约玩家限投一票给「绝了老铁」或「老铁绝了」，活动结束时票数较高的一版造型后续于鑫耀·光环Live草坪长期展示。",
+        "rules": "本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。现场为阿米娅送上生日祝福，参与集章活动兑换奖励；「玲珑心愿」主题系列商品于本次线下快闪现货先行贩售。",
         "start_at": null,
-        "start_date": "2026-12-18",
+        "start_date": "2026-12-25",
         "status": "details_pending",
-        "title": "「萌物大乱斗」线下展览",
+        "title": "明日方舟「玲珑心愿」主题线下快闪活动",
         "uncertainties": [
-          "现场周边预约详情需查看图片，正文未说明预约开放时间与具体规则。",
-          "投票具体方式与截止时刻未说明。"
+          "后续预约开启时间及预约方式详见配图，正文未说明具体内容。",
+          "北京、上海、成都的具体活动场地及地址未在正文说明。"
         ],
         "venues": [
           {
-            "address": "徐汇区鑫耀·光环Live东区b1中庭",
+            "address": null,
             "business_hours": null,
-            "city": "上海市",
+            "city": "北京",
             "country": "CN",
             "evidence": [
               {
-                "field_path": "activities[0].venues[0].name",
-                "quote": "鑫耀·光环Live东区b1中庭",
-                "source_id": "miyoushe-80182214"
-              },
-              {
                 "field_path": "activities[0].venues[0].city",
-                "quote": "上海市徐汇区",
-                "source_id": "miyoushe-80182214"
-              },
-              {
-                "field_path": "activities[0].venues[0].address",
-                "quote": "上海市徐汇区鑫耀·光环Live东区b1中庭",
-                "source_id": "miyoushe-80182214"
+                "quote": "北京/上海/成都",
+                "source_id": "skland-6580652"
               }
             ],
-            "id": "venue-d2286e994c860b6c",
-            "name": "鑫耀·光环Live东区b1中庭",
+            "id": "venue-cade8da238aebb05",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "上海",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[1].city",
+                "quote": "北京/上海/成都",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "venue-14908b37dd1afba5",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "成都",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[2].city",
+                "quote": "北京/上海/成都",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "venue-3a720db9ae804fb4",
+            "name": null,
             "nationwide": false,
             "online_platform": null,
             "province": null
           }
         ]
       },
-      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
-      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
-      "ip_name": "崩坏：星穹铁道",
+      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
+      "ip_name": "明日方舟",
       "next": {
-        "at": "2026-12-23T00:00:00+08:00",
-        "date": "2026-12-23",
-        "title": "「萌物大乱斗」线下展览结束"
+        "at": "2026-12-24T12:00:00+08:00",
+        "date": null,
+        "title": "第一阶段预约开启"
       },
-      "url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-5dffa71f92857044"
+      "url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-ccc491a6717626a7"
+    },
+    {
+      "activity": {
+        "actions": [
+          {
+            "at": "2026-12-25T12:00:00+08:00",
+            "cancelled": false,
+            "end_at": "2027-01-10T23:59:00+08:00",
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[1].actions[0].kind",
+                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].at",
+                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].end_at",
+                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].rules",
+                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].scope",
+                "quote": "2、明日方舟旗舰店",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "action-d2715a8f2605f397",
+            "kind": "gift",
+            "platform": "天猫",
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "scope": "明日方舟旗舰店“玲珑心愿”任意商品",
+            "start_date": null,
+            "title": "明日方舟旗舰店满赠特典迷你徽章组",
+            "url": null
+          },
+          {
+            "at": "2026-12-25T12:00:00+08:00",
+            "cancelled": false,
+            "end_at": "2026-12-31T23:59:00+08:00",
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[1].actions[1].kind",
+                "quote": "购买任意单件商品即可享受立减12%优惠！",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].at",
+                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].end_at",
+                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].rules",
+                "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].scope",
+                "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "action-b59c69bb5fa402b3",
+            "kind": "discount",
+            "platform": "天猫",
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
+            "scope": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+            "start_date": null,
+            "title": "明日方舟旗舰店店铺立减12%",
+            "url": null
+          }
+        ],
+        "end_at": null,
+        "end_date": "2027-01-10",
+        "evidence": [
+          {
+            "field_path": "activities[1].kind",
+            "quote": "【明日方舟旗舰店】开启线上预售",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].start_date",
+            "quote": "2026年12月25日 ~ 2027年1月10日",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].end_date",
+            "quote": "2026年12月25日 ~ 2027年1月10日",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].venues[0].name",
+            "quote": "【明日方舟旗舰店】开启线上预售",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].venues[0].online_platform",
+            "quote": "天猫搜索：明日方舟旗舰店",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].kind",
+            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].at",
+            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].end_at",
+            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].rules",
+            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].scope",
+            "quote": "2、明日方舟旗舰店",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].kind",
+            "quote": "购买任意单件商品即可享受立减12%优惠！",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].at",
+            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].end_at",
+            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].rules",
+            "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].scope",
+            "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+            "source_id": "skland-6580652"
+          }
+        ],
+        "id": "activity-723fe3c272d66618",
+        "kind": "online",
+        "related_offers": null,
+        "rules": "玲珑心愿系列的部分新品，将于【明日方舟旗舰店】开启线上预售。",
+        "start_at": null,
+        "start_date": "2026-12-25",
+        "status": "details_pending",
+        "title": "明日方舟旗舰店「玲珑心愿」线上预售",
+        "uncertainties": [
+          "线上预售的具体开启时刻正文未说明，仅给出日期区间。"
+        ],
+        "venues": [
+          {
+            "address": null,
+            "business_hours": null,
+            "city": null,
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[1].venues[0].name",
+                "quote": "【明日方舟旗舰店】开启线上预售",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].venues[0].online_platform",
+                "quote": "天猫搜索：明日方舟旗舰店",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "venue-9a3089ee7bbc321c",
+            "name": "明日方舟旗舰店",
+            "nationwide": false,
+            "online_platform": "天猫",
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
+      "ip_name": "明日方舟",
+      "next": {
+        "at": "2026-12-25T00:00:00+08:00",
+        "date": "2026-12-25",
+        "title": "明日方舟旗舰店「玲珑心愿」线上预售开始"
+      },
+      "url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-723fe3c272d66618"
     },
     {
       "activity": {
@@ -1986,5 +2325,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-23T07:45:21.299187+08:00"
+  "generated_at": "2026-12-24T03:30:44.108835+08:00"
 }

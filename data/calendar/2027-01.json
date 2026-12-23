@@ -22,6 +22,44 @@
         "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束"
       }
     ],
+    "2027-01-10": [
+      {
+        "action_id": "action-70061580e11479bc--end",
+        "activity_id": "activity-ccc491a6717626a7",
+        "at": "2027-01-10T18:00:00+08:00",
+        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+        "ip_name": "明日方舟",
+        "kind": "event_end",
+        "title": "主题快闪满赠特典迷你徽章组截止"
+      },
+      {
+        "action_id": "activity-ccc491a6717626a7--end",
+        "activity_id": "activity-ccc491a6717626a7",
+        "at": "2027-01-10T00:00:00+08:00",
+        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+        "ip_name": "明日方舟",
+        "kind": "event_end",
+        "title": "明日方舟「玲珑心愿」主题线下快闪活动结束"
+      },
+      {
+        "action_id": "action-d2715a8f2605f397--end",
+        "activity_id": "activity-723fe3c272d66618",
+        "at": "2027-01-10T23:59:00+08:00",
+        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+        "ip_name": "明日方舟",
+        "kind": "event_end",
+        "title": "明日方舟旗舰店满赠特典迷你徽章组截止"
+      },
+      {
+        "action_id": "activity-723fe3c272d66618--end",
+        "activity_id": "activity-723fe3c272d66618",
+        "at": "2027-01-10T00:00:00+08:00",
+        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+        "ip_name": "明日方舟",
+        "kind": "event_end",
+        "title": "明日方舟旗舰店「玲珑心愿」线上预售结束"
+      }
+    ],
     "2027-01-20": [
       {
         "action_id": "actions-02340639bdfb3b9d--end",
