@@ -157,7 +157,7 @@
           "date_only": null,
           "expected_at": "2026-12-24T12:00:00+08:00",
           "kind": "day_before",
-          "summary": "今天开放预约：第一阶段预约开启"
+          "summary": "明天开放预约：第一阶段预约开启"
         },
         {
           "action_id": "activity-723fe3c272d66618--start",
