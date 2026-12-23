@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-ccc491a6717626a7--end",
+  "activity_id": "activity-ccc491a6717626a7",
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-09",
+  "expected_at": "2027-01-10T00:00:00+08:00",
+  "expected_date": "2027-01-10",
+  "facts": {},
+  "id": "job-d0de67d38f4422a778c9",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-ccc491a6717626a7:activity-ccc491a6717626a7--end:deadline:2027-01-10T00:00:00+08:00",
+  "summary": "明天截止：明日方舟「玲珑心愿」主题线下快闪活动结束"
+}

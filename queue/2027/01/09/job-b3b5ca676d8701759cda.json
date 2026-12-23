@@ -1,0 +1,17 @@
+{
+  "action_id": "action-70061580e11479bc--end",
+  "activity_id": "activity-ccc491a6717626a7",
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-09",
+  "expected_at": "2027-01-10T18:00:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-b3b5ca676d8701759cda",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-ccc491a6717626a7:action-70061580e11479bc--end:deadline:2027-01-10T18:00:00+08:00",
+  "summary": "明天截止：主题快闪满赠特典迷你徽章组截止"
+}

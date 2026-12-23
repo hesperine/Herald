@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6580640",
+  "media_hashes": [
+    "478bc808c7f10ac38f5ad5d7106edc2a18610b9b820d722858df0ba997e7438f"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261222/115/6b2a769bb67c9879886cba76_65de0095.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6580640",
+    "content_hash": "230ad1fa9531524a26bc675c4a41236517cfb383501b26fe39b7bd07c2eb8f35",
+    "excerpt": "「玲珑心愿」特别纪念PV\n一片玲珑心上愿，且沐月华照梦圆。",
+    "first_seen_at": "2026-12-23T19:28:23.166024Z",
+    "id": "skland-6580640",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-23T12:27:37Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6580640"
+  },
+  "text": "「玲珑心愿」特别纪念PV\n一片玲珑心上愿，且沐月华照梦圆。"
+}

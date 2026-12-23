@@ -1,0 +1,242 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-4bd93df0d930ee452a415ae7",
+      "campaign_notice": false,
+      "campaign_title": "明日方舟 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "unconfirmed",
+      "ip_name": "明日方舟",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "原帖核查：内容为服务器闪断更新、限时活动、寻访与采购中心资源预载及卫戍协议调整，属于普通版本更新与维护，不涉及IP联动或线下活动。"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "arknights-official",
+          "account_name": "明日方舟官方公告",
+          "canonical_content_id": "6237",
+          "content_hash": "fb3f922aab89d6088cd4dc037d05872cec63e2429acba9c0c9020606b3ba486a",
+          "excerpt": "[明日方舟]12月23日20:30闪断更新公告\n感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年12月23日20:30 ~ 20:40期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在本次闪断更新时提前结束关卡。本次更新给各位玩家带来的不便，敬请谅解！\n闪断更新时间：\n2026年12月23日20:30 ~ 20:40 期间\n更新内容：\n◆「玲珑心愿」限时活动开启（12月23日20:27追加更新内容）\n◆12月30日04:00 跨年纪念签到活动资源预载\n◆12月24日04:00【跨年欢庆·中坚】寻访资源预载\n◆12月24日04:00【采购中心-通用凭证区&高级凭证区】更新资源预载\n◆12月31日04:00常驻【标准寻访】更新资源预载\n◆12月31日04:00【采购中心-高级凭证区】更新（可兑换干员：赫德雷、特克诺）资源预载\n◆2027年01月01日00:00【跨年欢庆·同心】寻访资源预载\n以上活动详情请参照官方相关公告\n◆01月01日04:00集成战略主题【沉沦者的黑流树海】源流堆栈、实践者列表及委托任务更新资源预载\n◆修复",
+          "first_seen_at": "2026-12-23T19:28:23.166024Z",
+          "id": "website-arknights-official-6237",
+          "is_official": true,
+          "kind": "website",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-23T10:30:00Z",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://ak.hypergryph.com/news/6237.html"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-82cdc450b2990607f013f2b1",
+      "campaign_notice": false,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本「来自胶卷的旅客」版本更新说明\n终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来……\n\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！\n\n▌更新及补偿说明\n4.8版本的持续时间为 2026/12/23 4.8版本更新后 - 2027/02/01 06:00。\n\n■更新时间\n2026/12/23 06:00开始，预计5个小时完成。\n\n■补偿说明\n●停服更新补偿\n补偿内容：星琼*300\n补偿对象：2026/12/23 06:00前，开拓等级≥4级的开拓者\n※领取时间截至4.8版本结束前。\n\n●问题修复补偿\n补偿内容：星琼*300\n补偿对象：2026/12/23 06:00前，开拓等级≥4级的开拓者\n※请开拓者于2027/01/22 23:59前上线收取邮件。\n\n以上补偿列车组将在更新完成后的5小时内，以游戏内邮件的形式为开拓者发放，请及时领取补偿。\n\n■更新方式\n●PC端：关闭游戏后，重启启动器并点击更新\n●安卓端：进入游戏后，按照游戏内弹窗提示完成更新\n●iOS端：进入App Store，点击更新\n\n▌版本全新内容\n1、全新剧情\n■开拓任"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "288909600",
+          "account_name": "崩坏星穹铁道",
+          "canonical_content_id": "80465121",
+          "content_hash": "627604a2527ad34bfc2b2927cc80b53ef56ec37d6ecc19a2535685f8285b10de",
+          "excerpt": "4.8版本「来自胶卷的旅客」版本更新说明\n终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来……\n\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！\n\n▌更新及补偿说明\n4.8版本的持续时间为 2026/12/23 4.8版本更新后 - 2027/02/01 06:00。\n\n■更新时间\n2026/12/23 06:00开始，预计5个小时完成。\n\n■补偿说明\n●停服更新补偿\n补偿内容：星琼*300\n补偿对象：2026/12/23 06:00前，开拓等级≥4级的开拓者\n※领取时间截至4.8版本结束前。\n\n●问题修复补偿\n补偿内容：星琼*300\n补偿对象：2026/12/23 06:00前，开拓等级≥4级的开拓者\n※请开拓者于2027/01/22 23:59前上线收取邮件。\n\n以上补偿列车组将在更新完成后的5小时内，以游戏内邮件的形式为开拓者发放，请及时领取补偿。\n\n■更新方式\n●PC端：关闭游戏后，重启启动器并点击更新\n●安卓端：进入游戏后，按照游戏内弹窗提示完成更新\n●iOS端：进入App Store，点击更新\n\n▌版本全新内容\n1、全新剧情\n■开拓任",
+          "first_seen_at": "2026-12-23T19:28:23.166024Z",
+          "id": "miyoushe-80465121",
+          "is_official": true,
+          "kind": "miyoushe",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-22T23:00:13Z",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://www.miyoushe.com/sr/article/80465121"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-bffdd8c7d6484f014b7d4b46",
+      "campaign_notice": false,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本「来自胶卷的旅客」已开启\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」的跃迁成功概率限时提升！登录游戏即可免费领取「耀嘉音（同谐•量子）」，完成「巡星之礼」7日签到还可获取星轨专票*10及随宠「伊埃斯」！开拓者可登录游戏体验新版本内容。\n同时，联动活动「二相乐园游梦记」也已开启！同异乡的旅客和她们的「嗯呢」同伴一同抵御尘灵入侵，可获取自塑尘脂、命运的足迹、星琼、开拓穿搭「鲨气腾腾」等奖励！\n爻光全新时装「时若浮光」及开拓穿搭「偶像能量」限时特惠中！还有组合礼盒「邦邦来袭」，购买即可获取联动头像、名片及聊天气泡！"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "288909600",
+          "account_name": "崩坏星穹铁道",
+          "canonical_content_id": "80468174",
+          "content_hash": "8cc8a390d6f203eb1386969d33f5acf5661771b222b0f97362a4617b932b19dc",
+          "excerpt": "4.8版本「来自胶卷的旅客」已开启\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」的跃迁成功概率限时提升！登录游戏即可免费领取「耀嘉音（同谐•量子）」，完成「巡星之礼」7日签到还可获取星轨专票*10及随宠「伊埃斯」！开拓者可登录游戏体验新版本内容。\n同时，联动活动「二相乐园游梦记」也已开启！同异乡的旅客和她们的「嗯呢」同伴一同抵御尘灵入侵，可获取自塑尘脂、命运的足迹、星琼、开拓穿搭「鲨气腾腾」等奖励！\n爻光全新时装「时若浮光」及开拓穿搭「偶像能量」限时特惠中！还有组合礼盒「邦邦来袭」，购买即可获取联动头像、名片及聊天气泡！",
+          "first_seen_at": "2026-12-23T19:28:23.166024Z",
+          "id": "miyoushe-80468174",
+          "is_official": true,
+          "kind": "miyoushe",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-23T03:00:14Z",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://www.miyoushe.com/sr/article/80468174"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "campaign_notice": true,
+      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
+      "detail_campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "extraction_status": null,
+      "ip_name": "明日方舟",
+      "reasons": [
+        {
+          "action_id": "action-b59c69bb5fa402b3",
+          "date_only": null,
+          "expected_at": "2026-12-25T12:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天需要关注：明日方舟旗舰店店铺立减12%"
+        },
+        {
+          "action_id": "action-d2715a8f2605f397",
+          "date_only": null,
+          "expected_at": "2026-12-25T12:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天需要关注：明日方舟旗舰店满赠特典迷你徽章组"
+        },
+        {
+          "action_id": "activity-ccc491a6717626a7--start",
+          "date_only": "2026-12-25",
+          "expected_at": "2026-12-25T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：明日方舟「玲珑心愿」主题线下快闪活动开始"
+        },
+        {
+          "action_id": "action-70061580e11479bc",
+          "date_only": null,
+          "expected_at": "2026-12-25T10:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天需要关注：主题快闪满赠特典迷你徽章组"
+        },
+        {
+          "action_id": "action-2aee51832580063e",
+          "date_only": null,
+          "expected_at": "2026-12-24T12:00:00+08:00",
+          "kind": "day_before",
+          "summary": "今天开放预约：第一阶段预约开启"
+        },
+        {
+          "action_id": "activity-723fe3c272d66618--start",
+          "date_only": "2026-12-25",
+          "expected_at": "2026-12-25T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：明日方舟旗舰店「玲珑心愿」线上预售开始"
+        },
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n明日方舟「玲珑心愿」主题线下快闪活动\n开始日期：2026-12-25\n截止日期：2027-01-10\n规则：本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。现场为阿米娅送上生日祝福，参与集章活动兑换奖励；「玲珑心愿」主题系列商品于本次线下快闪现货先行贩售。\n地点:city：成都\n明日方舟「玲珑心愿」主题线下快闪活动 / 第一阶段预约开启\n时间：2026-12-24T12:00:00+08:00\n规则：本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。\n适用范围：bilibili会员购和森空岛APP\n需预约：是\n明日方舟「玲珑心愿」主题线下快闪活动 / 主题快闪满赠特典迷你徽章组\n截止时间：2027-01-10T18:00:00+08:00\n时间：2026-12-25T10:00:00+08:00\n规则：活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。\n适用范围：明日方舟玲珑心愿：主题快闪\n明日方舟旗舰店「玲珑心愿」线上预售\n开始日期：2026-12-25\n截止日期：2027-01-10\n规则：玲珑心愿系列的部分新品，将于【明日方舟旗舰店】开启线上预售。\n地点:name：明日方舟旗舰店\n地点:online_platform：天猫\n明日方舟旗舰店「玲珑心愿」线上预售 / 明日方舟旗舰店满赠特典迷你徽章组\n截止时间：2027-01-10T23:59:00+08:00\n时间：2026-12-25T12:00:00+08:00\n规则：活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。\n适用范围：明日方舟旗舰店“玲珑心愿”任意商品\n明日方舟旗舰店「玲珑心愿」线上预售 / 明日方舟旗舰店店铺立减12%\n截止时间：2026-12-31T23:59:00+08:00\n规则：活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！\n适用范围：明日方舟旗舰店全店商品（部分商品除外，详见注意事项）"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "6168723566526",
+          "account_name": "明日方舟朝陇山",
+          "canonical_content_id": "6580652",
+          "content_hash": "e6c9469a8f07f6afc53d2a744add817c5f31634e7b6dcff256b330c2fde37d60",
+          "excerpt": "〓明日方舟「玲珑心愿」主题线下快闪活动〓即将开启\n「阿米娅，生日快乐。」\n【活动时间】：\n2026年12月25日~2027年1月10日\n【活动地点】：\n北京/上海/成都\n【现场活动】：\n为阿米娅送上生日祝福，参与集章活动兑换奖励！\n【贩售信息】：\n「玲珑心愿」主题系列商品登场！将于本次线下快闪现货先行贩售。\n【预约说明】：\n1.本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。森空岛预约入口由此进入：预约入口；\n2.第一阶段预约开启时间：2026年12月24日12:00，后续预约开启时间详见配图；\n3.预约方式及更多活动信息详见配图，周边商品贩售信息请持续关注",
+          "first_seen_at": "2026-12-23T19:28:23.166024Z",
+          "id": "skland-6580652",
+          "is_official": true,
+          "kind": "skland",
+          "media_hashes": [
+            "d86fd66a9319b531b345162c16ca1b3f7d93d0c61ef4282236c46d4ed37dbd76",
+            "6a520631530b3575d82e7e0d932c68d9f4b307c502c75b9e37bd45f138c42c8b",
+            "443e480fdce1f4830fb774d0a28a4a3f1a30d3bb5cbc6179dbf8f00c7262d501",
+            "b27dd3b73b7c151157db084080d4b4e6ef6c40bfba2c8469d3dbc77cd0af7091",
+            "a959184fbd4b90bc59815d3e575b0d71bda8b157f6aa3101ba4638feb8c42d4f"
+          ],
+          "media_urls": [
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a76e371da9572630b1b5b_96d20048.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a773fb300f0fce67448a9_96d20048.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a77495f0aad71ed62170a_91c496d2.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a77498bd9e2369b1822a0_004865de.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a77491595c939a00a1121_0095c241.webp"
+          ],
+          "published_at": "2026-12-23T12:30:11Z",
+          "summary": "宣布明日方舟「玲珑心愿」主题线下快闪将于2026年12月25日至2027年1月10日在北京、上海、成都举行，含集章兑换、现货先行贩售及全预约制，首轮预约12月24日12:00开启。",
+          "updated_at": null,
+          "url": "https://www.skland.com/article?id=6580652"
+        },
+        {
+          "account_id": "6168723566526",
+          "account_name": "明日方舟朝陇山",
+          "canonical_content_id": "6580703",
+          "content_hash": "4f8d9d9ab5dd0f7b12c2cce98779e6e7b041684f78f9c02136a6192bd96be904",
+          "excerpt": "〓朝陇山26 Dec.｜玲珑心愿〓上新\n如果，我们在月圆时分相遇——\n那一定是许下的心愿有了回应\n博士们好！\n\\\\ 2026年12月25日 ~ 2027年1月10日 //\n玲珑心愿系列的部分新品，将于【明日方舟玲珑心愿：主题快闪】现货先行，【明日方舟旗舰店】开启线上预售，详情如下：\n【满赠特典】\n1、明日方舟玲珑心愿：主题快闪\n2026年12月25日 10:00 ~ 2027年1月10日 18:00\n活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。\n2、明日方舟旗舰店\n2026年12月25日 12:00 ~ 2027年1月10日 23:59\n活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。\n【明日方舟旗舰店 店铺立减】\n2026年12月25日 12:00 ~ 2026年12月31日 23:59\n活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！\n天猫搜索：明日方舟旗舰店\n详情请继续阅读。",
+          "first_seen_at": "2026-12-23T19:28:23.166024Z",
+          "id": "skland-6580703",
+          "is_official": true,
+          "kind": "skland",
+          "media_hashes": [
+            "812f731f8e5375dd3ec5e532ad9deebf73e65405a4d0bd2a9543c5469d303b30",
+            "690991dae16785173aeba789fb7bf58bd7d00524632b36803d27d236fb0ac78e",
+            "82728f3ecbc6d3dc4909051caf95511500644a5b5766c8190a8c04b6c34effe9",
+            "651fda3bc663a218a08d25c4648ec859483c3c363bdf634ccd44380094d85166",
+            "b859448cce186d7787f52748e1e068491744080a3e74646e9541abad396bdb7e",
+            "d50856b36de0f4e1ca0e91a746941b609731b17665257d04b2d6de31ec6d25fd"
+          ],
+          "media_urls": [
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a795d36f5159f5f96d0ae_e71aef33.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a79b522dfdd5230d4029a_ef3391c4.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b7436f5159f5f96d0b0_65de0095.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b74f207eaf8c9af1cf3_e71aef33.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b881595c939a00a1126_65de0095.webp",
+            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b887f28ff306d973b02_96d20048.webp"
+          ],
+          "published_at": "2026-12-23T13:00:50Z",
+          "summary": "公布玲珑心愿系列新品在主题快闪现货先行、明日方舟旗舰店线上预售，并列出快闪与旗舰店满赠特典及旗舰店店铺立减活动的时间与规则。",
+          "updated_at": null,
+          "url": "https://www.skland.com/article?id=6580703"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-24"
+}

@@ -1,0 +1,15 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "detected_at": "2026-12-23T19:28:23.166024Z",
+  "field_paths": [],
+  "id": "chg-95d85a0b78074519",
+  "kind": "new_campaign",
+  "published_at": "2026-12-23T12:30:11Z",
+  "semantic_key": "campaign-328c452b295b66f0-70f1b534:new-campaign",
+  "source_ids": [
+    "skland-6580652",
+    "skland-6580703"
+  ],
+  "summary": "新增联动：明日方舟「玲珑心愿」主题线下快闪活动"
+}

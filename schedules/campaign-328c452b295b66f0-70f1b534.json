@@ -1,0 +1,50 @@
+{
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_revision": 1,
+  "jobs": [
+    {
+      "due_date": "2026-12-23",
+      "job_id": "job-f555aadc5c0dd818ad3f"
+    },
+    {
+      "due_date": "2026-12-24",
+      "job_id": "job-b0c8395b694af17b5dfb"
+    },
+    {
+      "due_date": "2026-12-24",
+      "job_id": "job-fe6f5408af9c8be8bb41"
+    },
+    {
+      "due_date": "2026-12-24",
+      "job_id": "job-e100708f95224f0faca5"
+    },
+    {
+      "due_date": "2026-12-24",
+      "job_id": "job-9c8c7d341378af55243a"
+    },
+    {
+      "due_date": "2026-12-24",
+      "job_id": "job-ad63c80277f6643e359c"
+    },
+    {
+      "due_date": "2026-12-30",
+      "job_id": "job-dbb15d4ab685753902de"
+    },
+    {
+      "due_date": "2027-01-09",
+      "job_id": "job-2484260b9d07be416a77"
+    },
+    {
+      "due_date": "2027-01-09",
+      "job_id": "job-d0de67d38f4422a778c9"
+    },
+    {
+      "due_date": "2027-01-09",
+      "job_id": "job-b3b5ca676d8701759cda"
+    },
+    {
+      "due_date": "2027-01-09",
+      "job_id": "job-18549264bd3ebcf4c87d"
+    }
+  ]
+}

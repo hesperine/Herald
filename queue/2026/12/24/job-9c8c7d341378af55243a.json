@@ -1,0 +1,17 @@
+{
+  "action_id": "action-b59c69bb5fa402b3",
+  "activity_id": "activity-723fe3c272d66618",
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2026-12-24",
+  "expected_at": "2026-12-25T12:00:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-9c8c7d341378af55243a",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-723fe3c272d66618:action-b59c69bb5fa402b3:day_before:2026-12-25T12:00:00+08:00",
+  "summary": "明天需要关注：明日方舟旗舰店店铺立减12%"
+}

@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-723fe3c272d66618--end",
+  "activity_id": "activity-723fe3c272d66618",
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-09",
+  "expected_at": "2027-01-10T00:00:00+08:00",
+  "expected_date": "2027-01-10",
+  "facts": {},
+  "id": "job-2484260b9d07be416a77",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-723fe3c272d66618:activity-723fe3c272d66618--end:deadline:2027-01-10T00:00:00+08:00",
+  "summary": "明天截止：明日方舟旗舰店「玲珑心愿」线上预售结束"
+}

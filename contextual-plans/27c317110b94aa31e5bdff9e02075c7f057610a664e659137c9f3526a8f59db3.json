@@ -1,0 +1,24 @@
+{
+  "completed": {
+    "0": "campaign-328c452b295b66f0-70f1b534"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6580652",
+          "skland-6580703"
+        ],
+        "partner": null,
+        "phrase": "明日方舟「玲珑心愿」主题线下快闪活动"
+      }
+    ],
+    "unconfirmed": [
+      {
+        "observation_id": "website-arknights-official-6237",
+        "reason": "内容为服务器闪断更新、限时活动、寻访与采购中心资源预载及卫戍协议调整，属于普通版本更新与维护，不涉及IP联动或线下活动。"
+      }
+    ]
+  }
+}

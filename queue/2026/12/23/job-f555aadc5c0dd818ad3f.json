@@ -1,0 +1,17 @@
+{
+  "action_id": "action-2aee51832580063e",
+  "activity_id": "activity-ccc491a6717626a7",
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2026-12-23",
+  "expected_at": "2026-12-24T12:00:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-f555aadc5c0dd818ad3f",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-ccc491a6717626a7:action-2aee51832580063e:day_before:2026-12-24T12:00:00+08:00",
+  "summary": "明天开放预约：第一阶段预约开启"
+}

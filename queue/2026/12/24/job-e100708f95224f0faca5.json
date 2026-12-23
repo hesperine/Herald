@@ -1,0 +1,17 @@
+{
+  "action_id": "action-70061580e11479bc",
+  "activity_id": "activity-ccc491a6717626a7",
+  "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2026-12-24",
+  "expected_at": "2026-12-25T10:00:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-e100708f95224f0faca5",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-ccc491a6717626a7:action-70061580e11479bc:day_before:2026-12-25T10:00:00+08:00",
+  "summary": "明天需要关注：主题快闪满赠特典迷你徽章组"
+}

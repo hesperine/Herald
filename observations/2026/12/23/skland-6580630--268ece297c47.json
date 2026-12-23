@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6580630",
+  "media_hashes": [
+    "d9db41ad0e828e1aa7d99baf9a03f8ce2d200ffcd8780f2a33938997fa64b136"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261222/115/6b2a73b66b08c34fa500ed29_004865de.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6580630",
+    "content_hash": "268ece297c4790cef31a832308f38c9d3c23e729b93a1360209670ac52887b6e",
+    "excerpt": "【星愿入笺】网页活动现已开启\n点击参与【星愿入笺】网页活动\n活动时间：12月23日20:00~1月23日03:59",
+    "first_seen_at": "2026-12-23T19:28:23.166024Z",
+    "id": "skland-6580630",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-23T12:27:33Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6580630"
+  },
+  "text": "【星愿入笺】网页活动现已开启\n点击参与【星愿入笺】网页活动\n活动时间：12月23日20:00~1月23日03:59"
+}

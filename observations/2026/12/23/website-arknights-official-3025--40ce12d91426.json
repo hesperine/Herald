@@ -1,0 +1,31 @@
+{
+  "extracted_media_text": [],
+  "id": "website-arknights-official-3025",
+  "media_hashes": [
+    "0fa7d432a524533c3afae710bda2cda320b75d7174d9b968c75c209a52987485"
+  ],
+  "media_urls": [
+    "https://web.hycdn.cn/upload/image/20261223/c8995e88c8aa64e97ec42476075adc21.png"
+  ],
+  "outbound_urls": [
+    "https://ak.hypergryph.com/activity/happy-birthday-amiya-2026?source_from=official"
+  ],
+  "source": {
+    "account_id": "arknights-official",
+    "account_name": "明日方舟官方公告",
+    "canonical_content_id": "3025",
+    "content_hash": "40ce12d914269e5c34b186cc503b6ada03061776fc1c69d86e2580886f3f1f09",
+    "excerpt": "《星愿入笺》网页活动开启\n《星愿入笺》网页活动现已开启，参与活动有机会获取精美实物奖励。\n活动链接：https://ak.hypergryph.com/activity/happy-birthday-amiya-2026?source_from=official\n活动时间：12月23日20:00~1月23日03:59",
+    "first_seen_at": "2026-12-23T19:28:23.166024Z",
+    "id": "website-arknights-official-3025",
+    "is_official": true,
+    "kind": "website",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-23T13:00:00Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://ak.hypergryph.com/news/3025.html"
+  },
+  "text": "《星愿入笺》网页活动开启\n《星愿入笺》网页活动现已开启，参与活动有机会获取精美实物奖励。\n活动链接：https://ak.hypergryph.com/activity/happy-birthday-amiya-2026?source_from=official\n活动时间：12月23日20:00~1月23日03:59"
+}
