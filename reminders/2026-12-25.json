@@ -1,0 +1,43 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-da94f24a7fd678dfb6d4e0cc",
+      "campaign_notice": false,
+      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n星旅留影 | 「请接受我的登台邀请。」\n致 我的老朋友，\n\n希望与欢笑的舞台已准备就绪，请接受我的登台邀请。\n\n与你合作的魔术一直以来都很完美，\n而今天你又会带来怎样的惊喜呢？我很期待~\n\n阿哈"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "288909600",
+          "account_name": "崩坏星穹铁道",
+          "canonical_content_id": "80504191",
+          "content_hash": "cec46fc40e0d4e8b6c05dbdfa884b2cb3c21e6bcfe6fd28f2aecdcee43981af3",
+          "excerpt": "星旅留影 | 「请接受我的登台邀请。」\n致 我的老朋友，\n\n希望与欢笑的舞台已准备就绪，请接受我的登台邀请。\n\n与你合作的魔术一直以来都很完美，\n而今天你又会带来怎样的惊喜呢？我很期待~\n\n阿哈",
+          "first_seen_at": "2026-12-24T19:25:23.145059Z",
+          "id": "miyoushe-80504191",
+          "is_official": true,
+          "kind": "miyoushe",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-24T16:00:13Z",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://www.miyoushe.com/sr/article/80504191"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-25"
+}

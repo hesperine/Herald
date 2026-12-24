@@ -1,0 +1,26 @@
+{
+  "completed": {},
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "website-honkai-star-rail-official-168450",
+          "miyoushe-80450324",
+          "website-honkai-star-rail-official-168449",
+          "miyoushe-80452264",
+          "miyoushe-80465121",
+          "miyoushe-80468174"
+        ],
+        "partner": "绝区零",
+        "phrase": "《崩坏：星穹铁道》×《绝区零》联动（4.8版本「来自胶卷的旅客」）"
+      }
+    ],
+    "unconfirmed": [
+      {
+        "observation_id": "miyoushe-80504191",
+        "reason": "「星旅留影」为阿哈主题角色/剧情宣传，未出现合作品牌、联动活动或线下活动信息，无法确认属于联动企划。"
+      }
+    ]
+  }
+}
