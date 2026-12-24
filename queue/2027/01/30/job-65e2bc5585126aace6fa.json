@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-343ca656c9395ed2--end",
+  "activity_id": "activity-343ca656c9395ed2",
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-30",
+  "expected_at": "2027-01-31T03:59:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-65e2bc5585126aace6fa",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-343ca656c9395ed2:activity-343ca656c9395ed2--end:deadline:2027-01-31T03:59:00+08:00",
+  "summary": "明天截止：「巡星之礼」签到活动结束"
+}

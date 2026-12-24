@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-0d00c4cb55d10997--end",
+  "activity_id": "activity-0d00c4cb55d10997",
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-31",
+  "expected_at": "2027-02-01T03:59:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-0ab3291d21d795f8410a",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-0d00c4cb55d10997:activity-0d00c4cb55d10997--end:deadline:2027-02-01T03:59:00+08:00",
+  "summary": "明天截止：「『嗯呢』乐园交响！」联动活动结束"
+}

@@ -41,11 +41,11 @@
     {
       "activity": null,
       "activity_id": null,
-      "campaign_id": "candidate-82cdc450b2990607f013f2b1",
-      "campaign_notice": false,
-      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
-      "detail_campaign_id": null,
-      "extraction_status": "pending",
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_notice": true,
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "detail_campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "extraction_status": "structured",
       "ip_name": "崩坏：星穹铁道",
       "reasons": [
         {
@@ -54,6 +54,13 @@
           "expected_at": null,
           "kind": "announcement",
           "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本「来自胶卷的旅客」版本更新说明\n终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来……\n\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！\n\n▌更新及补偿说明\n4.8版本的持续时间为 2026/12/23 4.8版本更新后 - 2027/02/01 06:00。\n\n■更新时间\n2026/12/23 06:00开始，预计5个小时完成。\n\n■补偿说明\n●停服更新补偿\n补偿内容：星琼*300\n补偿对象：2026/12/23 06:00前，开拓等级≥4级的开拓者\n※领取时间截至4.8版本结束前。\n\n●问题修复补偿\n补偿内容：星琼*300\n补偿对象：2026/12/23 06:00前，开拓等级≥4级的开拓者\n※请开拓者于2027/01/22 23:59前上线收取邮件。\n\n以上补偿列车组将在更新完成后的5小时内，以游戏内邮件的形式为开拓者发放，请及时领取补偿。\n\n■更新方式\n●PC端：关闭游戏后，重启启动器并点击更新\n●安卓端：进入游戏后，按照游戏内弹窗提示完成更新\n●iOS端：进入App Store，点击更新\n\n▌版本全新内容\n1、全新剧情\n■开拓任"
+        },
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本「来自胶卷的旅客」已开启\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」的跃迁成功概率限时提升！登录游戏即可免费领取「耀嘉音（同谐•量子）」，完成「巡星之礼」7日签到还可获取星轨专票*10及随宠「伊埃斯」！开拓者可登录游戏体验新版本内容。\n同时，联动活动「二相乐园游梦记」也已开启！同异乡的旅客和她们的「嗯呢」同伴一同抵御尘灵入侵，可获取自塑尘脂、命运的足迹、星琼、开拓穿搭「鲨气腾腾」等奖励！\n爻光全新时装「时若浮光」及开拓穿搭「偶像能量」限时特惠中！还有组合礼盒「邦邦来袭」，购买即可获取联动头像、名片及聊天气泡！"
         }
       ],
       "sources": [
@@ -67,34 +74,17 @@
           "id": "miyoushe-80465121",
           "is_official": true,
           "kind": "miyoushe",
-          "media_hashes": [],
-          "media_urls": [],
+          "media_hashes": [
+            "c545648cf64be616d6a2cc8a218427da3e79feab92ea5a54eb00fcf6b15ec954"
+          ],
+          "media_urls": [
+            "https://upload-bbs.miyoushe.com/upload/2026/12/22/288909600/2d0c6e8e3862f157709e92c8dd5eb5d2_1964752258198484135.png"
+          ],
           "published_at": "2026-12-22T23:00:13Z",
-          "summary": null,
+          "summary": "米游社发布4.8版本「来自胶卷的旅客」版本更新说明，包含联动角色艾莲、耀嘉音与光锥、联动活动「『嗯呢』乐园交响！」「交错的旋律」「巡星之礼」及随宠「伊埃斯」等版本内容。",
           "updated_at": null,
           "url": "https://www.miyoushe.com/sr/article/80465121"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "candidate-bffdd8c7d6484f014b7d4b46",
-      "campaign_notice": false,
-      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
-      "detail_campaign_id": null,
-      "extraction_status": "pending",
-      "ip_name": "崩坏：星穹铁道",
-      "reasons": [
-        {
-          "action_id": null,
-          "date_only": null,
-          "expected_at": null,
-          "kind": "announcement",
-          "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本「来自胶卷的旅客」已开启\n亲爱的开拓者：\n欢迎来到4.8版本「来自胶卷的旅客」！限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」的跃迁成功概率限时提升！登录游戏即可免费领取「耀嘉音（同谐•量子）」，完成「巡星之礼」7日签到还可获取星轨专票*10及随宠「伊埃斯」！开拓者可登录游戏体验新版本内容。\n同时，联动活动「二相乐园游梦记」也已开启！同异乡的旅客和她们的「嗯呢」同伴一同抵御尘灵入侵，可获取自塑尘脂、命运的足迹、星琼、开拓穿搭「鲨气腾腾」等奖励！\n爻光全新时装「时若浮光」及开拓穿搭「偶像能量」限时特惠中！还有组合礼盒「邦邦来袭」，购买即可获取联动头像、名片及聊天气泡！"
-        }
-      ],
-      "sources": [
+        },
         {
           "account_id": "288909600",
           "account_name": "崩坏星穹铁道",
@@ -105,10 +95,14 @@
           "id": "miyoushe-80468174",
           "is_official": true,
           "kind": "miyoushe",
-          "media_hashes": [],
-          "media_urls": [],
+          "media_hashes": [
+            "66bb1fd5bf64dfd6fd9c5859d366ed7fb1f60aa813b98502e1f9683b8e3d8a33"
+          ],
+          "media_urls": [
+            "https://upload-bbs.miyoushe.com/upload/2026/12/22/288909600/bb3cce6feb3eaa40468848394775aa39_8600222754992807539.png"
+          ],
           "published_at": "2026-12-23T03:00:14Z",
-          "summary": null,
+          "summary": "米游社宣布4.8版本「来自胶卷的旅客」已开启，联动活动「二相乐园游梦记」同步开启，登录可免费领取耀嘉音，完成「巡星之礼」签到可获取星轨专票及随宠「伊埃斯」。",
           "updated_at": null,
           "url": "https://www.miyoushe.com/sr/article/80468174"
         }

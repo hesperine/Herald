@@ -1,6 +1,8 @@
 {
-  "campaign_id": null,
-  "campaign_ids": [],
+  "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+  "campaign_ids": [
+    "campaign-088817ae96bf8f7f-afce333c"
+  ],
   "detected_at": "2026-12-23T19:28:23.166024Z",
   "facts": {},
   "id": "candidate-82cdc450b2990607f013f2b1",
@@ -28,5 +30,5 @@
       "url": "https://www.miyoushe.com/sr/article/80465121"
     }
   ],
-  "status": "pending"
+  "status": "structured"
 }
