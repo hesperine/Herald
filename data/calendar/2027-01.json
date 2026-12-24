@@ -70,6 +70,17 @@
         "kind": "event_end",
         "title": "联动定制头像框「甘甜雪花」兑换截止"
       }
+    ],
+    "2027-01-31": [
+      {
+        "action_id": "activity-343ca656c9395ed2--end",
+        "activity_id": "activity-343ca656c9395ed2",
+        "at": "2027-01-31T03:59:00+08:00",
+        "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+        "ip_name": "崩坏：星穹铁道",
+        "kind": "event_end",
+        "title": "「巡星之礼」签到活动结束"
+      }
     ]
   }
 }

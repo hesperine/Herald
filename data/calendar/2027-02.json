@@ -1,0 +1,15 @@
+{
+  "days": {
+    "2027-02-01": [
+      {
+        "action_id": "activity-0d00c4cb55d10997--end",
+        "activity_id": "activity-0d00c4cb55d10997",
+        "at": "2027-02-01T03:59:00+08:00",
+        "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+        "ip_name": "崩坏：星穹铁道",
+        "kind": "event_end",
+        "title": "「『嗯呢』乐园交响！」联动活动结束"
+      }
+    ]
+  }
+}

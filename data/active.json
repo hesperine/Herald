@@ -4,6 +4,53 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-1cdafb1ec747fedf",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "艾莲与耀嘉音版本上线"
+        },
+        {
+          "end_at": "2027-02-01T03:59:00+08:00",
+          "id": "activity-0d00c4cb55d10997",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「『嗯呢』乐园交响！」联动活动"
+        },
+        {
+          "end_at": null,
+          "id": "activity-0a1aa8b7179fdef2",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「交错的旋律」登录领取活动"
+        },
+        {
+          "end_at": "2027-01-31T03:59:00+08:00",
+          "id": "activity-343ca656c9395ed2",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「巡星之礼」签到活动"
+        }
+      ],
+      "id": "campaign-088817ae96bf8f7f-afce333c",
+      "ip_name": "崩坏：星穹铁道",
+      "ip_slug": "honkai-star-rail",
+      "partner": "绝区零",
+      "status": "details_pending",
+      "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "updated_at": "2026-12-24T20:27:44.510540+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-ccc491a6717626a7",
           "kind": "popup",
           "reachability": "unknown",
@@ -28,26 +75,6 @@
       "status": "details_pending",
       "title": "明日方舟「玲珑心愿」主题线下快闪活动",
       "updated_at": "2026-12-23T19:28:23.166024+00:00"
-    },
-    {
-      "activities": [
-        {
-          "end_at": null,
-          "id": "activity-1cdafb1ec747fedf",
-          "kind": "in_game",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "艾莲与耀嘉音版本上线"
-        }
-      ],
-      "id": "campaign-088817ae96bf8f7f-afce333c",
-      "ip_name": "崩坏：星穹铁道",
-      "ip_slug": "honkai-star-rail",
-      "partner": "绝区零",
-      "status": "details_pending",
-      "title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
-      "updated_at": "2026-12-20T17:37:23.188773+00:00"
     },
     {
       "activities": [
@@ -1147,6 +1174,174 @@
         "title": "联动定制头像框「甘甜雪花」兑换截止"
       },
       "url": "event.html?id=campaign-3302d7e79db4b203-62055d07#activity-activity-fbb195125825e5b2"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": "2027-01-31T03:59:00+08:00",
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[2].title",
+            "quote": "■巡星之礼",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[2].kind",
+            "quote": "活动期间，每日登录游戏即可获得签到奖励。完成7日签到累计可领取星轨专票*10及联动随宠「伊埃斯」！",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[2].start_date",
+            "quote": "活动时间：4.8版本更新后 - 2027/01/31 03:59",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[2].end_at",
+            "quote": "活动时间：4.8版本更新后 - 2027/01/31 03:59",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[2].rules",
+            "quote": "活动期间，每日登录游戏即可获得签到奖励。完成7日签到累计可领取星轨专票*10及联动随宠「伊埃斯」！",
+            "source_id": "website-honkai-star-rail-official-168450"
+          }
+        ],
+        "id": "activity-343ca656c9395ed2",
+        "kind": "in_game",
+        "related_offers": null,
+        "rules": "活动期间每日登录游戏即可获得签到奖励；完成7日签到累计可领取星轨专票*10及联动随宠「伊埃斯」。",
+        "start_at": null,
+        "start_date": "2026-12-23",
+        "status": "details_pending",
+        "title": "「巡星之礼」签到活动",
+        "uncertainties": [
+          "开始时刻原文为「4.8版本更新后」，具体更新完成时刻未在版本更新说明中给出。"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "ip_name": "崩坏：星穹铁道",
+      "next": {
+        "at": "2027-01-31T03:59:00+08:00",
+        "date": null,
+        "title": "「巡星之礼」签到活动结束"
+      },
+      "url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-343ca656c9395ed2"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": "2027-02-01T03:59:00+08:00",
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "本次的联动活动「『嗯呢』乐园交响！」会随剧情推进同步展开。",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[0].kind",
+            "quote": "本次的联动活动「『嗯呢』乐园交响！」会随剧情推进同步展开。",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[0].start_date",
+            "quote": "2026/12/23 4.8版本更新后 - 2027/02/01 03:59",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[0].end_at",
+            "quote": "2026/12/23 4.8版本更新后 - 2027/02/01 03:59",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "参与条件\n开拓等级≥3级",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "完成危机悬赏，还可获得开拓穿搭-头饰「鲨气腾腾」等奖励！",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "限时活动结束后，开拓者将无法获取活动期间的限时奖励，但仍可前往场景「异容所」体验活动并获取常驻奖励。",
+            "source_id": "website-honkai-star-rail-official-168450"
+          }
+        ],
+        "id": "activity-0d00c4cb55d10997",
+        "kind": "in_game",
+        "related_offers": null,
+        "rules": "参与条件：开拓等级≥3级；活动随开拓续闻「二相乐园游梦记」推进同步展开；接受耀嘉音的委托，指挥邦布们对抗失控的尘灵并找回走散的朋友；完成危机悬赏可获得开拓穿搭-头饰「鲨气腾腾」等常驻奖励；限时活动结束后无法获取限时奖励，但仍可前往场景「异容所」体验活动并获取常驻奖励。",
+        "start_at": null,
+        "start_date": "2026-12-23",
+        "status": "details_pending",
+        "title": "「『嗯呢』乐园交响！」联动活动",
+        "uncertainties": [
+          "开始时刻原文为「4.8版本更新后」，具体更新完成时刻未在活动说明中给出。",
+          "限时奖励与常驻奖励的具体清单需查看图片，正文未完整列出。"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "ip_name": "崩坏：星穹铁道",
+      "next": {
+        "at": "2027-02-01T03:59:00+08:00",
+        "date": null,
+        "title": "「『嗯呢』乐园交响！」联动活动结束"
+      },
+      "url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-0d00c4cb55d10997"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[1].title",
+            "quote": "「交错的旋律」活动说明",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[1].kind",
+            "quote": "活动期间，开拓者登录游戏，即可免费领取联动限定5星角色「耀嘉音（同谐•量子）」*1及其直升60级的养成材料补给。",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[1].start_date",
+            "quote": "2026/12/23 4.8版本更新后 - 5.0版本结束前",
+            "source_id": "website-honkai-star-rail-official-168450"
+          },
+          {
+            "field_path": "activities[1].rules",
+            "quote": "活动期间，开拓者登录游戏，即可免费领取联动限定5星角色「耀嘉音（同谐•量子）」*1及其直升60级的养成材料补给。",
+            "source_id": "website-honkai-star-rail-official-168450"
+          }
+        ],
+        "id": "activity-0a1aa8b7179fdef2",
+        "kind": "in_game",
+        "related_offers": null,
+        "rules": "参与条件：开拓等级≥3级；活动期间登录游戏即可免费领取联动限定5星角色「耀嘉音（同谐•量子）」*1及其直升60级的养成材料补给。",
+        "start_at": null,
+        "start_date": "2026-12-23",
+        "status": "details_pending",
+        "title": "「交错的旋律」登录领取活动",
+        "uncertainties": [
+          "开始时刻原文为「4.8版本更新后」，具体更新完成时刻未在活动说明中给出。",
+          "结束时间原文为「5.0版本结束前」，无法换算为具体日期。"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "ip_name": "崩坏：星穹铁道",
+      "next": null,
+      "url": "event.html?id=campaign-088817ae96bf8f7f-afce333c#activity-activity-0a1aa8b7179fdef2"
     },
     {
       "activity": {
@@ -2325,5 +2520,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-25T03:27:02.424006+08:00"
+  "generated_at": "2026-12-25T04:27:53.038131+08:00"
 }

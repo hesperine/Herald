@@ -3,10 +3,10 @@
     {
       "activity": null,
       "activity_id": null,
-      "campaign_id": "candidate-3a8e983822d05086d39617b8",
-      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
-      "detail_url": null,
-      "extraction_status": "pending",
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "detail_url": "event.html?id=campaign-088817ae96bf8f7f-afce333c",
+      "extraction_status": "structured",
       "ip_name": "崩坏：星穹铁道",
       "reasons": [
         {
@@ -15,50 +15,14 @@
           "expected_at": null,
           "kind": "announcement",
           "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本活动跃迁（其一）\n亲爱的开拓者：\n《绝区零》联动限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」与限定5星光锥「雨天请勿排班（毁灭）」「闪亮如她（同谐）」跃迁成功概率限时提升，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」与4星光锥「别让世界静下来（智识）」「决心如汗珠般闪耀（虚无）」「两个人的演唱会（存护）」跃迁成功概率限时提升，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/02/01 03:59。\n限定5星角色「知更鸟•晴歌（记忆•风）」与限定5星光锥「你将起身歌唱（记忆）」将会返场，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/01/13 11:59。\n\n▌「深海勿扰」「流光定影•雨天请勿排班」活动跃迁\n● 「深海勿扰」角色活动跃迁期间，《绝区零》联动限定5星角色「艾莲（毁灭•冰）」，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」跃迁成功概率限时提升。\n\n● 「流光定影•雨天请勿排班」光锥活动跃迁期间，限定5星光锥「雨天请勿排班（毁灭）」，4星光锥「别让世界静下来（智"
-        }
-      ],
-      "sources": [
-        {
-          "account_name": "崩坏星穹铁道",
-          "summary": null,
-          "url": "https://www.miyoushe.com/sr/article/80452264"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "candidate-5acf409cf4922205792d0552",
-      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
-      "detail_url": null,
-      "extraction_status": "pending",
-      "ip_name": "崩坏：星穹铁道",
-      "reasons": [
+        },
         {
           "action_id": null,
           "date_only": null,
           "expected_at": null,
           "kind": "announcement",
           "summary": "发现联动相关信息（待解析，请以原帖为准）\n4.8版本活动跃迁（其一）\n亲爱的开拓者：\n《绝区零》联动限定5星角色「艾莲（毁灭•冰）」「耀嘉音（同谐•量子）」与限定5星光锥「雨天请勿排班（毁灭）」「闪亮如她（同谐）」跃迁成功概率限时提升，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」与4星光锥「别让世界静下来（智识）」「决心如汗珠般闪耀（虚无）」「两个人的演唱会（存护）」跃迁成功概率限时提升，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/02/01 03:59。\n限定5星角色「知更鸟•晴歌（记忆•风）」与限定5星光锥「你将起身歌唱（记忆）」将会返场，跃迁时间为 2026/12/23 4.8版本更新后 - 2027/01/13 11:59。\n▌「深海勿扰」「流光定影•雨天请勿排班」活动跃迁\n● 「深海勿扰」角色活动跃迁期间，《绝区零》联动限定5星角色「艾莲（毁灭•冰）」，4星角色「娜塔莎（丰饶•物理）」「佩拉（虚无•冰）」「寒鸦（同谐•物理）」跃迁成功概率限时提升。\n● 「流光定影•雨天请勿排班」光锥活动跃迁期间，限定5星光锥「雨天请勿排班（毁灭）」，4星光锥「别让世界静下来（智识）"
-        }
-      ],
-      "sources": [
-        {
-          "account_name": "崩坏：星穹铁道官方公告",
-          "summary": null,
-          "url": "https://sr.mihoyo.com/news/168449"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "candidate-c8373950939385f14da74848",
-      "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
-      "detail_url": null,
-      "extraction_status": "pending",
-      "ip_name": "崩坏：星穹铁道",
-      "reasons": [
+        },
         {
           "action_id": null,
           "date_only": null,
@@ -69,13 +33,23 @@
       ],
       "sources": [
         {
+          "account_name": "崩坏星穹铁道",
+          "summary": "米游社发布4.8版本活动跃迁（其一），内容与官网公告一致，公布艾莲、耀嘉音及联动光锥的跃迁时间与概率提升规则。",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        },
+        {
           "account_name": "崩坏：星穹铁道官方公告",
-          "summary": null,
+          "summary": "官方公告4.8版本活动跃迁（其一），公布《绝区零》联动限定5星角色艾莲、耀嘉音及限定光锥的跃迁时间与概率提升规则，并含角色试用活动。",
+          "url": "https://sr.mihoyo.com/news/168449"
+        },
+        {
+          "account_name": "崩坏：星穹铁道官方公告",
+          "summary": "官方公告「二相乐园游梦记」活动说明，介绍联动活动「『嗯呢』乐园交响！」的限时活动期、参与条件与奖励，以及「交错的旋律」登录免费领取耀嘉音及养成材料。",
           "url": "https://sr.mihoyo.com/news/168450"
         },
         {
           "account_name": "崩坏星穹铁道",
-          "summary": null,
+          "summary": "米游社发布「二相乐园游梦记」活动说明，内容与官网公告一致，包含联动活动「『嗯呢』乐园交响！」的限时活动期、奖励及「交错的旋律」免费领取耀嘉音。",
           "url": "https://www.miyoushe.com/sr/article/80450324"
         }
       ]

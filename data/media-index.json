@@ -456,6 +456,111 @@
       "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/167179/c3fb169de9594eeb0a3e3e11ed18fec7_6492603280718012438.jpg"
     },
     {
+      "asset_path": "assets/media/5249bcb8cb72d712fd2a06c59b222abac015a9ad4890db1572942145b18291ec.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "5249bcb8cb72d712fd2a06c59b222abac015a9ad4890db1572942145b18291ec",
+      "size_bytes": 234993,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/2054dc6cf4ca676c918c8541724a1c0e_7211183854872947661.jpg"
+    },
+    {
+      "asset_path": "assets/media/5f625138b74d83d71fefb8d1254f8b5e59fdd9defcd70d99d18953feb8f45d84.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "5f625138b74d83d71fefb8d1254f8b5e59fdd9defcd70d99d18953feb8f45d84",
+      "size_bytes": 726107,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/2f11863f871aa3fd67d67f08e1353c9d_3586607191011632214.jpg"
+    },
+    {
+      "asset_path": "assets/media/37ce6cf225ee88efc76f7f23d27e3317678ea643abe52afe117377bdb521a5cb.png",
+      "content_type": "image/png",
+      "sha256": "37ce6cf225ee88efc76f7f23d27e3317678ea643abe52afe117377bdb521a5cb",
+      "size_bytes": 75591,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/4cae83f28b33093a5726a5ec069dd1e6_249454730794232184.png"
+    },
+    {
+      "asset_path": "assets/media/2312db7d74cae213b0912c0d51a2cbede38e26da8a99ec5cfaa301d93cae41fe.png",
+      "content_type": "image/png",
+      "sha256": "2312db7d74cae213b0912c0d51a2cbede38e26da8a99ec5cfaa301d93cae41fe",
+      "size_bytes": 73619,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/59f7c5c4cd3d406f95660fc3e23f6f27_4230454474175550515.png"
+    },
+    {
+      "asset_path": "assets/media/ec4e8aa741e41fa09fe7e39e6c0dd3d7775bfe2076230574ae23325b173e65e5.png",
+      "content_type": "image/png",
+      "sha256": "ec4e8aa741e41fa09fe7e39e6c0dd3d7775bfe2076230574ae23325b173e65e5",
+      "size_bytes": 75961,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/74aa760e130ef3cf5d88c3deb9c63820_2020337822878944381.png"
+    },
+    {
+      "asset_path": "assets/media/d4857ff43cd004ee5b5939e36ab903d81b333cbc325d231207effc49dc7da0e6.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "d4857ff43cd004ee5b5939e36ab903d81b333cbc325d231207effc49dc7da0e6",
+      "size_bytes": 63706,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/7865e44c0f2b29f251832ab81cfde864_1899395456890344697.jpeg"
+    },
+    {
+      "asset_path": "assets/media/4c4550d43d0cf553fad171beb6ffe57e16fa01f4efef9d91b8b43a0f79936c4f.png",
+      "content_type": "image/png",
+      "sha256": "4c4550d43d0cf553fad171beb6ffe57e16fa01f4efef9d91b8b43a0f79936c4f",
+      "size_bytes": 70697,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/8bdbfa27bcc6d1085185fae0f994c887_7930553734701494967.png"
+    },
+    {
+      "asset_path": "assets/media/57c120921c2be53971bc97223eb8ea975bf989bd36aa0c0b3fda28b530a799a3.png",
+      "content_type": "image/png",
+      "sha256": "57c120921c2be53971bc97223eb8ea975bf989bd36aa0c0b3fda28b530a799a3",
+      "size_bytes": 69570,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/93eba8b001d758e370e6a023c27406e7_4221094063508976382.png"
+    },
+    {
+      "asset_path": "assets/media/019693f925a3bcdc604794397f68487e076c0279a9a2725939515cc4733135f5.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "019693f925a3bcdc604794397f68487e076c0279a9a2725939515cc4733135f5",
+      "size_bytes": 237314,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/ce00458ceb0df1ae7cf94eee776b8d2f_1046201297621309563.jpg"
+    },
+    {
+      "asset_path": "assets/media/ee8784d2c925037241dcbde79870545be7e3e3275aca16a0dd820b50157d222e.png",
+      "content_type": "image/png",
+      "sha256": "ee8784d2c925037241dcbde79870545be7e3e3275aca16a0dd820b50157d222e",
+      "size_bytes": 71841,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/ce7af2eeadfc1589a43eb104a12c300f_6058545345181608326.png"
+    },
+    {
+      "asset_path": "assets/media/205dbafc45ebbd38f3ca66de2854113b8cdbe78d41878db299d89f2549d4beee.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "205dbafc45ebbd38f3ca66de2854113b8cdbe78d41878db299d89f2549d4beee",
+      "size_bytes": 103755,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168449/de79e52cafc739516e688a5a354982e2_9137064241385681541.jpg"
+    },
+    {
+      "asset_path": "assets/media/3335e9e2c6c80187d8a191fbb7e109f8db57fc11a3752fa6597fe29a2e66f885.png",
+      "content_type": "image/png",
+      "sha256": "3335e9e2c6c80187d8a191fbb7e109f8db57fc11a3752fa6597fe29a2e66f885",
+      "size_bytes": 94408,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168450/01971b726a29cf9085c291e0cdb3c436_5246877613314538281.png"
+    },
+    {
+      "asset_path": "assets/media/c8dd2dab0679d59969988de501a9f590575346e2eaf21846ada0e2acecd6fb8e.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c8dd2dab0679d59969988de501a9f590575346e2eaf21846ada0e2acecd6fb8e",
+      "size_bytes": 542086,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168450/315bb5bca80486b5a6c2b0cf27074cf6_1982505514703301036.jpg"
+    },
+    {
+      "asset_path": "assets/media/15827dcf59ea383e7bb2e65aa892b5a1179fa6ccb820a16e2aca4b502c13a4df.png",
+      "content_type": "image/png",
+      "sha256": "15827dcf59ea383e7bb2e65aa892b5a1179fa6ccb820a16e2aca4b502c13a4df",
+      "size_bytes": 95366,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168450/75c2132c2f07cd05eecdcc17ea285a49_3290595969172528229.png"
+    },
+    {
+      "asset_path": "assets/media/6edd4fd238d1108a11de7d1682dd70223ba0411c18342bd784f39529eeabba43.png",
+      "content_type": "image/png",
+      "sha256": "6edd4fd238d1108a11de7d1682dd70223ba0411c18342bd784f39529eeabba43",
+      "size_bytes": 107169,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168450/dac84da0ee7df806d4fb22c14b036cd4_384094419052920282.png"
+    },
+    {
       "asset_path": "assets/media/799d97f7c5cdca4eec23f9a44236ffa67ea041d385ac76ce078b117c0012a051.jpg",
       "content_type": "image/jpeg",
       "sha256": "799d97f7c5cdca4eec23f9a44236ffa67ea041d385ac76ce078b117c0012a051",
@@ -671,6 +776,125 @@
       "sha256": "f75f573d143163924a7f3a9c95312380b46f1aa524f80351c056be18d5b10444",
       "size_bytes": 3677764,
       "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/20/288909600/0d8dbf560d05b1ee1fe17dfc4e65e992_4031840082325603134.png"
+    },
+    {
+      "asset_path": "assets/media/1e9ac31274510ddabee2347e3b65f042be6cc524157557253774c888b8dcc774.png",
+      "content_type": "image/png",
+      "sha256": "1e9ac31274510ddabee2347e3b65f042be6cc524157557253774c888b8dcc774",
+      "size_bytes": 63316,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/053923c4133b4c58cf1350dcbf0a630d_947541763923216666.png"
+    },
+    {
+      "asset_path": "assets/media/75b130451d16e56ef2e98e72aa038ba70e38ad499f5c05fb1db7a07bac3b3efd.png",
+      "content_type": "image/png",
+      "sha256": "75b130451d16e56ef2e98e72aa038ba70e38ad499f5c05fb1db7a07bac3b3efd",
+      "size_bytes": 105432,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/2669d6305077e69e7119217856fedb0d_5550447305555607258.png"
+    },
+    {
+      "asset_path": "assets/media/5d7b3ce5a2265d0e6a0322ba3dd8a98314b4a8ffb6b5d7154ad53fd56af968e5.png",
+      "content_type": "image/png",
+      "sha256": "5d7b3ce5a2265d0e6a0322ba3dd8a98314b4a8ffb6b5d7154ad53fd56af968e5",
+      "size_bytes": 65704,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/3a9cad54b39ead9d4efdc17ca5b77ecc_8491614518202808742.png"
+    },
+    {
+      "asset_path": "assets/media/d19b9f693570ae76c47425e8ebe70732a140f5946b440bc2fea060acdfd4a6bc.png",
+      "content_type": "image/png",
+      "sha256": "d19b9f693570ae76c47425e8ebe70732a140f5946b440bc2fea060acdfd4a6bc",
+      "size_bytes": 67218,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/4ac6b1d53877caf6ccf09dad46d00dc7_7138896327935897432.png"
+    },
+    {
+      "asset_path": "assets/media/e275072811e104fad9c83e2a22afd6876698dcda9b66558c07af9dd66b00aa00.png",
+      "content_type": "image/png",
+      "sha256": "e275072811e104fad9c83e2a22afd6876698dcda9b66558c07af9dd66b00aa00",
+      "size_bytes": 410367,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/567f7f6c6eed3e25cce5339e46676ecc_267481967583987117.png"
+    },
+    {
+      "asset_path": "assets/media/32c6088045aa15618243810b69144572236a37e2b613a6f32900a3c8b0a7bcdd.png",
+      "content_type": "image/png",
+      "sha256": "32c6088045aa15618243810b69144572236a37e2b613a6f32900a3c8b0a7bcdd",
+      "size_bytes": 435644,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/7654bf1d69a82775debe24bb177889c0_7274865439322039591.png"
+    },
+    {
+      "asset_path": "assets/media/64489b52be09841ec8766566b7c3e8d6e48463a4a8c9cfa52df54c7f0321aa4e.png",
+      "content_type": "image/png",
+      "sha256": "64489b52be09841ec8766566b7c3e8d6e48463a4a8c9cfa52df54c7f0321aa4e",
+      "size_bytes": 69618,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/842e830dd565319ca0b9fe5796a6cfe2_1181377827761433869.png"
+    },
+    {
+      "asset_path": "assets/media/0fbc16159ce7a0ce7f6b0348428145ae0efc5c7efc0a762b0bff0aa37bbf45d4.png",
+      "content_type": "image/png",
+      "sha256": "0fbc16159ce7a0ce7f6b0348428145ae0efc5c7efc0a762b0bff0aa37bbf45d4",
+      "size_bytes": 107994,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/9a8d09eadcfb41660c837e9fbd3f291e_3721435491769976778.png"
+    },
+    {
+      "asset_path": "assets/media/4e07a76358780ccee88ca148f8b54359fc1111cc68be7febc1229d63967ae99e.png",
+      "content_type": "image/png",
+      "sha256": "4e07a76358780ccee88ca148f8b54359fc1111cc68be7febc1229d63967ae99e",
+      "size_bytes": 119991,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/b6b5fcca3378eff480cc77103ca46934_5053710739429847101.png"
+    },
+    {
+      "asset_path": "assets/media/dcd87843f362a0c82e629a4de5d1ee723403745c3ac62548f52f310307407a06.png",
+      "content_type": "image/png",
+      "sha256": "dcd87843f362a0c82e629a4de5d1ee723403745c3ac62548f52f310307407a06",
+      "size_bytes": 5200057,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/bbb4e15d2a100b649611f3de3439857a_6308815728624952756.png"
+    },
+    {
+      "asset_path": "assets/media/7d127084f319950b3aa249249b2bbc27b9893cc7bbe941aee22ecbadecdb7645.png",
+      "content_type": "image/png",
+      "sha256": "7d127084f319950b3aa249249b2bbc27b9893cc7bbe941aee22ecbadecdb7645",
+      "size_bytes": 64374,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/c977449d0c833d4b5912293ea8838f8b_5474489312822814250.png"
+    },
+    {
+      "asset_path": "assets/media/89b0145a1b5daa7782cd3b1b1b006351939ec13b503e75cb3bf11c98bea143f6.png",
+      "content_type": "image/png",
+      "sha256": "89b0145a1b5daa7782cd3b1b1b006351939ec13b503e75cb3bf11c98bea143f6",
+      "size_bytes": 69183,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/cc84192dbb7984f6eea1671e6b2ac37b_3185426784914353252.png"
+    },
+    {
+      "asset_path": "assets/media/06e86fa984cbd614fe70b2eaf936b3987168712c19cd7f3132e19c75ad415cdc.png",
+      "content_type": "image/png",
+      "sha256": "06e86fa984cbd614fe70b2eaf936b3987168712c19cd7f3132e19c75ad415cdc",
+      "size_bytes": 387581,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/d84bceb629959829eecc1eba85be996b_3405114013666276079.png"
+    },
+    {
+      "asset_path": "assets/media/b1336ce035a948f4d1ff790e035fa64ad7e8e240271a9aea2c0575a744e97238.png",
+      "content_type": "image/png",
+      "sha256": "b1336ce035a948f4d1ff790e035fa64ad7e8e240271a9aea2c0575a744e97238",
+      "size_bytes": 400949,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/dfa9ed3475525c1d2ced3884efc54b03_6053214394941669767.png"
+    },
+    {
+      "asset_path": "assets/media/7f25d064c1e38f86dcd163edbf530cd59cabd504d7d428bd1e33b3debe8081e4.png",
+      "content_type": "image/png",
+      "sha256": "7f25d064c1e38f86dcd163edbf530cd59cabd504d7d428bd1e33b3debe8081e4",
+      "size_bytes": 69721,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/21/288909600/e6ba3b604ff0fe99b0f8305e3182a0e3_9214755187168742417.png"
+    },
+    {
+      "asset_path": "assets/media/c36c2a5ac16dc63818cc80faf6d5758760ece7f941c4d6df19723d86fcf977d0.png",
+      "content_type": "image/png",
+      "sha256": "c36c2a5ac16dc63818cc80faf6d5758760ece7f941c4d6df19723d86fcf977d0",
+      "size_bytes": 431951,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/22/288909600/2d0c6e8e3862f157709e92c8dd5eb5d2_1964752258198484135.png"
+    },
+    {
+      "asset_path": "assets/media/f0603d1b089ac2fa170146cd25b4f8e38c87f4fb42a5ad6a3c1d71be042e2f9e.png",
+      "content_type": "image/png",
+      "sha256": "f0603d1b089ac2fa170146cd25b4f8e38c87f4fb42a5ad6a3c1d71be042e2f9e",
+      "size_bytes": 3021744,
+      "source_url": "https://upload-bbs.miyoushe.com/upload/2026/12/22/288909600/bb3cce6feb3eaa40468848394775aa39_8600222754992807539.png"
     }
   ]
 }

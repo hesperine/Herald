@@ -6,7 +6,7 @@
       "campaign_id": "candidate-da94f24a7fd678dfb6d4e0cc",
       "campaign_title": "崩坏：星穹铁道 · 候选联动信息",
       "detail_url": null,
-      "extraction_status": "pending",
+      "extraction_status": "unconfirmed",
       "ip_name": "崩坏：星穹铁道",
       "reasons": [
         {
@@ -15,6 +15,13 @@
           "expected_at": null,
           "kind": "announcement",
           "summary": "发现联动相关信息（待解析，请以原帖为准）\n星旅留影 | 「请接受我的登台邀请。」\n致 我的老朋友，\n\n希望与欢笑的舞台已准备就绪，请接受我的登台邀请。\n\n与你合作的魔术一直以来都很完美，\n而今天你又会带来怎样的惊喜呢？我很期待~\n\n阿哈"
+        },
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "原帖核查：「星旅留影」为阿哈主题角色/剧情宣传，未出现合作品牌、联动活动或线下活动信息，无法确认属于联动企划。"
         }
       ],
       "sources": [
@@ -22,6 +29,71 @@
           "account_name": "崩坏星穹铁道",
           "summary": null,
           "url": "https://www.miyoushe.com/sr/article/80504191"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-088817ae96bf8f7f-afce333c",
+      "campaign_title": "崩坏：星穹铁道 × 绝区零「萌物大乱斗」线下展览",
+      "detail_url": "event.html?id=campaign-088817ae96bf8f7f-afce333c",
+      "extraction_status": null,
+      "ip_name": "崩坏：星穹铁道",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "update",
+          "summary": "活动更新\n「『嗯呢』乐园交响！」联动活动\n开始日期：2026-12-23\n截止时间：2027-02-01T03:59:00+08:00\n规则：参与条件：开拓等级≥3级；活动随开拓续闻「二相乐园游梦记」推进同步展开；接受耀嘉音的委托，指挥邦布们对抗失控的尘灵并找回走散的朋友；完成危机悬赏可获得开拓穿搭-头饰「鲨气腾腾」等常驻奖励；限时活动结束后无法获取限时奖励，但仍可前往场景「异容所」体验活动并获取常驻奖励。\n「交错的旋律」登录领取活动\n开始日期：2026-12-23\n规则：参与条件：开拓等级≥3级；活动期间登录游戏即可免费领取联动限定5星角色「耀嘉音（同谐•量子）」*1及其直升60级的养成材料补给。\n「巡星之礼」签到活动\n开始日期：2026-12-23\n截止时间：2027-01-31T03:59:00+08:00\n规则：活动期间每日登录游戏即可获得签到奖励；完成7日签到累计可领取星轨专票*10及联动随宠「伊埃斯」。"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方宣布《崩坏：星穹铁道》×《绝区零》联动将于4.8版本正式上线，艾莲与耀嘉音将登陆星穹列车，更多内容待公布。",
+          "url": "https://www.miyoushe.com/sr/article/78286787"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方公布「萌物大乱斗」线下展览情报：12月18日至23日在上海徐汇鑫耀·光环Live东区b1中庭设打卡装置，现场周边需预约限量发放，预约玩家可投票决定常驻气模造型。",
+          "url": "https://www.miyoushe.com/sr/article/80182214"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "官方发布《崩坏：星穹铁道》×《绝区零》联动PV「戏剧之王」，并公布艾莲、耀嘉音、星神★阿哈、爻光、帕姆等中文配音信息。",
+          "url": "https://www.miyoushe.com/sr/article/80409124"
+        },
+        {
+          "account_name": "崩坏：星穹铁道官方公告",
+          "summary": "官方公告「二相乐园游梦记」活动说明，介绍联动活动「『嗯呢』乐园交响！」的限时活动期、参与条件与奖励，以及「交错的旋律」登录免费领取耀嘉音及养成材料。",
+          "url": "https://sr.mihoyo.com/news/168450"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "米游社发布「二相乐园游梦记」活动说明，内容与官网公告一致，包含联动活动「『嗯呢』乐园交响！」的限时活动期、奖励及「交错的旋律」免费领取耀嘉音。",
+          "url": "https://www.miyoushe.com/sr/article/80450324"
+        },
+        {
+          "account_name": "崩坏：星穹铁道官方公告",
+          "summary": "官方公告4.8版本活动跃迁（其一），公布《绝区零》联动限定5星角色艾莲、耀嘉音及限定光锥的跃迁时间与概率提升规则，并含角色试用活动。",
+          "url": "https://sr.mihoyo.com/news/168449"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "米游社发布4.8版本活动跃迁（其一），内容与官网公告一致，公布艾莲、耀嘉音及联动光锥的跃迁时间与概率提升规则。",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "米游社发布4.8版本「来自胶卷的旅客」版本更新说明，包含联动角色艾莲、耀嘉音与光锥、联动活动「『嗯呢』乐园交响！」「交错的旋律」「巡星之礼」及随宠「伊埃斯」等版本内容。",
+          "url": "https://www.miyoushe.com/sr/article/80465121"
+        },
+        {
+          "account_name": "崩坏星穹铁道",
+          "summary": "米游社宣布4.8版本「来自胶卷的旅客」已开启，联动活动「二相乐园游梦记」同步开启，登录可免费领取耀嘉音，完成「巡星之礼」签到可获取星轨专票及随宠「伊埃斯」。",
+          "url": "https://www.miyoushe.com/sr/article/80468174"
         }
       ]
     }
