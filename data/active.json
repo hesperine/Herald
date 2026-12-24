@@ -388,6 +388,228 @@
       "activity": {
         "actions": [
           {
+            "at": "2026-12-25T12:00:00+08:00",
+            "cancelled": false,
+            "end_at": "2027-01-10T23:59:00+08:00",
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[1].actions[0].kind",
+                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].at",
+                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].end_at",
+                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].rules",
+                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[0].scope",
+                "quote": "2、明日方舟旗舰店",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "action-d2715a8f2605f397",
+            "kind": "gift",
+            "platform": "天猫",
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "scope": "明日方舟旗舰店“玲珑心愿”任意商品",
+            "start_date": null,
+            "title": "明日方舟旗舰店满赠特典迷你徽章组",
+            "url": null
+          },
+          {
+            "at": "2026-12-25T12:00:00+08:00",
+            "cancelled": false,
+            "end_at": "2026-12-31T23:59:00+08:00",
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[1].actions[1].kind",
+                "quote": "购买任意单件商品即可享受立减12%优惠！",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].at",
+                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].end_at",
+                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].rules",
+                "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].actions[1].scope",
+                "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "action-b59c69bb5fa402b3",
+            "kind": "discount",
+            "platform": "天猫",
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
+            "scope": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+            "start_date": null,
+            "title": "明日方舟旗舰店店铺立减12%",
+            "url": null
+          }
+        ],
+        "end_at": null,
+        "end_date": "2027-01-10",
+        "evidence": [
+          {
+            "field_path": "activities[1].kind",
+            "quote": "【明日方舟旗舰店】开启线上预售",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].start_date",
+            "quote": "2026年12月25日 ~ 2027年1月10日",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].end_date",
+            "quote": "2026年12月25日 ~ 2027年1月10日",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].venues[0].name",
+            "quote": "【明日方舟旗舰店】开启线上预售",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].venues[0].online_platform",
+            "quote": "天猫搜索：明日方舟旗舰店",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].kind",
+            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].at",
+            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].end_at",
+            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].rules",
+            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[0].scope",
+            "quote": "2、明日方舟旗舰店",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].kind",
+            "quote": "购买任意单件商品即可享受立减12%优惠！",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].at",
+            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].end_at",
+            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].rules",
+            "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
+            "source_id": "skland-6580652"
+          },
+          {
+            "field_path": "activities[1].actions[1].scope",
+            "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+            "source_id": "skland-6580652"
+          }
+        ],
+        "id": "activity-723fe3c272d66618",
+        "kind": "online",
+        "related_offers": null,
+        "rules": "玲珑心愿系列的部分新品，将于【明日方舟旗舰店】开启线上预售。",
+        "start_at": null,
+        "start_date": "2026-12-25",
+        "status": "details_pending",
+        "title": "明日方舟旗舰店「玲珑心愿」线上预售",
+        "uncertainties": [
+          "线上预售的具体开启时刻正文未说明，仅给出日期区间。"
+        ],
+        "venues": [
+          {
+            "address": null,
+            "business_hours": null,
+            "city": null,
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[1].venues[0].name",
+                "quote": "【明日方舟旗舰店】开启线上预售",
+                "source_id": "skland-6580652"
+              },
+              {
+                "field_path": "activities[1].venues[0].online_platform",
+                "quote": "天猫搜索：明日方舟旗舰店",
+                "source_id": "skland-6580652"
+              }
+            ],
+            "id": "venue-9a3089ee7bbc321c",
+            "name": "明日方舟旗舰店",
+            "nationwide": false,
+            "online_platform": "天猫",
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
+      "ip_name": "明日方舟",
+      "next": {
+        "at": "2026-12-25T00:00:00+08:00",
+        "date": "2026-12-25",
+        "title": "明日方舟旗舰店「玲珑心愿」线上预售开始"
+      },
+      "url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-723fe3c272d66618"
+    },
+    {
+      "activity": {
+        "actions": [
+          {
             "at": "2026-12-24T12:00:00+08:00",
             "cancelled": false,
             "end_at": null,
@@ -642,233 +864,11 @@
       "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
       "ip_name": "明日方舟",
       "next": {
-        "at": "2026-12-24T12:00:00+08:00",
-        "date": null,
-        "title": "第一阶段预约开启"
-      },
-      "url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-ccc491a6717626a7"
-    },
-    {
-      "activity": {
-        "actions": [
-          {
-            "at": "2026-12-25T12:00:00+08:00",
-            "cancelled": false,
-            "end_at": "2027-01-10T23:59:00+08:00",
-            "end_condition": null,
-            "end_date": null,
-            "ended": false,
-            "evidence": [
-              {
-                "field_path": "activities[1].actions[0].kind",
-                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[0].at",
-                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[0].end_at",
-                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[0].rules",
-                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[0].scope",
-                "quote": "2、明日方舟旗舰店",
-                "source_id": "skland-6580652"
-              }
-            ],
-            "id": "action-d2715a8f2605f397",
-            "kind": "gift",
-            "platform": "天猫",
-            "quantity_limit": null,
-            "requires_reservation": null,
-            "requires_rush": null,
-            "rules": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-            "scope": "明日方舟旗舰店“玲珑心愿”任意商品",
-            "start_date": null,
-            "title": "明日方舟旗舰店满赠特典迷你徽章组",
-            "url": null
-          },
-          {
-            "at": "2026-12-25T12:00:00+08:00",
-            "cancelled": false,
-            "end_at": "2026-12-31T23:59:00+08:00",
-            "end_condition": null,
-            "end_date": null,
-            "ended": false,
-            "evidence": [
-              {
-                "field_path": "activities[1].actions[1].kind",
-                "quote": "购买任意单件商品即可享受立减12%优惠！",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[1].at",
-                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[1].end_at",
-                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[1].rules",
-                "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[1].scope",
-                "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
-                "source_id": "skland-6580652"
-              }
-            ],
-            "id": "action-b59c69bb5fa402b3",
-            "kind": "discount",
-            "platform": "天猫",
-            "quantity_limit": null,
-            "requires_reservation": null,
-            "requires_rush": null,
-            "rules": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
-            "scope": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
-            "start_date": null,
-            "title": "明日方舟旗舰店店铺立减12%",
-            "url": null
-          }
-        ],
-        "end_at": null,
-        "end_date": "2027-01-10",
-        "evidence": [
-          {
-            "field_path": "activities[1].kind",
-            "quote": "【明日方舟旗舰店】开启线上预售",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].start_date",
-            "quote": "2026年12月25日 ~ 2027年1月10日",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].end_date",
-            "quote": "2026年12月25日 ~ 2027年1月10日",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].venues[0].name",
-            "quote": "【明日方舟旗舰店】开启线上预售",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].venues[0].online_platform",
-            "quote": "天猫搜索：明日方舟旗舰店",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[0].kind",
-            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[0].at",
-            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[0].end_at",
-            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[0].rules",
-            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[0].scope",
-            "quote": "2、明日方舟旗舰店",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[1].kind",
-            "quote": "购买任意单件商品即可享受立减12%优惠！",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[1].at",
-            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[1].end_at",
-            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[1].rules",
-            "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
-            "source_id": "skland-6580652"
-          },
-          {
-            "field_path": "activities[1].actions[1].scope",
-            "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
-            "source_id": "skland-6580652"
-          }
-        ],
-        "id": "activity-723fe3c272d66618",
-        "kind": "online",
-        "related_offers": null,
-        "rules": "玲珑心愿系列的部分新品，将于【明日方舟旗舰店】开启线上预售。",
-        "start_at": null,
-        "start_date": "2026-12-25",
-        "status": "details_pending",
-        "title": "明日方舟旗舰店「玲珑心愿」线上预售",
-        "uncertainties": [
-          "线上预售的具体开启时刻正文未说明，仅给出日期区间。"
-        ],
-        "venues": [
-          {
-            "address": null,
-            "business_hours": null,
-            "city": null,
-            "country": "CN",
-            "evidence": [
-              {
-                "field_path": "activities[1].venues[0].name",
-                "quote": "【明日方舟旗舰店】开启线上预售",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].venues[0].online_platform",
-                "quote": "天猫搜索：明日方舟旗舰店",
-                "source_id": "skland-6580652"
-              }
-            ],
-            "id": "venue-9a3089ee7bbc321c",
-            "name": "明日方舟旗舰店",
-            "nationwide": false,
-            "online_platform": "天猫",
-            "province": null
-          }
-        ]
-      },
-      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
-      "ip_name": "明日方舟",
-      "next": {
         "at": "2026-12-25T00:00:00+08:00",
         "date": "2026-12-25",
-        "title": "明日方舟旗舰店「玲珑心愿」线上预售开始"
+        "title": "明日方舟「玲珑心愿」主题线下快闪活动开始"
       },
-      "url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-723fe3c272d66618"
+      "url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-ccc491a6717626a7"
     },
     {
       "activity": {
@@ -2325,5 +2325,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-24T07:41:34.937703+08:00"
+  "generated_at": "2026-12-25T03:27:02.424006+08:00"
 }

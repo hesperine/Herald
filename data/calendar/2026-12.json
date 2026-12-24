@@ -1,16 +1,5 @@
 {
   "days": {
-    "2026-12-24": [
-      {
-        "action_id": "action-2aee51832580063e",
-        "activity_id": "activity-ccc491a6717626a7",
-        "at": "2026-12-24T12:00:00+08:00",
-        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-        "ip_name": "明日方舟",
-        "kind": "reservation_open",
-        "title": "第一阶段预约开启"
-      }
-    ],
     "2026-12-25": [
       {
         "action_id": "action-70061580e11479bc",
