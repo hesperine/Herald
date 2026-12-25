@@ -2,6 +2,15 @@
   "days": {
     "2027-01-01": [
       {
+        "action_id": "activity-45fde9c05ba5bd70--start",
+        "activity_id": "activity-45fde9c05ba5bd70",
+        "at": "2027-01-01T00:00:00+08:00",
+        "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+        "ip_name": "明日方舟：终末地",
+        "kind": "event_start",
+        "title": "《明日方舟：终末地》一周年庆典主题快闪开始"
+      },
+      {
         "action_id": "activity-fae63b954ff5dc43--start",
         "activity_id": "activity-fae63b954ff5dc43",
         "at": "2027-01-01T00:00:00+08:00",
@@ -69,6 +78,17 @@
         "ip_name": "明日方舟：终末地",
         "kind": "event_end",
         "title": "联动定制头像框「甘甜雪花」兑换截止"
+      }
+    ],
+    "2027-01-30": [
+      {
+        "action_id": "activity-45fde9c05ba5bd70--end",
+        "activity_id": "activity-45fde9c05ba5bd70",
+        "at": "2027-01-30T00:00:00+08:00",
+        "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+        "ip_name": "明日方舟：终末地",
+        "kind": "event_end",
+        "title": "《明日方舟：终末地》一周年庆典主题快闪结束"
       }
     ],
     "2027-01-31": [

@@ -1,5 +1,16 @@
 {
   "days": {
+    "2026-12-27": [
+      {
+        "action_id": "action-c6be80293921bfac",
+        "activity_id": "activity-45fde9c05ba5bd70",
+        "at": "2026-12-27T19:00:00+08:00",
+        "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+        "ip_name": "明日方舟：终末地",
+        "kind": "reservation_open",
+        "title": "周边快闪店预约开启"
+      }
+    ],
     "2026-12-31": [
       {
         "action_id": "action-b59c69bb5fa402b3--end",

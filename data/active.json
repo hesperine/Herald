@@ -4,6 +4,26 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-45fde9c05ba5bd70",
+          "kind": "popup",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "《明日方舟：终末地》一周年庆典主题快闪"
+        }
+      ],
+      "id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": null,
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》一周年庆典主题快闪",
+      "updated_at": "2026-12-25T20:23:42.119413+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-1cdafb1ec747fedf",
           "kind": "in_game",
           "reachability": "unknown",
@@ -411,6 +431,373 @@
     }
   ],
   "cards": [
+    {
+      "activity": {
+        "actions": [
+          {
+            "at": null,
+            "cancelled": false,
+            "end_at": null,
+            "end_condition": "每日奖品数量有限，先到先得",
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[0].kind",
+                "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[0].rules",
+                "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[0].quantity_limit",
+                "quote": "每日奖品数量有限，先到先得，请勿重复领取",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[0].end_condition",
+                "quote": "每日奖品数量有限，先到先得",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[0].requires_rush",
+                "quote": "每日奖品数量有限，先到先得",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "action-0eb0cc6f634e31ef",
+            "kind": "gift",
+            "platform": null,
+            "quantity_limit": "每日奖品数量有限",
+            "requires_reservation": null,
+            "requires_rush": true,
+            "rules": "前往打卡区域参与活动，即可获得一周年主题明信片*1；每日奖品数量有限，先到先得，请勿重复领取，活动特典如有问题请现场联系工作人员处理。",
+            "scope": "主题快闪打卡区域",
+            "start_date": null,
+            "title": "打卡活动赠一周年主题明信片",
+            "url": null
+          },
+          {
+            "at": null,
+            "cancelled": false,
+            "end_at": null,
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[1].kind",
+                "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[1].rules",
+                "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[1].rules",
+                "quote": "单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[1].scope",
+                "quote": "活动期间在主题快闪店现场单笔订单消费满219元",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "action-600743df4ddc5d9a",
+            "kind": "gift",
+            "platform": null,
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1；单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+            "scope": "主题快闪店现场",
+            "start_date": null,
+            "title": "快闪店现场单笔消费满219元赠工艺镭射卡",
+            "url": null
+          },
+          {
+            "at": "2026-12-27T19:00:00+08:00",
+            "cancelled": false,
+            "end_at": null,
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[2].kind",
+                "quote": "【预约开启时间】\n2026年12月27日 19:00",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[2].at",
+                "quote": "2026年12月27日 19:00",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[2].platform",
+                "quote": "次元GO活动预约小程序",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[2].requires_reservation",
+                "quote": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "action-c6be80293921bfac",
+            "kind": "reservation_open",
+            "platform": "次元GO活动预约小程序",
+            "quantity_limit": null,
+            "requires_reservation": true,
+            "requires_rush": null,
+            "rules": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，请以官方后续公告为准；现场将根据人流情况机动开放临时预约名额。",
+            "scope": "周边快闪店",
+            "start_date": null,
+            "title": "周边快闪店预约开启",
+            "url": null
+          }
+        ],
+        "end_at": null,
+        "end_date": "2027-01-30",
+        "evidence": [
+          {
+            "field_path": "activities[0].kind",
+            "quote": "一周年庆典主题快闪即将开启！",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].start_date",
+            "quote": "2027年1月1日-2027年1月30日",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].end_date",
+            "quote": "2027年1月1日-2027年1月30日",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].venues[0].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].venues[1].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].venues[2].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].venues[3].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].venues[4].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "其中广州场为1月1日至1月28日",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，请以官方后续公告为准",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[0].kind",
+            "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[0].rules",
+            "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[0].quantity_limit",
+            "quote": "每日奖品数量有限，先到先得，请勿重复领取",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[0].end_condition",
+            "quote": "每日奖品数量有限，先到先得",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[0].requires_rush",
+            "quote": "每日奖品数量有限，先到先得",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].kind",
+            "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].rules",
+            "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].rules",
+            "quote": "单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].scope",
+            "quote": "活动期间在主题快闪店现场单笔订单消费满219元",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].kind",
+            "quote": "【预约开启时间】\n2026年12月27日 19:00",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].at",
+            "quote": "2026年12月27日 19:00",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].platform",
+            "quote": "次元GO活动预约小程序",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].requires_reservation",
+            "quote": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制",
+            "source_id": "skland-6593243"
+          }
+        ],
+        "id": "activity-45fde9c05ba5bd70",
+        "kind": "popup",
+        "related_offers": null,
+        "rules": "活动地点为北京、上海、广州、深圳、重庆；其中广州场为2027年1月1日至1月28日。2027年1月1日至1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，以官方后续公告为准；现场将根据人流情况机动开放临时预约名额。",
+        "start_at": null,
+        "start_date": "2027-01-01",
+        "status": "details_pending",
+        "title": "《明日方舟：终末地》一周年庆典主题快闪",
+        "uncertainties": [
+          "广州场结束日期为2027年1月28日，其余城市结束日期为2027年1月30日。",
+          "2027年1月4日起的预约安排将根据现场情况调整，具体安排待官方后续公告。",
+          "详细预约方式、活动详情及贩售清单见配图，正文未展开。"
+        ],
+        "venues": [
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "北京",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[0].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-b0ff40ded4bc5399",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "上海",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[1].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-6750224235d467f8",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "广州",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[2].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-13477331fa367ab3",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "深圳",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[3].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-d4238810c3053acf",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "重庆",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[4].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-612596d49a27c4c5",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+      "campaign_title": "《明日方舟：终末地》一周年庆典主题快闪",
+      "ip_name": "明日方舟：终末地",
+      "next": {
+        "at": "2026-12-27T19:00:00+08:00",
+        "date": null,
+        "title": "周边快闪店预约开启"
+      },
+      "url": "event.html?id=campaign-bd28c7eed7bdc4f5-a88c29e0#activity-activity-45fde9c05ba5bd70"
+    },
     {
       "activity": {
         "actions": [
@@ -2520,5 +2907,5 @@
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
     }
   ],
-  "generated_at": "2026-12-26T03:13:37.025186+08:00"
+  "generated_at": "2026-12-26T04:23:49.776264+08:00"
 }
