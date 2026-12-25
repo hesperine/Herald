@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6593865",
+  "media_hashes": [
+    "5bddb65bd19c8ef3a95ba3d658b696e169f448ffa2f0727950fb0a4cf0cd12e5"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261224/113/6b2d3d25b058bb4821077684_96d20048.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6593865",
+    "content_hash": "f55aa590be0216bc6ae91554fc7dc78c2b906ddfe7300f34df9c9d14056b954a",
+    "excerpt": "这次把礼物藏在这里吧！第一个找到的会是谁呢……？\n这次把礼物藏在这里吧！第一个找到的会是谁呢……？",
+    "first_seen_at": "2026-12-25T19:13:01.225759Z",
+    "id": "skland-6593865",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-25T03:00:31Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6593865"
+  },
+  "text": "这次把礼物藏在这里吧！第一个找到的会是谁呢……？\n这次把礼物藏在这里吧！第一个找到的会是谁呢……？"
+}

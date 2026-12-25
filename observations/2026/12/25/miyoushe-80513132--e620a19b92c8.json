@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80513132",
+  "media_hashes": [
+    "0b1ef063c453bf0431042d8a328a40a182aeb3ce887ba9e42c9a9014e786aab9"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/24/288909600/e4f4433577c1631531ef255ea59c402c_5097389125535505385.png"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80513132",
+    "content_hash": "e620a19b92c8d91b6499f22cb73134b19dea21b7bb69c888c9fcf6a407757a82",
+    "excerpt": "星穹美学速递：艾莲\n「与其多余解释，不如用行动证明。」",
+    "first_seen_at": "2026-12-25T19:13:01.225759Z",
+    "id": "miyoushe-80513132",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-25T05:00:11Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80513132"
+  },
+  "text": "星穹美学速递：艾莲\n「与其多余解释，不如用行动证明。」"
+}

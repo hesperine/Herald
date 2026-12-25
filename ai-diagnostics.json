@@ -1,4 +1,41 @@
 {
-  "entries": [],
-  "run_at": "2026-12-24T23:23:59.342008+00:00"
+  "entries": [
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 0.489,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "route_campaigns",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 2051,
+        "total_tokens": 2101
+      }
+    },
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 5.834,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "resolve_campaign",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 2637,
+        "prompt_tokens": 5036,
+        "total_tokens": 7673
+      }
+    },
+    {
+      "category": "validation",
+      "code": "date_requires_field_evidence",
+      "exception_type": "ValueError",
+      "finish_reason": null,
+      "operation": "resolve_campaign",
+      "stage": "reconciliation"
+    }
+  ],
+  "run_at": "2026-12-25T19:13:01.225759+00:00"
 }
