@@ -1,6 +1,8 @@
 {
-  "campaign_id": null,
-  "campaign_ids": [],
+  "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+  "campaign_ids": [
+    "campaign-bd28c7eed7bdc4f5-a88c29e0"
+  ],
   "detected_at": "2026-12-25T19:13:01.225759Z",
   "facts": {},
   "id": "candidate-b33965182b79320249d5e68b",
@@ -28,5 +30,5 @@
       "url": "https://www.skland.com/article?id=6593243"
     }
   ],
-  "status": "pending"
+  "status": "structured"
 }

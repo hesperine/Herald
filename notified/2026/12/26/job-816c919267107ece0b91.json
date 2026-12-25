@@ -1,0 +1,12 @@
+{
+  "campaign_id": null,
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [],
+  "delivery_day": "2026-12-26",
+  "facts": {},
+  "job_id": "job-816c919267107ece0b91",
+  "public_text": "",
+  "semantic_key": "schedule:activity-45fde9c05ba5bd70:action-c6be80293921bfac:day_before:2026-12-27T19:00:00+08:00",
+  "sent_at": "2026-12-25T20:23:49.776264Z"
+}

@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-45fde9c05ba5bd70--end",
+  "activity_id": "activity-45fde9c05ba5bd70",
+  "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-29",
+  "expected_at": "2027-01-30T00:00:00+08:00",
+  "expected_date": "2027-01-30",
+  "facts": {},
+  "id": "job-10dd81ebf6ed6189e36c",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-45fde9c05ba5bd70:activity-45fde9c05ba5bd70--end:deadline:2027-01-30T00:00:00+08:00",
+  "summary": "明天截止：《明日方舟：终末地》一周年庆典主题快闪结束"
+}

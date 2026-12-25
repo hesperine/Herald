@@ -1,0 +1,42 @@
+{
+  "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [
+    "candidate-b33965182b79320249d5e68b"
+  ],
+  "delivery_day": "2026-12-26",
+  "facts": {
+    "action-0eb0cc6f634e31ef:事项": "打卡活动赠一周年主题明信片",
+    "action-0eb0cc6f634e31ef:已取消": "False",
+    "action-0eb0cc6f634e31ef:已结束": "False",
+    "action-0eb0cc6f634e31ef:数量限制": "每日奖品数量有限",
+    "action-0eb0cc6f634e31ef:结束条件": "每日奖品数量有限，先到先得",
+    "action-0eb0cc6f634e31ef:规则": "前往打卡区域参与活动，即可获得一周年主题明信片*1；每日奖品数量有限，先到先得，请勿重复领取，活动特典如有问题请现场联系工作人员处理。",
+    "action-0eb0cc6f634e31ef:适用范围": "主题快闪打卡区域",
+    "action-0eb0cc6f634e31ef:需抢购": "True",
+    "action-600743df4ddc5d9a:事项": "快闪店现场单笔消费满219元赠工艺镭射卡",
+    "action-600743df4ddc5d9a:已取消": "False",
+    "action-600743df4ddc5d9a:已结束": "False",
+    "action-600743df4ddc5d9a:规则": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1；单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+    "action-600743df4ddc5d9a:适用范围": "主题快闪店现场",
+    "action-c6be80293921bfac:事项": "周边快闪店预约开启",
+    "action-c6be80293921bfac:已取消": "False",
+    "action-c6be80293921bfac:已结束": "False",
+    "action-c6be80293921bfac:时间": "2026-12-27T19:00:00+08:00",
+    "action-c6be80293921bfac:规则": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，请以官方后续公告为准；现场将根据人流情况机动开放临时预约名额。",
+    "action-c6be80293921bfac:适用范围": "周边快闪店",
+    "action-c6be80293921bfac:需预约": "True",
+    "activity-45fde9c05ba5bd70:地点:city": "重庆",
+    "activity-45fde9c05ba5bd70:开始日期": "2027-01-01",
+    "activity-45fde9c05ba5bd70:截止日期": "2027-01-30",
+    "activity-45fde9c05ba5bd70:活动": "《明日方舟：终末地》一周年庆典主题快闪",
+    "activity-45fde9c05ba5bd70:状态": "active",
+    "activity-45fde9c05ba5bd70:规则": "活动地点为北京、上海、广州、深圳、重庆；其中广州场为2027年1月1日至1月28日。2027年1月1日至1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，以官方后续公告为准；现场将根据人流情况机动开放临时预约名额。",
+    "campaign:状态": "active"
+  },
+  "job_id": "notice-3efc4e428fcf58a822f450a4",
+  "public_text": "",
+  "semantic_key": "notice-3efc4e428fcf58a822f450a4",
+  "sent_at": "2026-12-25T20:23:49.776264Z"
+}
