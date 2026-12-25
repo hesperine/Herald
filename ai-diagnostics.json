@@ -1,19 +1,4 @@
 {
-  "entries": [
-    {
-      "attempt": 1,
-      "code": "ok",
-      "elapsed_seconds": 5.906,
-      "finish_reason": "stop",
-      "http_status": 200,
-      "operation": "resolve_campaign",
-      "stage": "validated",
-      "usage": {
-        "completion_tokens": 2548,
-        "prompt_tokens": 5036,
-        "total_tokens": 7584
-      }
-    }
-  ],
-  "run_at": "2026-12-25T20:23:42.119413+00:00"
+  "entries": [],
+  "run_at": "2026-12-25T23:23:03.565906+00:00"
 }
