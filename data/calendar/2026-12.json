@@ -1,52 +1,5 @@
 {
   "days": {
-    "2026-12-25": [
-      {
-        "action_id": "action-70061580e11479bc",
-        "activity_id": "activity-ccc491a6717626a7",
-        "at": "2026-12-25T10:00:00+08:00",
-        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-        "ip_name": "明日方舟",
-        "kind": "gift",
-        "title": "主题快闪满赠特典迷你徽章组"
-      },
-      {
-        "action_id": "activity-ccc491a6717626a7--start",
-        "activity_id": "activity-ccc491a6717626a7",
-        "at": "2026-12-25T00:00:00+08:00",
-        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-        "ip_name": "明日方舟",
-        "kind": "event_start",
-        "title": "明日方舟「玲珑心愿」主题线下快闪活动开始"
-      },
-      {
-        "action_id": "action-d2715a8f2605f397",
-        "activity_id": "activity-723fe3c272d66618",
-        "at": "2026-12-25T12:00:00+08:00",
-        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-        "ip_name": "明日方舟",
-        "kind": "gift",
-        "title": "明日方舟旗舰店满赠特典迷你徽章组"
-      },
-      {
-        "action_id": "action-b59c69bb5fa402b3",
-        "activity_id": "activity-723fe3c272d66618",
-        "at": "2026-12-25T12:00:00+08:00",
-        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-        "ip_name": "明日方舟",
-        "kind": "discount",
-        "title": "明日方舟旗舰店店铺立减12%"
-      },
-      {
-        "action_id": "activity-723fe3c272d66618--start",
-        "activity_id": "activity-723fe3c272d66618",
-        "at": "2026-12-25T00:00:00+08:00",
-        "campaign_id": "campaign-328c452b295b66f0-70f1b534",
-        "ip_name": "明日方舟",
-        "kind": "event_start",
-        "title": "明日方舟旗舰店「玲珑心愿」线上预售开始"
-      }
-    ],
     "2026-12-31": [
       {
         "action_id": "action-b59c69bb5fa402b3--end",
