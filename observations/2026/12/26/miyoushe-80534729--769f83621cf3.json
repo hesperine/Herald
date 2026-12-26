@@ -1,0 +1,49 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80534729",
+  "media_hashes": [
+    "4907c0fe780cebd8fede179aebb67b0058994e8f3ead200bd890e970a495e631",
+    "7031d4d50d83bbb5cb140820d67426ad7960a1ccf75171fd2987750bafccb5e3",
+    "f2524a886f2a15933c5c498177888694e87dbe355f240f26a0073af4b1164fcd",
+    "c89db583b89062e1f79d6f617b64647c5a90438345b4a915e1d6763b52b215c6",
+    "3301de78740bb477fd2378cec9302eb76f6b9667d35ebb4cb96cfcd01a19194d",
+    "1a3498a92dfdd6821a49c19da46def3fb98637dfbe9fb2e643a43e8e0cc64887",
+    "e785f37adac97b740b4fdaa473a299b8b2e0bebad5f08a127cec293db45ae887",
+    "2041d23e5bd50f7324f5ef44f7ee96ef05d6d3c7dd013ab8ba601ab3620818fc",
+    "d9a1fae813e1a59073afd70625da9b5a2da1e9611e9016870a9b0b2fc1fb7624",
+    "e2d4be559ff19daf74b93e5c8b7facc3e7309b783565e837e09913a39a54cc00",
+    "2384c054b7c07d7480db908f06c66e1e407a2f7128647ac8fa8fbb78405e838e"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/c5ca15e528ffec4fae56ec529bb97a69_3176064337324123383.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/c99ff01e0e7ce61d1e4c1b7926e944f5_1265327040826117321.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/205050ff9670e72eed37f5d85bacc73c_6610394963535440948.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/e339c3bf14783db95fb7ba3e00a104fe_4794048097316701293.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/5b1756b5acfdbccdad8d40e162c42e1b_1396618632062728287.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/3bc99ff5fdb3d3f200571decaa8a273e_174043881922445376.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/c24275073c79c2f1bdb5dcae73705101_7629652761514943352.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/9555e9113753e94131444ae692415b27_7085211127761673235.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/a36b82eaddde83f911135f05bfbaa4b2_1185486922707802372.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/e3c9b1f9df88a6b493a4aab088978dee_4293831056400648160.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/288909600/9f487df910a004e9a6a4f3ccd6f637c4_8972723827973673243.jpg"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80534729",
+    "content_hash": "769f83621cf3015662cd4cabc185e4356358ad1e4d38292627f0b7fc8b25d797",
+    "excerpt": "开拓手记 | 去往无名域之前\n「列车长宣布，航线会议投票结果：全票通过帕！」\n\n「那么，作为代理领航员，星穹列车的下一个目的地，就请你来为我们标记吧。」",
+    "first_seen_at": "2026-12-26T17:55:49.309435Z",
+    "id": "miyoushe-80534729",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-26T04:00:13Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80534729"
+  },
+  "text": "开拓手记 | 去往无名域之前\n「列车长宣布，航线会议投票结果：全票通过帕！」\n\n「那么，作为代理领航员，星穹列车的下一个目的地，就请你来为我们标记吧。」"
+}

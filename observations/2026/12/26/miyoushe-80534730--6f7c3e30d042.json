@@ -1,0 +1,33 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80534730",
+  "media_hashes": [
+    "f4a7f9609dcb68722db6ea9c90449c18b5dfbd833c43e6633fc5495a73aadf86",
+    "a33dd497ba3379b4cc89d8c1c76419106d27ccf451d85516ba86a15e556dd2cd"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/75276539/6300b61b01d57102120b9ff059c7cadf_239920392860344379.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/25/75276539/6a56a8f0ab91e5f1ccf149552b9d48c5_8213770598211099761.jpg"
+  ],
+  "outbound_urls": [
+    "https://webstatic.mihoyo.com/ys/event/e20210601blue_post/vert.html?page_sn=6ddcf51542444b52&bbs_presentation_style=fullscreen&utm_source=bbs&utm_medium=ys&utm_campaign=pgc"
+  ],
+  "source": {
+    "account_id": "75276539",
+    "account_name": "原神",
+    "canonical_content_id": "80534730",
+    "content_hash": "6f7c3e30d0420df0514bc95d7482e4ed2e839635dc3d0724cc543f20ea28d620",
+    "excerpt": "展望：仍将续写的旅途\n与天理的对局告一段落，与血亲的旅途已进入准备…\n而在启程之前，提瓦特也还有着你未曾踏足的远方，与尚待展开的故事…\n点击了解更多7.3版本内容：\n>>原神「她所眷爱的世界」内容专题页<<",
+    "first_seen_at": "2026-12-26T17:55:49.309435Z",
+    "id": "miyoushe-80534730",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-26T04:00:14Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/ys/article/80534730"
+  },
+  "text": "展望：仍将续写的旅途\n与天理的对局告一段落，与血亲的旅途已进入准备…\n而在启程之前，提瓦特也还有着你未曾踏足的远方，与尚待展开的故事…\n点击了解更多7.3版本内容：\n>>原神「她所眷爱的世界」内容专题页<<"
+}

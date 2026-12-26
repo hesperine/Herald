@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "miyoushe-80535874",
+  "media_hashes": [
+    "af3243b00d20e277b0e539d8ccf1a26e6825afd20f8d28114b9452764e63e09c"
+  ],
+  "media_urls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/24/288909600/120cafe0843ab23c25acac9b9c18f9fe_1925461018391083216.png"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "288909600",
+    "account_name": "崩坏星穹铁道",
+    "canonical_content_id": "80535874",
+    "content_hash": "c31661a051502e8557742dc0f0ce400ec6c1a0aa6bd8e6353380a9807c8616f1",
+    "excerpt": "星穹美学速递：耀嘉音\n「音乐，即是魔法！」",
+    "first_seen_at": "2026-12-26T17:55:49.309435Z",
+    "id": "miyoushe-80535874",
+    "is_official": true,
+    "kind": "miyoushe",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-26T05:00:16Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.miyoushe.com/sr/article/80535874"
+  },
+  "text": "星穹美学速递：耀嘉音\n「音乐，即是魔法！」"
+}
