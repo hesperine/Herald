@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6598544",
+  "media_hashes": [
+    "43cfcfd1a121b5ce42405cd4f1598a74a642044d938bfd1100706c33c789ef2a"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261227/113/6b2ffd619798b12250727226_e71aef33.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6598544",
+    "content_hash": "b1bdc3633eed66b20f9eb7e25188b11987c9a939df028921c16aee2b60cae8ff",
+    "excerpt": "荒漠绝境，险象环生。\n荒漠绝境，险象环生。\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+    "first_seen_at": "2026-12-27T18:21:52.413675Z",
+    "id": "skland-6598544",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-27T10:00:43Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6598544"
+  },
+  "text": "荒漠绝境，险象环生。\n荒漠绝境，险象环生。\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。"
+}

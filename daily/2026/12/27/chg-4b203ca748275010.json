@@ -1,0 +1,16 @@
+{
+  "activity_id": "activity-fae63b954ff5dc43",
+  "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+  "detected_at": "2026-12-27T18:21:52.413675Z",
+  "field_paths": [
+    "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.ended"
+  ],
+  "id": "chg-4b203ca748275010",
+  "kind": "field_updated",
+  "published_at": "2026-12-14T10:15:37Z",
+  "semantic_key": "campaign-33639fc1a778a056-4f150fdc:revision-2-activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.ended",
+  "source_ids": [
+    "skland-6598551"
+  ],
+  "summary": "更新：activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.ended"
+}
