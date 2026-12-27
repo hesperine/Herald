@@ -1,33 +1,4 @@
 {
-  "entries": [
-    {
-      "attempt": 1,
-      "code": "ok",
-      "elapsed_seconds": 0.921,
-      "finish_reason": "stop",
-      "http_status": 200,
-      "operation": "route_campaigns",
-      "stage": "validated",
-      "usage": {
-        "completion_tokens": 76,
-        "prompt_tokens": 2316,
-        "total_tokens": 2392
-      }
-    },
-    {
-      "attempt": 1,
-      "code": "ok",
-      "elapsed_seconds": 6.269,
-      "finish_reason": "stop",
-      "http_status": 200,
-      "operation": "resolve_campaign",
-      "stage": "validated",
-      "usage": {
-        "completion_tokens": 2691,
-        "prompt_tokens": 11478,
-        "total_tokens": 14169
-      }
-    }
-  ],
-  "run_at": "2026-12-27T18:21:52.413675+00:00"
+  "entries": [],
+  "run_at": "2026-12-27T19:24:57.360464+00:00"
 }
