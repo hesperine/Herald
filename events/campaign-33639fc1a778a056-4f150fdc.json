@@ -8,7 +8,7 @@
           "end_at": null,
           "end_condition": null,
           "end_date": null,
-          "ended": false,
+          "ended": true,
           "evidence": [
             {
               "field_path": "activities[0].actions[0].at",
@@ -361,6 +361,13 @@
       "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
       "source_id": "skland-6561926"
     },
+    "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.ended": {
+      "content_hash": "b81d721b5f5733f3ef275b77a3aeca35c2d9780ab5c17873dea352f32fbca081",
+      "observation_id": "skland-6598551",
+      "published_at": "2026-12-27T11:00:41Z",
+      "quote": "本次活动门票已全部售罄。",
+      "source_id": "skland-6598551"
+    },
     "activities.activity-fae63b954ff5dc43.actions.action-49842adb911f1367.platform": {
       "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
       "observation_id": "skland-6561926",
@@ -463,6 +470,16 @@
       "source_id": "skland-6561926",
       "source_media_hash": "9e3ed2aa408f1ef52cae0bae34d60b5dd0a3b7b1185e6644826563358fc467f5",
       "source_url": "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbfa43e091b9cf75a3b46_65de0095.webp"
+    },
+    {
+      "account_name": "明日方舟终末地",
+      "asset_path": "assets/media/89bd883ae4f9383a6c75590f4ee0f028a2a3214cb1f486b97269b427d917822e.webp",
+      "content_type": "image/webp",
+      "sha256": "89bd883ae4f9383a6c75590f4ee0f028a2a3214cb1f486b97269b427d917822e",
+      "size_bytes": 667416,
+      "source_id": "skland-6598551",
+      "source_media_hash": "34a8519b4e8e0aec6fb2921ab6e3ad87996babaf64380adb8c11f64b1240e35e",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261227/113/6b2ffd8d80c7da74b100fd63_004865de.webp"
     }
   ],
   "partner": null,
@@ -471,7 +488,7 @@
     "activity-fae63b954ff5dc43": "unknown"
   },
   "redirected_to": null,
-  "revision": 1,
+  "revision": 2,
   "scope_reviews": [],
   "sources": [
     {
@@ -496,9 +513,30 @@
       "summary": "官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。",
       "updated_at": null,
       "url": "https://www.skland.com/article?id=6561926"
+    },
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6598551",
+      "content_hash": "b81d721b5f5733f3ef275b77a3aeca35c2d9780ab5c17873dea352f32fbca081",
+      "excerpt": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」即将开演！\n「2027明日方舟：终末地终末回响专场演出-镌宇留声」即将开演！\n【场地指引】\n地址：上海丨世博展览馆H1馆（上海市浦东新区博成路850号）\n【出行注意事项】\n1.「2027终末回响-镌宇留声」专场演出日期为2027年1月1日-1月3日，日场演出开始时间为12:00，夜场为19:30，请各位管理员按照购票对应场次进场观看。\n2.「2027终末回响-镌宇留声」检票起止时间为：日场10:00-11:50，夜场17:30-19:20。检票截止后将无法入场，请妥善安排您的出行时间。\n3. 每位购票的观众凭借有效证件可入场一次，离场后不可再次入场。\n4. 请大家主动配合检票、安检工作，服从现场人员指挥，有序入场。\n5. 本次演出为电子票，检票使用人脸识别系统，请提前准备本人购票时的有效身份证件，人脸核对确认通过，方可入场。\n6. 入场观众，即视为同意参与现场拍摄，且允许主办方无偿处置此类媒体文件用于演出推广等用途。\n【温馨提醒】\n※本次活动门票已全部售罄。活动售票通道关闭前48小时（即12月30日12:00以后），将停止退票。在此",
+      "first_seen_at": "2026-12-27T18:21:52.413675Z",
+      "id": "skland-6598551",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "34a8519b4e8e0aec6fb2921ab6e3ad87996babaf64380adb8c11f64b1240e35e"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261227/113/6b2ffd8d80c7da74b100fd63_004865de.webp"
+      ],
+      "published_at": "2026-12-27T11:00:41Z",
+      "summary": "官方发布专场演出开演指引，重申演出日期、日场夜场时间、检票时段、实名入场与退票规则，并说明门票已全部售罄、现场无场贩区，主题周边将在周年主题快闪店同步贩售。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6598551"
     }
   ],
   "status": "details_pending",
   "title": "2027终末回响-镌宇留声",
-  "updated_at": "2026-12-15T10:35:17.453051Z"
+  "updated_at": "2026-12-27T18:21:52.413675Z"
 }
