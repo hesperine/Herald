@@ -4,6 +4,134 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-0c8fb8b0f09734d9",
+          "kind": "product",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「力气托 金属茶托礼盒」联名产品"
+        },
+        {
+          "end_at": null,
+          "id": "activity-fff61981531c193d",
+          "kind": "popup",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "一周年庆典主题快闪"
+        }
+      ],
+      "id": "campaign-cba8554f1ead15b4-e13be801",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "非必要不合作",
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名",
+      "updated_at": "2026-12-29T20:38:29.244036+00:00"
+    },
+    {
+      "activities": [],
+      "id": "campaign-ac37b53b9f6d426c-49a7938a",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "必胜客",
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》×必胜客「终末地必胜派对」联动",
+      "updated_at": "2026-12-29T20:38:29.244036+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
+          "id": "activity-b82083fb10129fc0",
+          "kind": "theme_store",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅"
+        }
+      ],
+      "id": "campaign-a173978596fd7cc8-0e7a0bd0",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "HAPPY ZOO",
+      "status": "details_pending",
+      "title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "updated_at": "2026-12-29T20:38:29.244036+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
+          "id": "activity-3379568aebd94fdf",
+          "kind": "product",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "工业铸造系列模型-帝江号（成品版&拼装版）"
+        },
+        {
+          "end_at": null,
+          "id": "activity-ed1c6c9c05580697",
+          "kind": "product",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "“聚能构件”系列-佩丽卡监督的笔尖"
+        }
+      ],
+      "id": "campaign-26de8da3ec259b5c-b8f5eca0",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "星环重工",
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品",
+      "updated_at": "2026-12-29T20:38:29.244036+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
+          "id": "activity-79ba1998fcb694fe",
+          "kind": "product",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "终末地边境通讯终端"
+        }
+      ],
+      "id": "campaign-19af9710c78202ec-543bd3df",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "水月雨",
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》×水月雨「终末地边境通讯终端」联动",
+      "updated_at": "2026-12-29T20:38:29.244036+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
+          "id": "activity-986ada413702576e",
+          "kind": "in_game",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "《流浪者的呼声》"
+        }
+      ],
+      "id": "campaign-075ac607bd101aa6-153c6351",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "电影《流浪地球3》",
+      "status": "details_pending",
+      "title": "《明日方舟：终末地》×电影《流浪地球3》联动",
+      "updated_at": "2026-12-29T20:38:29.244036+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-fae63b954ff5dc43",
           "kind": "other",
           "reachability": "unknown",
@@ -144,16 +272,6 @@
       "status": "details_pending",
       "title": "《崩坏：星穹铁道》×《FINAL FANTASY VII Remake Series》联动",
       "updated_at": "2026-12-11T06:25:12.677485+00:00"
-    },
-    {
-      "activities": [],
-      "id": "campaign-075ac607bd101aa6-153c6351",
-      "ip_name": "明日方舟：终末地",
-      "ip_slug": "arknights-endfield",
-      "partner": "电影《流浪地球3》",
-      "status": "details_pending",
-      "title": "《明日方舟：终末地》×电影《流浪地球3》联动",
-      "updated_at": "2026-12-10T03:57:00.394615+00:00"
     },
     {
       "activities": [],
@@ -1813,6 +1931,43 @@
     },
     {
       "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "设计品牌联名「力气托 金属茶托礼盒」即将登场",
+            "source_id": "skland-6603145"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "共推出「有必要合作」与「身心健康」两套主题礼盒产品。\n产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。",
+            "source_id": "skland-6603145"
+          }
+        ],
+        "id": "activity-0c8fb8b0f09734d9",
+        "kind": "product",
+        "related_offers": null,
+        "rules": "共推出「有必要合作」与「身心健康」两套主题礼盒产品。产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。",
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "「力气托 金属茶托礼盒」联名产品",
+        "uncertainties": [
+          "联名产品正式发售日期未说明",
+          "两套主题礼盒各自的具体内容未说明"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-cba8554f1ead15b4-e13be801",
+      "campaign_title": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-cba8554f1ead15b4-e13be801#activity-activity-0c8fb8b0f09734d9"
+    },
+    {
+      "activity": {
         "actions": [
           {
             "at": null,
@@ -2021,6 +2176,48 @@
       "ip_name": "明日方舟：终末地",
       "next": null,
       "url": "event.html?id=campaign-3302d7e79db4b203-62055d07#activity-activity-270f3157626abbe8"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "工业铸造系列模型-帝江号（成品版&拼装版）企划公开",
+            "source_id": "skland-6603132"
+          },
+          {
+            "field_path": "activities[0].kind",
+            "quote": "首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！",
+            "source_id": "skland-6603132"
+          },
+          {
+            "field_path": "activities[0].uncertainties[0]",
+            "quote": "另有合金成品版正在监修中！管理员敬请期待~",
+            "source_id": "skland-6603132"
+          }
+        ],
+        "id": "activity-3379568aebd94fdf",
+        "kind": "product",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "工业铸造系列模型-帝江号（成品版&拼装版）",
+        "uncertainties": [
+          "拼装版与合金成品版的具体发售时间、价格及购买方式未公布。",
+          "合金成品版仅称正在监修中，未说明是否与拼装版同步推出。"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+      "campaign_title": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-26de8da3ec259b5c-b8f5eca0#activity-activity-3379568aebd94fdf"
     },
     {
       "activity": {
@@ -2415,6 +2612,42 @@
         "end_date": null,
         "evidence": [
           {
+            "field_path": "activities[0].title",
+            "quote": "单向碳纤维球顶单元高音质耳夹式耳机-终末地边境通讯终端 即将登场。",
+            "source_id": "skland-6603142"
+          },
+          {
+            "field_path": "activities[0].kind",
+            "quote": "单向碳纤维球顶单元高音质耳夹式耳机-终末地边境通讯终端 即将登场。",
+            "source_id": "skland-6603142"
+          }
+        ],
+        "id": "activity-79ba1998fcb694fe",
+        "kind": "product",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "终末地边境通讯终端",
+        "uncertainties": [
+          "未公布产品发售时间、价格及购买渠道"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-19af9710c78202ec-543bd3df",
+      "campaign_title": "《明日方舟：终末地》×水月雨「终末地边境通讯终端」联动",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-19af9710c78202ec-543bd3df#activity-activity-79ba1998fcb694fe"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
             "field_path": "activities[1].start_date",
             "quote": "9月15日",
             "source_id": "miyoushe-78031412"
@@ -2654,6 +2887,173 @@
     },
     {
       "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "《明日方舟：终末地》x电影《流浪地球3》联动活动《流浪者的呼声》即将上线，敬请期待。",
+            "source_id": "skland-6603647"
+          },
+          {
+            "field_path": "activities[0].kind",
+            "quote": "《明日方舟：终末地》x电影《流浪地球3》联动活动《流浪者的呼声》即将上线，敬请期待。",
+            "source_id": "skland-6603647"
+          }
+        ],
+        "id": "activity-986ada413702576e",
+        "kind": "in_game",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "《流浪者的呼声》",
+        "uncertainties": [
+          "活动具体上线时间未公布",
+          "活动玩法与参与方式未公布"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+      "campaign_title": "《明日方舟：终末地》×电影《流浪地球3》联动",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-075ac607bd101aa6-153c6351#activity-activity-986ada413702576e"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].kind",
+            "quote": "主题餐厅，即将开张！",
+            "source_id": "skland-6603148"
+          },
+          {
+            "field_path": "activities[0].title",
+            "quote": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+            "source_id": "skland-6603148"
+          },
+          {
+            "field_path": "activities[0].venues[0].city",
+            "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+            "source_id": "skland-6603148"
+          },
+          {
+            "field_path": "activities[0].venues[1].city",
+            "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+            "source_id": "skland-6603148"
+          },
+          {
+            "field_path": "activities[0].venues[2].city",
+            "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+            "source_id": "skland-6603148"
+          },
+          {
+            "field_path": "activities[0].venues[3].city",
+            "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+            "source_id": "skland-6603148"
+          }
+        ],
+        "id": "activity-b82083fb10129fc0",
+        "kind": "theme_store",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+        "uncertainties": [
+          "主题餐厅具体开张日期未公布",
+          "各城市具体门店名称、地址及营业时间未公布"
+        ],
+        "venues": [
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "上海",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[0].city",
+                "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+                "source_id": "skland-6603148"
+              }
+            ],
+            "id": "venue-9775af749b62808b",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "北京",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[1].city",
+                "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+                "source_id": "skland-6603148"
+              }
+            ],
+            "id": "venue-984c15fd20bf6772",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "杭州",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[2].city",
+                "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+                "source_id": "skland-6603148"
+              }
+            ],
+            "id": "venue-fec3826e742915d0",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "广州",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[3].city",
+                "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+                "source_id": "skland-6603148"
+              }
+            ],
+            "id": "venue-f8e5415ca75e4f67",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-a173978596fd7cc8-0e7a0bd0",
+      "campaign_title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-a173978596fd7cc8-0e7a0bd0#activity-activity-b82083fb10129fc0"
+    },
+    {
+      "activity": {
         "actions": [
           {
             "at": null,
@@ -2877,6 +3277,42 @@
         "end_date": null,
         "evidence": [
           {
+            "field_path": "activities[1].title",
+            "quote": "“聚能构件”系列-佩丽卡监督的笔尖 企划公开",
+            "source_id": "skland-6603132"
+          },
+          {
+            "field_path": "activities[1].kind",
+            "quote": "发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面",
+            "source_id": "skland-6603132"
+          }
+        ],
+        "id": "activity-ed1c6c9c05580697",
+        "kind": "product",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "“聚能构件”系列-佩丽卡监督的笔尖",
+        "uncertainties": [
+          "发光摆件的具体发售时间、价格及购买方式未公布。"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+      "campaign_title": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-26de8da3ec259b5c-b8f5eca0#activity-activity-ed1c6c9c05580697"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
             "field_path": "activities[0].title",
             "quote": "线下活动将于10月26日开启",
             "source_id": "skland-6412073"
@@ -2905,7 +3341,44 @@
       "ip_name": "明日方舟：终末地",
       "next": null,
       "url": "event.html?id=campaign-5a95cf56417b3340-57ca36df#activity-activity-fd760656e9160352"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[1].title",
+            "quote": "于一周年庆典主题快闪线下首发",
+            "source_id": "skland-6603145"
+          },
+          {
+            "field_path": "activities[1].rules",
+            "quote": "本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
+            "source_id": "skland-6603145"
+          }
+        ],
+        "id": "activity-fff61981531c193d",
+        "kind": "popup",
+        "related_offers": null,
+        "rules": "本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
+        "start_at": null,
+        "start_date": null,
+        "status": "details_pending",
+        "title": "一周年庆典主题快闪",
+        "uncertainties": [
+          "快闪举办日期、地点及具体形式未说明",
+          "现场首发数量未说明"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-cba8554f1ead15b4-e13be801",
+      "campaign_title": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名",
+      "ip_name": "明日方舟：终末地",
+      "next": null,
+      "url": "event.html?id=campaign-cba8554f1ead15b4-e13be801#activity-activity-fff61981531c193d"
     }
   ],
-  "generated_at": "2026-12-29T10:16:07.972755+08:00"
+  "generated_at": "2026-12-30T04:40:04.010912+08:00"
 }

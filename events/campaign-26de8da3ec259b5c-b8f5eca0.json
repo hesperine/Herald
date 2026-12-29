@@ -1,0 +1,189 @@
+{
+  "activities": [
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "工业铸造系列模型-帝江号（成品版&拼装版）企划公开",
+          "source_id": "skland-6603132"
+        },
+        {
+          "field_path": "activities[0].kind",
+          "quote": "首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！",
+          "source_id": "skland-6603132"
+        },
+        {
+          "field_path": "activities[0].uncertainties[0]",
+          "quote": "另有合金成品版正在监修中！管理员敬请期待~",
+          "source_id": "skland-6603132"
+        }
+      ],
+      "id": "activity-3379568aebd94fdf",
+      "kind": "product",
+      "related_offers": null,
+      "rules": null,
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "工业铸造系列模型-帝江号（成品版&拼装版）",
+      "uncertainties": [
+        "拼装版与合金成品版的具体发售时间、价格及购买方式未公布。",
+        "合金成品版仅称正在监修中，未说明是否与拼装版同步推出。"
+      ],
+      "venues": []
+    },
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[1].title",
+          "quote": "“聚能构件”系列-佩丽卡监督的笔尖 企划公开",
+          "source_id": "skland-6603132"
+        },
+        {
+          "field_path": "activities[1].kind",
+          "quote": "发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面",
+          "source_id": "skland-6603132"
+        }
+      ],
+      "id": "activity-ed1c6c9c05580697",
+      "kind": "product",
+      "related_offers": null,
+      "rules": null,
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "“聚能构件”系列-佩丽卡监督的笔尖",
+      "uncertainties": [
+        "发光摆件的具体发售时间、价格及购买方式未公布。"
+      ],
+      "venues": []
+    }
+  ],
+  "activity_redirects": {},
+  "announced_at": "2026-12-29T13:45:21Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "activities.activity-3379568aebd94fdf.kind": {
+      "content_hash": "bd48703529259fdbedc37fe352df7e519eb72e5e496b2b011bf81835f53b168a",
+      "observation_id": "skland-6603132",
+      "published_at": "2026-12-29T13:45:21Z",
+      "quote": "首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！",
+      "source_id": "skland-6603132"
+    },
+    "activities.activity-3379568aebd94fdf.title": {
+      "content_hash": "bd48703529259fdbedc37fe352df7e519eb72e5e496b2b011bf81835f53b168a",
+      "observation_id": "skland-6603132",
+      "published_at": "2026-12-29T13:45:21Z",
+      "quote": "工业铸造系列模型-帝江号（成品版&拼装版）企划公开",
+      "source_id": "skland-6603132"
+    },
+    "activities.activity-ed1c6c9c05580697.kind": {
+      "content_hash": "0723991fbd5c3ac2906bb01597b42cf6806582f626b7a965f6b8a72a44b2f6ee",
+      "observation_id": "skland-6603137",
+      "published_at": "2026-12-29T14:00:00Z",
+      "quote": "发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面",
+      "source_id": "skland-6603137"
+    },
+    "activities.activity-ed1c6c9c05580697.title": {
+      "content_hash": "0723991fbd5c3ac2906bb01597b42cf6806582f626b7a965f6b8a72a44b2f6ee",
+      "observation_id": "skland-6603137",
+      "published_at": "2026-12-29T14:00:00Z",
+      "quote": "“聚能构件”系列-佩丽卡监督的笔尖 企划公开",
+      "source_id": "skland-6603137"
+    },
+    "partner": {
+      "content_hash": "0723991fbd5c3ac2906bb01597b42cf6806582f626b7a965f6b8a72a44b2f6ee",
+      "observation_id": "skland-6603137",
+      "published_at": "2026-12-29T14:00:00Z",
+      "quote": "明日方舟：终末地 X 星环重工 全新联合产品",
+      "source_id": "skland-6603137"
+    }
+  },
+  "first_seen_at": "2026-12-29T20:38:29.244036Z",
+  "id": "campaign-26de8da3ec259b5c-b8f5eca0",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "media": [
+    {
+      "account_name": "明日方舟终末地山团团",
+      "asset_path": "assets/media/1b6de82cf4f7c03a1c23006fe892b9ad4558555fcddbe10da77997bc31f45305.webp",
+      "content_type": "image/webp",
+      "sha256": "1b6de82cf4f7c03a1c23006fe892b9ad4558555fcddbe10da77997bc31f45305",
+      "size_bytes": 467824,
+      "source_id": "skland-6603132",
+      "source_media_hash": "401064aa1cd0069f963854d7022601697f4eae1c23bc3619bc1881b7cafecae9",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261229/130/6b333adaababac938e831892_ef3391c4.webp"
+    },
+    {
+      "account_name": "明日方舟终末地山团团",
+      "asset_path": "assets/media/d3b3d302401be4e45d3f760cb6239b1fd0b9835805be27b950d38dcbdc64eddd.webp",
+      "content_type": "image/webp",
+      "sha256": "d3b3d302401be4e45d3f760cb6239b1fd0b9835805be27b950d38dcbdc64eddd",
+      "size_bytes": 268832,
+      "source_id": "skland-6603137",
+      "source_media_hash": "aa7c415d975b9204c8f09eb27b0118e74a6fa57374ad6e4e110cee9c5caedd08",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261229/130/6b333b37cac00aeb9cadadce_0095c241.webp"
+    }
+  ],
+  "partner": "星环重工",
+  "reachability": {
+    "activity-3379568aebd94fdf": "unknown",
+    "activity-ed1c6c9c05580697": "unknown"
+  },
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "7232373607086",
+      "account_name": "明日方舟终末地山团团",
+      "canonical_content_id": "6603132",
+      "content_hash": "bd48703529259fdbedc37fe352df7e519eb72e5e496b2b011bf81835f53b168a",
+      "excerpt": "▼明日方舟：终末地 工业铸造系列模型-帝江号（成品版&拼装版）企划公开▼\n明日方舟：终末地 X 星环重工 首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！\n另有合金成品版正在监修中！管理员敬请期待~\n制作 星环重工\n更多信息，请多多关注后续相关情报！",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603132",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "401064aa1cd0069f963854d7022601697f4eae1c23bc3619bc1881b7cafecae9"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261229/130/6b333adaababac938e831892_ef3391c4.webp"
+      ],
+      "published_at": "2026-12-29T13:45:21Z",
+      "summary": "公开《明日方舟：终末地》与星环重工首款工业铸造系列模型“帝江号”拼装版企划，并称合金成品版正在监修。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603132"
+    },
+    {
+      "account_id": "7232373607086",
+      "account_name": "明日方舟终末地山团团",
+      "canonical_content_id": "6603137",
+      "content_hash": "0723991fbd5c3ac2906bb01597b42cf6806582f626b7a965f6b8a72a44b2f6ee",
+      "excerpt": "▼明日方舟：终末地 “聚能构件”系列-佩丽卡监督的笔尖 企划公开▼\n明日方舟：终末地 X 星环重工 全新联合产品\n发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面，陪伴您度过平日里的点点时光！\n制作 星环重工\n更多情报，敬请期待后续公开！",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603137",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "aa7c415d975b9204c8f09eb27b0118e74a6fa57374ad6e4e110cee9c5caedd08"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261229/130/6b333b37cac00aeb9cadadce_0095c241.webp"
+      ],
+      "published_at": "2026-12-29T14:00:00Z",
+      "summary": "公开《明日方舟：终末地》与星环重工联合产品“聚能构件”系列发光摆件“佩丽卡监督的笔尖”企划。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603137"
+    }
+  ],
+  "status": "details_pending",
+  "title": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品",
+  "updated_at": "2026-12-29T20:38:29.244036Z"
+}

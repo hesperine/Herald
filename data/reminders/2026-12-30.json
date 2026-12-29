@@ -1,0 +1,197 @@
+{
+  "cards": [
+    {
+      "activity": {
+        "title": "明日方舟旗舰店「玲珑心愿」线上预售"
+      },
+      "activity_id": "activity-723fe3c272d66618",
+      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
+      "detail_url": "event.html?id=campaign-328c452b295b66f0-70f1b534#activity-activity-723fe3c272d66618",
+      "extraction_status": null,
+      "ip_name": "明日方舟",
+      "reasons": [
+        {
+          "action_id": "action-b59c69bb5fa402b3--end",
+          "date_only": null,
+          "expected_at": "2026-12-31T23:59:00+08:00",
+          "kind": "deadline",
+          "summary": "明天截止：明日方舟旗舰店店铺立减12%截止"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟朝陇山",
+          "summary": "宣布明日方舟「玲珑心愿」主题线下快闪将于2026年12月25日至2027年1月10日在北京、上海、成都举行，含集章兑换、现货先行贩售及全预约制，首轮预约12月24日12:00开启。",
+          "url": "https://www.skland.com/article?id=6580652"
+        },
+        {
+          "account_name": "明日方舟朝陇山",
+          "summary": "公布玲珑心愿系列新品在主题快闪现货先行、明日方舟旗舰店线上预售，并列出快闪与旗舰店满赠特典及旗舰店店铺立减活动的时间与规则。",
+          "url": "https://www.skland.com/article?id=6580703"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+      "campaign_title": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品",
+      "detail_url": "event.html?id=campaign-26de8da3ec259b5c-b8f5eca0",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n工业铸造系列模型-帝江号（成品版&拼装版）（详情待公布）\n“聚能构件”系列-佩丽卡监督的笔尖（详情待公布）"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "公开《明日方舟：终末地》与星环重工首款工业铸造系列模型“帝江号”拼装版企划，并称合金成品版正在监修。",
+          "url": "https://www.skland.com/article?id=6603132"
+        },
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "公开《明日方舟：终末地》与星环重工联合产品“聚能构件”系列发光摆件“佩丽卡监督的笔尖”企划。",
+          "url": "https://www.skland.com/article?id=6603137"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-cba8554f1ead15b4-e13be801",
+      "campaign_title": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名",
+      "detail_url": "event.html?id=campaign-cba8554f1ead15b4-e13be801",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n「力气托 金属茶托礼盒」联名产品\n规则：共推出「有必要合作」与「身心健康」两套主题礼盒产品。产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。\n一周年庆典主题快闪\n规则：本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "终末地与非必要不合作推出「力气托 金属茶托礼盒」联名，含两套主题礼盒及产品构成；少量现货将在一周年庆典主题快闪线下首发。",
+          "url": "https://www.skland.com/article?id=6603145"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-19af9710c78202ec-543bd3df",
+      "campaign_title": "《明日方舟：终末地》×水月雨「终末地边境通讯终端」联动",
+      "detail_url": "event.html?id=campaign-19af9710c78202ec-543bd3df",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n终末地边境通讯终端（详情待公布）"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "官方宣布《明日方舟：终末地》与水月雨联动，推出耳夹式耳机“终末地边境通讯终端”，介绍定制外仓与语音，后续讯息待公布。",
+          "url": "https://www.skland.com/article?id=6603142"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-a173978596fd7cc8-0e7a0bd0",
+      "campaign_title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "detail_url": "event.html?id=campaign-a173978596fd7cc8-0e7a0bd0",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅\n地点:city：广州"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "官方宣布《明日方舟：终末地》与HAPPY ZOO合作推出“光影留痕 食忆此刻”主题餐厅，上海、北京、杭州、广州多地店面正在筹备，即将开张。",
+          "url": "https://www.skland.com/article?id=6603148"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-ac37b53b9f6d426c-49a7938a",
+      "campaign_title": "《明日方舟：终末地》×必胜客「终末地必胜派对」联动",
+      "detail_url": "event.html?id=campaign-ac37b53b9f6d426c-49a7938a",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动：详情待公布"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "官方发布《明日方舟：终末地》×必胜客「终末地必胜派对」合作宣传PV，宣布联动合作将于1月13日预售开启、1月14日正式上线，更多详情待官方自媒体公布。",
+          "url": "https://www.skland.com/article?id=6603657"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+      "campaign_title": "《明日方舟：终末地》×电影《流浪地球3》联动",
+      "detail_url": "event.html?id=campaign-075ac607bd101aa6-153c6351",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "update",
+          "summary": "活动更新\n《流浪者的呼声》（详情待公布）"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "《明日方舟：终末地》宣布携手电影《流浪地球3》，将带来活动玩法、场景与联动装饰物品等内容，未公布具体时间或参与方式。",
+          "url": "https://www.skland.com/article?id=6551141"
+        },
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "《明日方舟：终末地》发布与电影《流浪地球3》联动前瞻预告，宣布联动活动《流浪者的呼声》即将上线，未公布具体时间或参与方式。",
+          "url": "https://www.skland.com/article?id=6603647"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-30"
+}

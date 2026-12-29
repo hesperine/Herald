@@ -1,0 +1,237 @@
+{
+  "activities": [
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[0].kind",
+          "quote": "主题餐厅，即将开张！",
+          "source_id": "skland-6603148"
+        },
+        {
+          "field_path": "activities[0].title",
+          "quote": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+          "source_id": "skland-6603148"
+        },
+        {
+          "field_path": "activities[0].venues[0].city",
+          "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+          "source_id": "skland-6603148"
+        },
+        {
+          "field_path": "activities[0].venues[1].city",
+          "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+          "source_id": "skland-6603148"
+        },
+        {
+          "field_path": "activities[0].venues[2].city",
+          "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+          "source_id": "skland-6603148"
+        },
+        {
+          "field_path": "activities[0].venues[3].city",
+          "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+          "source_id": "skland-6603148"
+        }
+      ],
+      "id": "activity-b82083fb10129fc0",
+      "kind": "theme_store",
+      "related_offers": null,
+      "rules": null,
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "uncertainties": [
+        "主题餐厅具体开张日期未公布",
+        "各城市具体门店名称、地址及营业时间未公布"
+      ],
+      "venues": [
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "上海",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[0].city",
+              "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+              "source_id": "skland-6603148"
+            }
+          ],
+          "id": "venue-9775af749b62808b",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "北京",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[1].city",
+              "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+              "source_id": "skland-6603148"
+            }
+          ],
+          "id": "venue-984c15fd20bf6772",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "杭州",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[2].city",
+              "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+              "source_id": "skland-6603148"
+            }
+          ],
+          "id": "venue-fec3826e742915d0",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "广州",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[3].city",
+              "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+              "source_id": "skland-6603148"
+            }
+          ],
+          "id": "venue-f8e5415ca75e4f67",
+          "name": null,
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        }
+      ]
+    }
+  ],
+  "activity_redirects": {},
+  "announced_at": "2026-12-29T14:20:50Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "activities.activity-b82083fb10129fc0.kind": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "主题餐厅，即将开张！",
+      "source_id": "skland-6603148"
+    },
+    "activities.activity-b82083fb10129fc0.title": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "source_id": "skland-6603148"
+    },
+    "activities.activity-b82083fb10129fc0.venues.venue-9775af749b62808b.city": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+      "source_id": "skland-6603148"
+    },
+    "activities.activity-b82083fb10129fc0.venues.venue-984c15fd20bf6772.city": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+      "source_id": "skland-6603148"
+    },
+    "activities.activity-b82083fb10129fc0.venues.venue-f8e5415ca75e4f67.city": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+      "source_id": "skland-6603148"
+    },
+    "activities.activity-b82083fb10129fc0.venues.venue-fec3826e742915d0.city": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "上海、北京、杭州、广州，多地主题店面正在全速筹备中",
+      "source_id": "skland-6603148"
+    },
+    "partner": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "source_id": "skland-6603148"
+    },
+    "title": {
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "observation_id": "skland-6603148",
+      "published_at": "2026-12-29T14:20:50Z",
+      "quote": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+      "source_id": "skland-6603148"
+    }
+  },
+  "first_seen_at": "2026-12-29T20:38:29.244036Z",
+  "id": "campaign-a173978596fd7cc8-0e7a0bd0",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "media": [
+    {
+      "account_name": "明日方舟终末地山团团",
+      "asset_path": "assets/media/1b426874b51bf02532972b7bcccd2dd6d16e8b8bcd598b0f9672143e144e118a.webp",
+      "content_type": "image/webp",
+      "sha256": "1b426874b51bf02532972b7bcccd2dd6d16e8b8bcd598b0f9672143e144e118a",
+      "size_bytes": 1728818,
+      "source_id": "skland-6603148",
+      "source_media_hash": "bb3e88b4b74a6ed4a26abd844760cf148c816806ea3fe77e3d776219f612e86e",
+      "source_url": "https://bbs.hycdn.cn/image/common/20261229/130/6b333c1576ee14a5c3c64a58_e71aef33.webp"
+    }
+  ],
+  "partner": "HAPPY ZOO",
+  "reachability": {
+    "activity-b82083fb10129fc0": "unknown"
+  },
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "7232373607086",
+      "account_name": "明日方舟终末地山团团",
+      "canonical_content_id": "6603148",
+      "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
+      "excerpt": "▼明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅 ▼\n“喀嚓——” 管理员！快过来快过来！一起自拍一张~\n什么？不可以在干员的脸上涂鸦？(｡•́︿•̀｡)……那画在这些美食上面总可以了吧！\n明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅，即将开张！\n上海、北京、杭州、广州，多地主题店面正在全速筹备中\n开心的聚餐，可少不了管理员的参与！",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603148",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "bb3e88b4b74a6ed4a26abd844760cf148c816806ea3fe77e3d776219f612e86e"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261229/130/6b333c1576ee14a5c3c64a58_e71aef33.webp"
+      ],
+      "published_at": "2026-12-29T14:20:50Z",
+      "summary": "官方宣布《明日方舟：终末地》与HAPPY ZOO合作推出“光影留痕 食忆此刻”主题餐厅，上海、北京、杭州、广州多地店面正在筹备，即将开张。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603148"
+    }
+  ],
+  "status": "details_pending",
+  "title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+  "updated_at": "2026-12-29T20:38:29.244036Z"
+}
