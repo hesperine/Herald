@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+  "campaign_ids": [
+    "campaign-26de8da3ec259b5c-b8f5eca0"
+  ],
+  "detected_at": "2026-12-29T20:38:29.244036Z",
+  "facts": {},
+  "id": "candidate-137a236723a1ba41d52706d7",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "public_text": "▼明日方舟：终末地 工业铸造系列模型-帝江号（成品版&拼装版）企划公开▼\n明日方舟：终末地 X 星环重工 首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！\n另有合金成品版正在监修中！管理员敬请期待~\n制作 星环重工\n更多信息，请多多关注后续相关情报！",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "7232373607086",
+      "account_name": "明日方舟终末地山团团",
+      "canonical_content_id": "6603132",
+      "content_hash": "bd48703529259fdbedc37fe352df7e519eb72e5e496b2b011bf81835f53b168a",
+      "excerpt": "▼明日方舟：终末地 工业铸造系列模型-帝江号（成品版&拼装版）企划公开▼\n明日方舟：终末地 X 星环重工 首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！\n另有合金成品版正在监修中！管理员敬请期待~\n制作 星环重工\n更多信息，请多多关注后续相关情报！",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603132",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-29T13:45:21Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603132"
+    }
+  ],
+  "status": "structured"
+}

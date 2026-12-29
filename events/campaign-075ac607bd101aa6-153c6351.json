@@ -1,5 +1,36 @@
 {
-  "activities": [],
+  "activities": [
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "《明日方舟：终末地》x电影《流浪地球3》联动活动《流浪者的呼声》即将上线，敬请期待。",
+          "source_id": "skland-6603647"
+        },
+        {
+          "field_path": "activities[0].kind",
+          "quote": "《明日方舟：终末地》x电影《流浪地球3》联动活动《流浪者的呼声》即将上线，敬请期待。",
+          "source_id": "skland-6603647"
+        }
+      ],
+      "id": "activity-986ada413702576e",
+      "kind": "in_game",
+      "related_offers": null,
+      "rules": null,
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "《流浪者的呼声》",
+      "uncertainties": [
+        "活动具体上线时间未公布",
+        "活动玩法与参与方式未公布"
+      ],
+      "venues": []
+    }
+  ],
   "activity_redirects": {},
   "announced_at": "2026-12-09T03:05:41Z",
   "excluded_activities": [],
@@ -25,7 +56,7 @@
   "ip_slug": "arknights-endfield",
   "partner": "电影《流浪地球3》",
   "redirected_to": null,
-  "revision": 1,
+  "revision": 2,
   "scope_reviews": [],
   "sources": [
     {
@@ -48,9 +79,30 @@
       "summary": "《明日方舟：终末地》宣布携手电影《流浪地球3》，将带来活动玩法、场景与联动装饰物品等内容，未公布具体时间或参与方式。",
       "updated_at": null,
       "url": "https://www.skland.com/article?id=6551141"
+    },
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6603647",
+      "content_hash": "bc08a483e9257ab55124b8bfa760b7d7e99d675f0fd51969e79053b6e2498b08",
+      "excerpt": "《明日方舟：终末地》x 电影《流浪地球3》联动前瞻预告\n在全频道通信中，只有您接受并回应了我的求援……\n如果您愿意提供帮助……我们或许真的能摆脱绝境。\n《明日方舟：终末地》x电影《流浪地球3》联动活动《流浪者的呼声》即将上线，敬请期待。",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603647",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "66d2cf7234f8283d2847ea6acdd64f92c11f21e1efdc02eef5ce0268e9dc68a4"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261229/113/6b339072af43abedd6a18d18_91c496d2.webp"
+      ],
+      "published_at": "2026-12-29T13:15:45Z",
+      "summary": "《明日方舟：终末地》发布与电影《流浪地球3》联动前瞻预告，宣布联动活动《流浪者的呼声》即将上线，未公布具体时间或参与方式。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603647"
     }
   ],
   "status": "details_pending",
   "title": "《明日方舟：终末地》×电影《流浪地球3》联动",
-  "updated_at": "2026-12-10T03:57:00.394615Z"
+  "updated_at": "2026-12-29T20:38:29.244036Z"
 }

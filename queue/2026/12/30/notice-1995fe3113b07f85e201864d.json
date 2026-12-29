@@ -1,0 +1,26 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-137a236723a1ba41d52706d7",
+    "candidate-e3f2fd45bf3804f7af600471"
+  ],
+  "due_date": "2026-12-30",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "activity-3379568aebd94fdf:活动": "工业铸造系列模型-帝江号（成品版&拼装版）",
+    "activity-3379568aebd94fdf:状态": "active",
+    "activity-ed1c6c9c05580697:活动": "“聚能构件”系列-佩丽卡监督的笔尖",
+    "activity-ed1c6c9c05580697:状态": "active",
+    "campaign:状态": "active"
+  },
+  "id": "notice-1995fe3113b07f85e201864d",
+  "kind": "announcement",
+  "semantic_key": "notice-1995fe3113b07f85e201864d",
+  "summary": "新联动\n工业铸造系列模型-帝江号（成品版&拼装版）（详情待公布）\n“聚能构件”系列-佩丽卡监督的笔尖（详情待公布）"
+}

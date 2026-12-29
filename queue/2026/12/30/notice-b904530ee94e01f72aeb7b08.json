@@ -1,0 +1,24 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-9fc79b70ee1dcb3b7316d65d",
+    "candidate-e510bb6f8032c5be585b4bb5"
+  ],
+  "due_date": "2026-12-30",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "activity-986ada413702576e:活动": "《流浪者的呼声》",
+    "activity-986ada413702576e:状态": "active",
+    "campaign:状态": "active"
+  },
+  "id": "notice-b904530ee94e01f72aeb7b08",
+  "kind": "update",
+  "semantic_key": "notice-b904530ee94e01f72aeb7b08",
+  "summary": "活动更新\n《流浪者的呼声》（详情待公布）"
+}

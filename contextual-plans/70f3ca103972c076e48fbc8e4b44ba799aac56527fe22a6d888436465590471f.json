@@ -1,0 +1,64 @@
+{
+  "completed": {
+    "0": "campaign-075ac607bd101aa6-153c6351",
+    "1": "campaign-ac37b53b9f6d426c-49a7938a",
+    "2": "campaign-26de8da3ec259b5c-b8f5eca0",
+    "3": "campaign-19af9710c78202ec-543bd3df",
+    "4": "campaign-cba8554f1ead15b4-e13be801",
+    "5": "campaign-a173978596fd7cc8-0e7a0bd0"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+        "observation_ids": [
+          "skland-6603647"
+        ],
+        "partner": "电影《流浪地球3》",
+        "phrase": "《明日方舟：终末地》×电影《流浪地球3》联动"
+      },
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6603657"
+        ],
+        "partner": "必胜客",
+        "phrase": "《明日方舟：终末地》×必胜客「终末地必胜派对」联动"
+      },
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6603132",
+          "skland-6603137"
+        ],
+        "partner": "星环重工",
+        "phrase": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品"
+      },
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6603142"
+        ],
+        "partner": "水月雨",
+        "phrase": "《明日方舟：终末地》×水月雨「终末地边境通讯终端」联动"
+      },
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6603145"
+        ],
+        "partner": "非必要不合作",
+        "phrase": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名"
+      },
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6603148"
+        ],
+        "partner": "HAPPY ZOO",
+        "phrase": "《明日方舟：终末地》×HAPPY ZOO「光影留痕 食忆此刻」主题餐厅"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

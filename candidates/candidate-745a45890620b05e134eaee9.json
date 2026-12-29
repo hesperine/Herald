@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-ac37b53b9f6d426c-49a7938a",
+  "campaign_ids": [
+    "campaign-ac37b53b9f6d426c-49a7938a"
+  ],
+  "detected_at": "2026-12-29T20:38:29.244036Z",
+  "facts": {},
+  "id": "candidate-745a45890620b05e134eaee9",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "public_text": "《明日方舟：终末地》× 必胜客「终末地必胜派对」合作宣传PV\n霓光轻跃，甜咸共舞。\n终末地携手必胜客，邀管理员相聚周年披萨派对，趁热留住这一刻的芝香欢愉。\n联动合作将于1月13日预售开启，1月14日联动正式上线。\n更多活动详情，请关注官方自媒体账号。",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6603657",
+      "content_hash": "857176ce87220f3b84a7b8d56639c13b90431d90540f8be6f0c7d3f6c1a5c388",
+      "excerpt": "《明日方舟：终末地》× 必胜客「终末地必胜派对」合作宣传PV\n霓光轻跃，甜咸共舞。\n终末地携手必胜客，邀管理员相聚周年披萨派对，趁热留住这一刻的芝香欢愉。\n联动合作将于1月13日预售开启，1月14日联动正式上线。\n更多活动详情，请关注官方自媒体账号。",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603657",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-29T13:20:47Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603657"
+    }
+  ],
+  "status": "structured"
+}

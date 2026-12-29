@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6603561",
+  "media_hashes": [
+    "43e8aec0ed67a337d59b92e1c2f776d497ff04218bc7d38e555248559af94de9"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261229/113/6b33817cfd50e462e0f5c2ba_91c496d2.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6603561",
+    "content_hash": "0c401d259209111fb4b0eea06a8671a6dccbcbf4dece2ecea3b8b86b5e9cd7cb",
+    "excerpt": "《明日方舟：终末地》特别映像「任务开始」\n从现在起，这不仅是我的任务，也是你的了。",
+    "first_seen_at": "2026-12-29T20:38:29.244036Z",
+    "id": "skland-6603561",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-29T11:50:22Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6603561"
+  },
+  "text": "《明日方舟：终末地》特别映像「任务开始」\n从现在起，这不仅是我的任务，也是你的了。"
+}

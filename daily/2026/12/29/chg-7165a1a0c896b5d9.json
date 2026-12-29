@@ -1,0 +1,15 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+  "detected_at": "2026-12-29T20:38:29.244036Z",
+  "field_paths": [],
+  "id": "chg-7165a1a0c896b5d9",
+  "kind": "new_campaign",
+  "published_at": "2026-12-29T13:45:21Z",
+  "semantic_key": "campaign-26de8da3ec259b5c-b8f5eca0:new-campaign",
+  "source_ids": [
+    "skland-6603132",
+    "skland-6603137"
+  ],
+  "summary": "新增联动：《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品"
+}

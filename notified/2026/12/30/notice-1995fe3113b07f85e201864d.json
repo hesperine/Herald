@@ -1,0 +1,21 @@
+{
+  "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [
+    "candidate-137a236723a1ba41d52706d7",
+    "candidate-e3f2fd45bf3804f7af600471"
+  ],
+  "delivery_day": "2026-12-30",
+  "facts": {
+    "activity-3379568aebd94fdf:活动": "工业铸造系列模型-帝江号（成品版&拼装版）",
+    "activity-3379568aebd94fdf:状态": "active",
+    "activity-ed1c6c9c05580697:活动": "“聚能构件”系列-佩丽卡监督的笔尖",
+    "activity-ed1c6c9c05580697:状态": "active",
+    "campaign:状态": "active"
+  },
+  "job_id": "notice-1995fe3113b07f85e201864d",
+  "public_text": "",
+  "semantic_key": "notice-1995fe3113b07f85e201864d",
+  "sent_at": "2026-12-29T20:40:04.010912Z"
+}

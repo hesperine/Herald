@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-a173978596fd7cc8-0e7a0bd0",
+  "detected_at": "2026-12-29T20:38:29.244036Z",
+  "field_paths": [],
+  "id": "chg-74429860d1761f9e",
+  "kind": "new_campaign",
+  "published_at": "2026-12-29T14:20:50Z",
+  "semantic_key": "campaign-a173978596fd7cc8-0e7a0bd0:new-campaign",
+  "source_ids": [
+    "skland-6603148"
+  ],
+  "summary": "新增联动：明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅"
+}

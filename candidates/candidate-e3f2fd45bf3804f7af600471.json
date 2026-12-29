@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+  "campaign_ids": [
+    "campaign-26de8da3ec259b5c-b8f5eca0"
+  ],
+  "detected_at": "2026-12-29T20:38:29.244036Z",
+  "facts": {},
+  "id": "candidate-e3f2fd45bf3804f7af600471",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "public_text": "▼明日方舟：终末地 “聚能构件”系列-佩丽卡监督的笔尖 企划公开▼\n明日方舟：终末地 X 星环重工 全新联合产品\n发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面，陪伴您度过平日里的点点时光！\n制作 星环重工\n更多情报，敬请期待后续公开！",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "7232373607086",
+      "account_name": "明日方舟终末地山团团",
+      "canonical_content_id": "6603137",
+      "content_hash": "0723991fbd5c3ac2906bb01597b42cf6806582f626b7a965f6b8a72a44b2f6ee",
+      "excerpt": "▼明日方舟：终末地 “聚能构件”系列-佩丽卡监督的笔尖 企划公开▼\n明日方舟：终末地 X 星环重工 全新联合产品\n发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面，陪伴您度过平日里的点点时光！\n制作 星环重工\n更多情报，敬请期待后续公开！",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603137",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-29T14:00:00Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603137"
+    }
+  ],
+  "status": "structured"
+}

@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-19af9710c78202ec-543bd3df",
+  "detected_at": "2026-12-29T20:38:29.244036Z",
+  "field_paths": [],
+  "id": "chg-9b5691b4731b77ca",
+  "kind": "new_campaign",
+  "published_at": "2026-12-29T14:10:44Z",
+  "semantic_key": "campaign-19af9710c78202ec-543bd3df:new-campaign",
+  "source_ids": [
+    "skland-6603142"
+  ],
+  "summary": "新增联动：《明日方舟：终末地》×水月雨「终末地边境通讯终端」联动"
+}

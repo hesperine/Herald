@@ -1,0 +1,24 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-a173978596fd7cc8-0e7a0bd0",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-fc3aaa76d300742b6516e7b4"
+  ],
+  "due_date": "2026-12-30",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "activity-b82083fb10129fc0:地点:city": "广州",
+    "activity-b82083fb10129fc0:活动": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
+    "activity-b82083fb10129fc0:状态": "active",
+    "campaign:状态": "active"
+  },
+  "id": "notice-8669d9822774227750cdd4ba",
+  "kind": "announcement",
+  "semantic_key": "notice-8669d9822774227750cdd4ba",
+  "summary": "新联动\n明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅\n地点:city：广州"
+}

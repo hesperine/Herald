@@ -1,0 +1,18 @@
+{
+  "campaign_id": "campaign-19af9710c78202ec-543bd3df",
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [
+    "candidate-7e95b98f6f2bfddaa163910b"
+  ],
+  "delivery_day": "2026-12-30",
+  "facts": {
+    "activity-79ba1998fcb694fe:活动": "终末地边境通讯终端",
+    "activity-79ba1998fcb694fe:状态": "active",
+    "campaign:状态": "active"
+  },
+  "job_id": "notice-8595789ca17857a267cea628",
+  "public_text": "",
+  "semantic_key": "notice-8595789ca17857a267cea628",
+  "sent_at": "2026-12-29T20:40:04.010912Z"
+}

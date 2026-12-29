@@ -1,0 +1,23 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-19af9710c78202ec-543bd3df",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-7e95b98f6f2bfddaa163910b"
+  ],
+  "due_date": "2026-12-30",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "activity-79ba1998fcb694fe:活动": "终末地边境通讯终端",
+    "activity-79ba1998fcb694fe:状态": "active",
+    "campaign:状态": "active"
+  },
+  "id": "notice-8595789ca17857a267cea628",
+  "kind": "announcement",
+  "semantic_key": "notice-8595789ca17857a267cea628",
+  "summary": "新联动\n终末地边境通讯终端（详情待公布）"
+}

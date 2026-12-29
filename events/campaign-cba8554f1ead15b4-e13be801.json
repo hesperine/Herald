@@ -1,0 +1,145 @@
+{
+  "activities": [
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "设计品牌联名「力气托 金属茶托礼盒」即将登场",
+          "source_id": "skland-6603145"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "共推出「有必要合作」与「身心健康」两套主题礼盒产品。\n产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。",
+          "source_id": "skland-6603145"
+        }
+      ],
+      "id": "activity-0c8fb8b0f09734d9",
+      "kind": "product",
+      "related_offers": null,
+      "rules": "共推出「有必要合作」与「身心健康」两套主题礼盒产品。产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。",
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "「力气托 金属茶托礼盒」联名产品",
+      "uncertainties": [
+        "联名产品正式发售日期未说明",
+        "两套主题礼盒各自的具体内容未说明"
+      ],
+      "venues": []
+    },
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[1].title",
+          "quote": "于一周年庆典主题快闪线下首发",
+          "source_id": "skland-6603145"
+        },
+        {
+          "field_path": "activities[1].rules",
+          "quote": "本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
+          "source_id": "skland-6603145"
+        }
+      ],
+      "id": "activity-fff61981531c193d",
+      "kind": "popup",
+      "related_offers": null,
+      "rules": "本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
+      "start_at": null,
+      "start_date": null,
+      "status": "details_pending",
+      "title": "一周年庆典主题快闪",
+      "uncertainties": [
+        "快闪举办日期、地点及具体形式未说明",
+        "现场首发数量未说明"
+      ],
+      "venues": []
+    }
+  ],
+  "activity_redirects": {},
+  "announced_at": "2026-12-29T14:15:52Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "activities.activity-0c8fb8b0f09734d9.rules": {
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "observation_id": "skland-6603145",
+      "published_at": "2026-12-29T14:15:52Z",
+      "quote": "共推出「有必要合作」与「身心健康」两套主题礼盒产品。\n产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。",
+      "source_id": "skland-6603145"
+    },
+    "activities.activity-0c8fb8b0f09734d9.title": {
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "observation_id": "skland-6603145",
+      "published_at": "2026-12-29T14:15:52Z",
+      "quote": "设计品牌联名「力气托 金属茶托礼盒」即将登场",
+      "source_id": "skland-6603145"
+    },
+    "activities.activity-fff61981531c193d.rules": {
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "observation_id": "skland-6603145",
+      "published_at": "2026-12-29T14:15:52Z",
+      "quote": "本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
+      "source_id": "skland-6603145"
+    },
+    "activities.activity-fff61981531c193d.title": {
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "observation_id": "skland-6603145",
+      "published_at": "2026-12-29T14:15:52Z",
+      "quote": "于一周年庆典主题快闪线下首发",
+      "source_id": "skland-6603145"
+    },
+    "partner": {
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "observation_id": "skland-6603145",
+      "published_at": "2026-12-29T14:15:52Z",
+      "quote": "本次联名由设计品牌 非必要不合作Nidea.Nlight 特别呈现",
+      "source_id": "skland-6603145"
+    },
+    "title": {
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "observation_id": "skland-6603145",
+      "published_at": "2026-12-29T14:15:52Z",
+      "quote": "终末地 × 非必要不合作——设计品牌联名「力气托 金属茶托礼盒」即将登场",
+      "source_id": "skland-6603145"
+    }
+  },
+  "first_seen_at": "2026-12-29T20:38:29.244036Z",
+  "id": "campaign-cba8554f1ead15b4-e13be801",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "partner": "非必要不合作",
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "7232373607086",
+      "account_name": "明日方舟终末地山团团",
+      "canonical_content_id": "6603145",
+      "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
+      "excerpt": "▼终末地 × 非必要不合作——设计品牌联名「力气托 金属茶托礼盒」即将登场▼\n请保持清醒，以及，祝您入职一周年快乐。\n本次联名由设计品牌 非必要不合作Nidea.Nlight 特别呈现，共推出「有必要合作」与「身心健康」两套主题礼盒产品。\n产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。\n是一件茶托，也不止是一件茶托。方寸之间，承载着对一周年的祝贺，也寄托着对未来的期许——愿每一次举杯，都有所期盼。\n*本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
+      "first_seen_at": "2026-12-29T20:38:29.244036Z",
+      "id": "skland-6603145",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "68caa95a845ddb1a0849590645656bf5fefcf33887bc9ee1dce373fbb72e3c26"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261229/130/6b333bca4ac9b93c5c20012f_e71aef33.webp"
+      ],
+      "published_at": "2026-12-29T14:15:52Z",
+      "summary": "终末地与非必要不合作推出「力气托 金属茶托礼盒」联名，含两套主题礼盒及产品构成；少量现货将在一周年庆典主题快闪线下首发。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6603145"
+    }
+  ],
+  "status": "details_pending",
+  "title": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名",
+  "updated_at": "2026-12-29T20:38:29.244036Z"
+}

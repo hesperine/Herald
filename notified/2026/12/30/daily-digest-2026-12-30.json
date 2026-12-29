@@ -1,0 +1,12 @@
+{
+  "campaign_id": null,
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [],
+  "delivery_day": "2026-12-30",
+  "facts": {},
+  "job_id": "daily-digest-2026-12-30",
+  "public_text": "",
+  "semantic_key": "daily-digest:2026-12-30",
+  "sent_at": "2026-12-29T20:40:04.010912Z"
+}

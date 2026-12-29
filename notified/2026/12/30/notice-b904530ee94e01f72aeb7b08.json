@@ -1,0 +1,19 @@
+{
+  "campaign_id": "campaign-075ac607bd101aa6-153c6351",
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [
+    "candidate-9fc79b70ee1dcb3b7316d65d",
+    "candidate-e510bb6f8032c5be585b4bb5"
+  ],
+  "delivery_day": "2026-12-30",
+  "facts": {
+    "activity-986ada413702576e:活动": "《流浪者的呼声》",
+    "activity-986ada413702576e:状态": "active",
+    "campaign:状态": "active"
+  },
+  "job_id": "notice-b904530ee94e01f72aeb7b08",
+  "public_text": "",
+  "semantic_key": "notice-b904530ee94e01f72aeb7b08",
+  "sent_at": "2026-12-29T20:40:04.010912Z"
+}
