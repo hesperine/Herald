@@ -31,6 +31,44 @@
         "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束"
       }
     ],
+    "2027-01-07": [
+      {
+        "action_id": "activity-65845eeed9025b53--start",
+        "activity_id": "activity-65845eeed9025b53",
+        "at": "2027-01-07T00:00:00+08:00",
+        "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+        "ip_name": "明日方舟：终末地",
+        "kind": "event_start",
+        "title": "鹰角网络专列开始"
+      },
+      {
+        "action_id": "activity-63ce180a32ee7d39--start",
+        "activity_id": "activity-63ce180a32ee7d39",
+        "at": "2027-01-07T00:00:00+08:00",
+        "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+        "ip_name": "明日方舟：终末地",
+        "kind": "event_start",
+        "title": "多城线下快闪开始"
+      },
+      {
+        "action_id": "activity-c10695fabd168f11--start",
+        "activity_id": "activity-c10695fabd168f11",
+        "at": "2027-01-07T00:00:00+08:00",
+        "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+        "ip_name": "明日方舟",
+        "kind": "event_start",
+        "title": "鹰角网络专列开始"
+      },
+      {
+        "action_id": "activity-c0596fc2843998e2--start",
+        "activity_id": "activity-c0596fc2843998e2",
+        "at": "2027-01-07T00:00:00+08:00",
+        "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+        "ip_name": "明日方舟",
+        "kind": "event_start",
+        "title": "多城线下快闪开始"
+      }
+    ],
     "2027-01-10": [
       {
         "action_id": "action-70061580e11479bc--end",

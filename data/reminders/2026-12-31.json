@@ -1,0 +1,139 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-f8566ad223e3c0c84fff6da1",
+      "campaign_title": "原神 · 候选联动信息",
+      "detail_url": null,
+      "extraction_status": "pending",
+      "ip_name": "原神",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n《原神》「雪落」音乐主题活动正式上线\n《原神》「雪落」音乐主题活动正式上线。欢迎旅行者点击下方链接参与活动。\nQQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）\n〓活动时间〓\n2026/12/30 12:00 至 2027/1/13 23:59\n〓活动简介〓\n活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n获得兑换码后，旅行者可前往游戏内「设置」-「账户」-「兑换码」领取礼包；\n更多音乐活动请查看活动页面。\n〓活动奖励〓\n40原石（限量600万份）\n〓温馨提示〓\n1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。\n*活动页面内部分数据更新存在1分钟延迟，延迟后会自动刷新，请旅行者们稍候。\n关于《原神》\n《原神》是由米哈游自研的一款开放世界冒险RPG。你将在游戏中探索一个被称作「提瓦特」的幻想世界。\n在这广阔的世界中，你可以踏遍七国，邂逅性格各异、能力独特"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "原神官方公告",
+          "summary": null,
+          "url": "https://ys.mihoyo.com/main/news/detail/168561"
+        }
+      ]
+    },
+    {
+      "activity": {
+        "title": "《明日方舟：终末地》一周年庆典主题快闪"
+      },
+      "activity_id": "activity-45fde9c05ba5bd70",
+      "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+      "campaign_title": "《明日方舟：终末地》一周年庆典主题快闪",
+      "detail_url": "event.html?id=campaign-bd28c7eed7bdc4f5-a88c29e0#activity-activity-45fde9c05ba5bd70",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": "activity-45fde9c05ba5bd70--start",
+          "date_only": "2027-01-01",
+          "expected_at": "2027-01-01T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：《明日方舟：终末地》一周年庆典主题快闪开始"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "官方公布《明日方舟：终末地》一周年庆典主题快闪，将在北京、上海、广州、深圳、重庆举办，并说明打卡赠明信片、现场满赠、预约安排及预约开启时间。",
+          "url": "https://www.skland.com/article?id=6593243"
+        }
+      ]
+    },
+    {
+      "activity": {
+        "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」"
+      },
+      "activity_id": "activity-fae63b954ff5dc43",
+      "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+      "campaign_title": "2027终末回响-镌宇留声",
+      "detail_url": "event.html?id=campaign-33639fc1a778a056-4f150fdc#activity-activity-fae63b954ff5dc43",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": "activity-fae63b954ff5dc43--start",
+          "date_only": "2027-01-01",
+          "expected_at": "2027-01-01T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：「2027明日方舟：终末地终末回响专场演出-镌宇留声」开始"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。",
+          "url": "https://www.skland.com/article?id=6561926"
+        },
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "官方发布专场演出开演指引，重申演出日期、日场夜场时间、检票时段、实名入场与退票规则，并说明门票已全部售罄、现场无场贩区，主题周边将在周年主题快闪店同步贩售。",
+          "url": "https://www.skland.com/article?id=6598551"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+      "campaign_title": "中国中铁设计×鹰角网络 联动",
+      "detail_url": "event.html?id=campaign-242726a2378483b0-f2daf72f",
+      "extraction_status": null,
+      "ip_name": "明日方舟",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n鹰角网络专列\n开始日期：2027-01-07\n规则：联动线路：广州白云站 ⇌ 深圳东站；具体运营情况以实际车票开售时为准。\n地点:city：深圳\n地点:name：深圳东站\n多城线下快闪\n开始日期：2027-01-07"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟Arknights",
+          "summary": "中国中铁设计×鹰角网络联动官宣：1月7日起上线广州白云站⇌深圳东站联动专列，并预告多城线下快闪同步上线，详情待官方资讯。",
+          "url": "https://www.skland.com/article?id=6606248"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+      "campaign_title": "中国中铁设计×鹰角网络联动",
+      "detail_url": "event.html?id=campaign-f860eebf444137fd-8e1b4053",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n鹰角网络专列\n开始日期：2027-01-07\n地点:city：深圳\n地点:name：深圳东站\n多城线下快闪\n开始日期：2027-01-07"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "中国中铁设计×鹰角网络联动即将开启，1月7日起上线广州白云站⇌深圳东站联动专列，多城线下快闪预计同日同步上线，详情待官方资讯。",
+          "url": "https://www.skland.com/article?id=6606251"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-31"
+}

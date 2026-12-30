@@ -4,6 +4,64 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-65845eeed9025b53",
+          "kind": "city_tour",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "鹰角网络专列"
+        },
+        {
+          "end_at": null,
+          "id": "activity-63ce180a32ee7d39",
+          "kind": "popup",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "多城线下快闪"
+        }
+      ],
+      "id": "campaign-f860eebf444137fd-8e1b4053",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": "中国中铁设计",
+      "status": "details_pending",
+      "title": "中国中铁设计×鹰角网络联动",
+      "updated_at": "2026-12-30T20:04:44.995246+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
+          "id": "activity-c10695fabd168f11",
+          "kind": "city_tour",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "鹰角网络专列"
+        },
+        {
+          "end_at": null,
+          "id": "activity-c0596fc2843998e2",
+          "kind": "popup",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "多城线下快闪"
+        }
+      ],
+      "id": "campaign-242726a2378483b0-f2daf72f",
+      "ip_name": "明日方舟",
+      "ip_slug": "arknights",
+      "partner": "中国中铁设计",
+      "status": "details_pending",
+      "title": "中国中铁设计×鹰角网络 联动",
+      "updated_at": "2026-12-30T20:04:44.995246+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-0c8fb8b0f09734d9",
           "kind": "product",
           "reachability": "unknown",
@@ -1314,6 +1372,276 @@
         "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」开始"
       },
       "url": "event.html?id=campaign-33639fc1a778a056-4f150fdc#activity-activity-fae63b954ff5dc43"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[1].title",
+            "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+            "source_id": "skland-6606251"
+          },
+          {
+            "field_path": "activities[1].start_date",
+            "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+            "source_id": "skland-6606251"
+          }
+        ],
+        "id": "activity-63ce180a32ee7d39",
+        "kind": "popup",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": "2027-01-07",
+        "status": "details_pending",
+        "title": "多城线下快闪",
+        "uncertainties": [
+          "具体城市、地点及活动详情未公布，需关注官方资讯"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+      "campaign_title": "中国中铁设计×鹰角网络联动",
+      "ip_name": "明日方舟：终末地",
+      "next": {
+        "at": "2027-01-07T00:00:00+08:00",
+        "date": "2027-01-07",
+        "title": "多城线下快闪开始"
+      },
+      "url": "event.html?id=campaign-f860eebf444137fd-8e1b4053#activity-activity-63ce180a32ee7d39"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "搭乘「鹰角网络专列」，一同奔赴新的站点。",
+            "source_id": "skland-6606251"
+          },
+          {
+            "field_path": "activities[0].start_date",
+            "quote": "1月7日起，联动专列即将上线！",
+            "source_id": "skland-6606251"
+          },
+          {
+            "field_path": "activities[0].venues[0].name",
+            "quote": "广州白云站 ⇌ 深圳东站",
+            "source_id": "skland-6606251"
+          },
+          {
+            "field_path": "activities[0].venues[1].name",
+            "quote": "广州白云站 ⇌ 深圳东站",
+            "source_id": "skland-6606251"
+          }
+        ],
+        "id": "activity-65845eeed9025b53",
+        "kind": "city_tour",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": "2027-01-07",
+        "status": "details_pending",
+        "title": "鹰角网络专列",
+        "uncertainties": [
+          "具体运营情况以实际车票开售时为准，车票开售时间未公布"
+        ],
+        "venues": [
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "广州",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[0].name",
+                "quote": "广州白云站 ⇌ 深圳东站",
+                "source_id": "skland-6606251"
+              }
+            ],
+            "id": "venue-a3f2b910da46ac55",
+            "name": "广州白云站",
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "深圳",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[1].name",
+                "quote": "广州白云站 ⇌ 深圳东站",
+                "source_id": "skland-6606251"
+              }
+            ],
+            "id": "venue-ac5fa02e60e68427",
+            "name": "深圳东站",
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+      "campaign_title": "中国中铁设计×鹰角网络联动",
+      "ip_name": "明日方舟：终末地",
+      "next": {
+        "at": "2027-01-07T00:00:00+08:00",
+        "date": "2027-01-07",
+        "title": "鹰角网络专列开始"
+      },
+      "url": "event.html?id=campaign-f860eebf444137fd-8e1b4053#activity-activity-65845eeed9025b53"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[1].title",
+            "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[1].kind",
+            "quote": "多城线下快闪预计于1月7日同步上线",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[1].start_date",
+            "quote": "多城线下快闪预计于1月7日同步上线",
+            "source_id": "skland-6606248"
+          }
+        ],
+        "id": "activity-c0596fc2843998e2",
+        "kind": "popup",
+        "related_offers": null,
+        "rules": null,
+        "start_at": null,
+        "start_date": "2027-01-07",
+        "status": "details_pending",
+        "title": "多城线下快闪",
+        "uncertainties": [
+          "快闪具体城市、地点、结束日期及参与方式未公布，详情待官方资讯"
+        ],
+        "venues": []
+      },
+      "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+      "campaign_title": "中国中铁设计×鹰角网络 联动",
+      "ip_name": "明日方舟",
+      "next": {
+        "at": "2027-01-07T00:00:00+08:00",
+        "date": "2027-01-07",
+        "title": "多城线下快闪开始"
+      },
+      "url": "event.html?id=campaign-242726a2378483b0-f2daf72f#activity-activity-c0596fc2843998e2"
+    },
+    {
+      "activity": {
+        "actions": [],
+        "end_at": null,
+        "end_date": null,
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "搭乘「鹰角网络专列」，一同奔赴新的站点。",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[0].kind",
+            "quote": "1月7日起，联动专列即将上线！",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[0].start_date",
+            "quote": "2027年1月7日起",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "【联动线路】\n广州白云站 ⇌ 深圳东站\n*具体运营情况以实际车票开售时为准。",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[0].venues[0].name",
+            "quote": "广州白云站 ⇌ 深圳东站",
+            "source_id": "skland-6606248"
+          },
+          {
+            "field_path": "activities[0].venues[1].name",
+            "quote": "广州白云站 ⇌ 深圳东站",
+            "source_id": "skland-6606248"
+          }
+        ],
+        "id": "activity-c10695fabd168f11",
+        "kind": "city_tour",
+        "related_offers": null,
+        "rules": "联动线路：广州白云站 ⇌ 深圳东站；具体运营情况以实际车票开售时为准。",
+        "start_at": null,
+        "start_date": "2027-01-07",
+        "status": "details_pending",
+        "title": "鹰角网络专列",
+        "uncertainties": [
+          "专列结束日期未说明",
+          "具体运营情况以实际车票开售时为准，车票开售时间未公布"
+        ],
+        "venues": [
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "广州",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[0].name",
+                "quote": "广州白云站 ⇌ 深圳东站",
+                "source_id": "skland-6606248"
+              }
+            ],
+            "id": "venue-1591df12a5e2bf88",
+            "name": "广州白云站",
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "深圳",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[1].name",
+                "quote": "广州白云站 ⇌ 深圳东站",
+                "source_id": "skland-6606248"
+              }
+            ],
+            "id": "venue-25880cc4464a554f",
+            "name": "深圳东站",
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          }
+        ]
+      },
+      "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+      "campaign_title": "中国中铁设计×鹰角网络 联动",
+      "ip_name": "明日方舟",
+      "next": {
+        "at": "2027-01-07T00:00:00+08:00",
+        "date": "2027-01-07",
+        "title": "鹰角网络专列开始"
+      },
+      "url": "event.html?id=campaign-242726a2378483b0-f2daf72f#activity-activity-c10695fabd168f11"
     },
     {
       "activity": {
@@ -3380,5 +3708,5 @@
       "url": "event.html?id=campaign-cba8554f1ead15b4-e13be801#activity-activity-fff61981531c193d"
     }
   ],
-  "generated_at": "2026-12-30T08:19:08.240469+08:00"
+  "generated_at": "2026-12-31T04:05:42.770992+08:00"
 }

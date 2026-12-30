@@ -1,303 +1,729 @@
 {
   "cards": [
     {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-f8566ad223e3c0c84fff6da1",
+      "campaign_notice": false,
+      "campaign_title": "原神 · 候选联动信息",
+      "detail_campaign_id": null,
+      "extraction_status": "pending",
+      "ip_name": "原神",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n《原神》「雪落」音乐主题活动正式上线\n《原神》「雪落」音乐主题活动正式上线。欢迎旅行者点击下方链接参与活动。\nQQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）\n〓活动时间〓\n2026/12/30 12:00 至 2027/1/13 23:59\n〓活动简介〓\n活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n获得兑换码后，旅行者可前往游戏内「设置」-「账户」-「兑换码」领取礼包；\n更多音乐活动请查看活动页面。\n〓活动奖励〓\n40原石（限量600万份）\n〓温馨提示〓\n1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。\n*活动页面内部分数据更新存在1分钟延迟，延迟后会自动刷新，请旅行者们稍候。\n关于《原神》\n《原神》是由米哈游自研的一款开放世界冒险RPG。你将在游戏中探索一个被称作「提瓦特」的幻想世界。\n在这广阔的世界中，你可以踏遍七国，邂逅性格各异、能力独特"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "genshin-impact-official",
+          "account_name": "原神官方公告",
+          "canonical_content_id": "168561",
+          "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+          "excerpt": "《原神》「雪落」音乐主题活动正式上线\n《原神》「雪落」音乐主题活动正式上线。欢迎旅行者点击下方链接参与活动。\nQQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）\n〓活动时间〓\n2026/12/30 12:00 至 2027/1/13 23:59\n〓活动简介〓\n活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n获得兑换码后，旅行者可前往游戏内「设置」-「账户」-「兑换码」领取礼包；\n更多音乐活动请查看活动页面。\n〓活动奖励〓\n40原石（限量600万份）\n〓温馨提示〓\n1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。\n*活动页面内部分数据更新存在1分钟延迟，延迟后会自动刷新，请旅行者们稍候。\n关于《原神》\n《原神》是由米哈游自研的一款开放世界冒险RPG。你将在游戏中探索一个被称作「提瓦特」的幻想世界。\n在这广阔的世界中，你可以踏遍七国，邂逅性格各异、能力独特",
+          "first_seen_at": "2026-12-30T20:04:44.995246Z",
+          "id": "website-genshin-impact-official-168561",
+          "is_official": true,
+          "kind": "website",
+          "media_hashes": [],
+          "media_urls": [],
+          "published_at": "2026-12-30T12:05:00+08:00",
+          "summary": null,
+          "updated_at": null,
+          "url": "https://ys.mihoyo.com/main/news/detail/168561"
+        }
+      ]
+    },
+    {
       "activity": {
         "actions": [
           {
-            "at": "2026-12-25T12:00:00+08:00",
+            "at": null,
             "cancelled": false,
-            "end_at": "2027-01-10T23:59:00+08:00",
-            "end_condition": null,
+            "end_at": null,
+            "end_condition": "每日奖品数量有限，先到先得",
             "end_date": null,
             "ended": false,
             "evidence": [
               {
-                "field_path": "activities[1].actions[0].kind",
-                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[0].kind",
+                "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[0].at",
-                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[0].rules",
+                "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[0].end_at",
-                "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[0].quantity_limit",
+                "quote": "每日奖品数量有限，先到先得，请勿重复领取",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[0].rules",
-                "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[0].end_condition",
+                "quote": "每日奖品数量有限，先到先得",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[0].scope",
-                "quote": "2、明日方舟旗舰店",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[0].requires_rush",
+                "quote": "每日奖品数量有限，先到先得",
+                "source_id": "skland-6593243"
               }
             ],
-            "id": "action-d2715a8f2605f397",
+            "id": "action-0eb0cc6f634e31ef",
             "kind": "gift",
-            "platform": "天猫",
-            "quantity_limit": null,
+            "platform": null,
+            "quantity_limit": "每日奖品数量有限",
             "requires_reservation": null,
-            "requires_rush": null,
-            "rules": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-            "scope": "明日方舟旗舰店“玲珑心愿”任意商品",
+            "requires_rush": true,
+            "rules": "前往打卡区域参与活动，即可获得一周年主题明信片*1；每日奖品数量有限，先到先得，请勿重复领取，活动特典如有问题请现场联系工作人员处理。",
+            "scope": "主题快闪打卡区域",
             "start_date": null,
-            "title": "明日方舟旗舰店满赠特典迷你徽章组",
+            "title": "打卡活动赠一周年主题明信片",
             "url": null
           },
           {
-            "at": "2026-12-25T12:00:00+08:00",
+            "at": null,
             "cancelled": false,
-            "end_at": "2026-12-31T23:59:00+08:00",
+            "end_at": null,
             "end_condition": null,
             "end_date": null,
             "ended": false,
             "evidence": [
               {
-                "field_path": "activities[1].actions[1].kind",
-                "quote": "购买任意单件商品即可享受立减12%优惠！",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[1].kind",
+                "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[1].at",
-                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[1].rules",
+                "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[1].end_at",
-                "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[1].rules",
+                "quote": "单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+                "source_id": "skland-6593243"
               },
               {
-                "field_path": "activities[1].actions[1].rules",
-                "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].actions[1].scope",
-                "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].actions[1].scope",
+                "quote": "活动期间在主题快闪店现场单笔订单消费满219元",
+                "source_id": "skland-6593243"
               }
             ],
-            "id": "action-b59c69bb5fa402b3",
-            "kind": "discount",
-            "platform": "天猫",
+            "id": "action-600743df4ddc5d9a",
+            "kind": "gift",
+            "platform": null,
             "quantity_limit": null,
             "requires_reservation": null,
             "requires_rush": null,
-            "rules": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
-            "scope": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
+            "rules": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1；单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+            "scope": "主题快闪店现场",
             "start_date": null,
-            "title": "明日方舟旗舰店店铺立减12%",
+            "title": "快闪店现场单笔消费满219元赠工艺镭射卡",
+            "url": null
+          },
+          {
+            "at": "2026-12-27T19:00:00+08:00",
+            "cancelled": false,
+            "end_at": null,
+            "end_condition": null,
+            "end_date": null,
+            "ended": false,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[2].kind",
+                "quote": "【预约开启时间】\n2026年12月27日 19:00",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[2].at",
+                "quote": "2026年12月27日 19:00",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[2].platform",
+                "quote": "次元GO活动预约小程序",
+                "source_id": "skland-6593243"
+              },
+              {
+                "field_path": "activities[0].actions[2].requires_reservation",
+                "quote": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "action-c6be80293921bfac",
+            "kind": "reservation_open",
+            "platform": "次元GO活动预约小程序",
+            "quantity_limit": null,
+            "requires_reservation": true,
+            "requires_rush": null,
+            "rules": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，请以官方后续公告为准；现场将根据人流情况机动开放临时预约名额。",
+            "scope": "周边快闪店",
+            "start_date": null,
+            "title": "周边快闪店预约开启",
             "url": null
           }
         ],
         "end_at": null,
-        "end_date": "2027-01-10",
+        "end_date": "2027-01-30",
         "evidence": [
           {
-            "field_path": "activities[1].kind",
-            "quote": "【明日方舟旗舰店】开启线上预售",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].kind",
+            "quote": "一周年庆典主题快闪即将开启！",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].start_date",
-            "quote": "2026年12月25日 ~ 2027年1月10日",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].start_date",
+            "quote": "2027年1月1日-2027年1月30日",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].end_date",
-            "quote": "2026年12月25日 ~ 2027年1月10日",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].end_date",
+            "quote": "2027年1月1日-2027年1月30日",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].venues[0].name",
-            "quote": "【明日方舟旗舰店】开启线上预售",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].venues[0].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].venues[0].online_platform",
-            "quote": "天猫搜索：明日方舟旗舰店",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].venues[1].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[0].kind",
-            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].venues[2].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[0].at",
-            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].venues[3].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[0].end_at",
-            "quote": "2026年12月25日 12:00 ~ 2027年1月10日 23:59",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].venues[4].city",
+            "quote": "北京、上海、广州、深圳、重庆",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[0].rules",
-            "quote": "活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].rules",
+            "quote": "其中广州场为1月1日至1月28日",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[0].scope",
-            "quote": "2、明日方舟旗舰店",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].rules",
+            "quote": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，请以官方后续公告为准",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[1].kind",
-            "quote": "购买任意单件商品即可享受立减12%优惠！",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].actions[0].kind",
+            "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[1].at",
-            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].actions[0].rules",
+            "quote": "前往打卡区域参与活动，即可获得一周年主题明信片*1！",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[1].end_at",
-            "quote": "2026年12月25日 12:00 ~ 2026年12月31日 23:59",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].actions[0].quantity_limit",
+            "quote": "每日奖品数量有限，先到先得，请勿重复领取",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[1].rules",
-            "quote": "活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].actions[0].end_condition",
+            "quote": "每日奖品数量有限，先到先得",
+            "source_id": "skland-6593243"
           },
           {
-            "field_path": "activities[1].actions[1].scope",
-            "quote": "明日方舟旗舰店全店商品（部分商品除外，详见注意事项）",
-            "source_id": "skland-6580652"
+            "field_path": "activities[0].actions[0].requires_rush",
+            "quote": "每日奖品数量有限，先到先得",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].kind",
+            "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].rules",
+            "quote": "活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].rules",
+            "quote": "单笔订单满额仅可获取满赠特典一份，不可重复获得。",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[1].scope",
+            "quote": "活动期间在主题快闪店现场单笔订单消费满219元",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].kind",
+            "quote": "【预约开启时间】\n2026年12月27日 19:00",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].at",
+            "quote": "2026年12月27日 19:00",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].platform",
+            "quote": "次元GO活动预约小程序",
+            "source_id": "skland-6593243"
+          },
+          {
+            "field_path": "activities[0].actions[2].requires_reservation",
+            "quote": "本次周边快闪店活动于2027年1月1日-1月3日期间为预约制",
+            "source_id": "skland-6593243"
           }
         ],
-        "id": "activity-723fe3c272d66618",
-        "kind": "online",
+        "id": "activity-45fde9c05ba5bd70",
+        "kind": "popup",
         "related_offers": null,
-        "rules": "玲珑心愿系列的部分新品，将于【明日方舟旗舰店】开启线上预售。",
+        "rules": "活动地点为北京、上海、广州、深圳、重庆；其中广州场为2027年1月1日至1月28日。2027年1月1日至1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，以官方后续公告为准；现场将根据人流情况机动开放临时预约名额。",
         "start_at": null,
-        "start_date": "2026-12-25",
+        "start_date": "2027-01-01",
         "status": "details_pending",
-        "title": "明日方舟旗舰店「玲珑心愿」线上预售",
+        "title": "《明日方舟：终末地》一周年庆典主题快闪",
         "uncertainties": [
-          "线上预售的具体开启时刻正文未说明，仅给出日期区间。"
+          "广州场结束日期为2027年1月28日，其余城市结束日期为2027年1月30日。",
+          "2027年1月4日起的预约安排将根据现场情况调整，具体安排待官方后续公告。",
+          "详细预约方式、活动详情及贩售清单见配图，正文未展开。"
         ],
         "venues": [
           {
             "address": null,
             "business_hours": null,
-            "city": null,
+            "city": "北京",
             "country": "CN",
             "evidence": [
               {
-                "field_path": "activities[1].venues[0].name",
-                "quote": "【明日方舟旗舰店】开启线上预售",
-                "source_id": "skland-6580652"
-              },
-              {
-                "field_path": "activities[1].venues[0].online_platform",
-                "quote": "天猫搜索：明日方舟旗舰店",
-                "source_id": "skland-6580652"
+                "field_path": "activities[0].venues[0].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
               }
             ],
-            "id": "venue-9a3089ee7bbc321c",
-            "name": "明日方舟旗舰店",
+            "id": "venue-b0ff40ded4bc5399",
+            "name": null,
             "nationwide": false,
-            "online_platform": "天猫",
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "上海",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[1].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-6750224235d467f8",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "广州",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[2].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-13477331fa367ab3",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "深圳",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[3].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-d4238810c3053acf",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          },
+          {
+            "address": null,
+            "business_hours": null,
+            "city": "重庆",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[4].city",
+                "quote": "北京、上海、广州、深圳、重庆",
+                "source_id": "skland-6593243"
+              }
+            ],
+            "id": "venue-612596d49a27c4c5",
+            "name": null,
+            "nationwide": false,
+            "online_platform": null,
             "province": null
           }
         ]
       },
-      "activity_id": "activity-723fe3c272d66618",
-      "campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "activity_id": "activity-45fde9c05ba5bd70",
+      "campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
       "campaign_notice": false,
-      "campaign_title": "明日方舟「玲珑心愿」主题线下快闪活动",
-      "detail_campaign_id": "campaign-328c452b295b66f0-70f1b534",
+      "campaign_title": "《明日方舟：终末地》一周年庆典主题快闪",
+      "detail_campaign_id": "campaign-bd28c7eed7bdc4f5-a88c29e0",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": "activity-45fde9c05ba5bd70--start",
+          "date_only": "2027-01-01",
+          "expected_at": "2027-01-01T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：《明日方舟：终末地》一周年庆典主题快闪开始"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "7232373607086",
+          "account_name": "明日方舟终末地山团团",
+          "canonical_content_id": "6593243",
+          "content_hash": "05b0c24752e761363974957bce07543df8285cf29f69120fe99abb389a2bc85f",
+          "excerpt": "▼管理员！线下欢聚时刻到！▼明日方舟：终末地 一周年庆典主题快闪即将开启！\n今天，怀着喜悦的心情，团团向大家正式公布：周年庆典主题快闪情报来啦！\n现场活动？场贩清单？且看我为你逐一揭晓～\n管理员！一起开心度过终末地的第一个周年纪念吧🥺\n【活动地点】\n北京、上海、广州、深圳、重庆\n【活动时间】\n2027年1月1日-2027年1月30日\n※ 其中广州场为1月1日至1月28日\n【打卡活动】\n前往打卡区域参与活动，即可获得一周年主题明信片*1！\n※ 每日奖品数量有限，先到先得，请勿重复领取，活动特典如有问题请现场联系工作人员处理。\n【快闪满赠】\n活动期间在主题快闪店现场单笔订单消费满219元，即可获赠【工艺镭射卡（随机一款）】*1。\n※ 单笔订单满额仅可获取满赠特典一份，不可重复获得。\n【预约说明】\n1、本次周边快闪店活动于2027年1月1日-1月3日期间为预约制，1月4日起的预约安排将根据现场情况调整，请以官方后续公告为准；\n2、如遇商品售后问题，可发送邮件至承办方@次元GO邮箱ciyuango_service@163.com；\n3、现场将根据人流情况机动开放临时预约名额。\n【预约开启时间】",
+          "first_seen_at": "2026-12-25T19:13:01.225759Z",
+          "id": "skland-6593243",
+          "is_official": true,
+          "kind": "skland",
+          "media_hashes": [
+            "6f4155423d4b3da35662c7314978f7902afee5421962fe40667a9b0af832d165",
+            "652b4a2354bdfee8dc460b45ea7dbed32e204ea9d98ba197da5daa2773d0f391",
+            "65ff57dd5d3268be9a485f27c28019a4dc1371a7c166c1058b12a8b10d11d02d",
+            "41685bdb8b67c2c2d40b416925c948ae52614dae30f4e2729ca425c74dfabe1b"
+          ],
+          "media_urls": [
+            "https://bbs.hycdn.cn/image/common/20261224/130/6b2cfd587f1804a18ff1b67a_96d20048.webp",
+            "https://bbs.hycdn.cn/image/common/20261224/130/6b2cfd638bd9e2369b1823f3_004865de.webp",
+            "https://bbs.hycdn.cn/image/common/20261225/130/6b2df2a01595c939a00a12ba_65de0095.webp",
+            "https://bbs.hycdn.cn/image/common/20261224/130/6b2cfd637f28ff306d973c4a_96d20048.webp"
+          ],
+          "published_at": "2026-12-25T04:00:17Z",
+          "summary": "官方公布《明日方舟：终末地》一周年庆典主题快闪，将在北京、上海、广州、深圳、重庆举办，并说明打卡赠明信片、现场满赠、预约安排及预约开启时间。",
+          "updated_at": null,
+          "url": "https://www.skland.com/article?id=6593243"
+        }
+      ]
+    },
+    {
+      "activity": {
+        "actions": [
+          {
+            "at": "2026-12-15T19:00:00+08:00",
+            "cancelled": false,
+            "end_at": null,
+            "end_condition": null,
+            "end_date": null,
+            "ended": true,
+            "evidence": [
+              {
+                "field_path": "activities[0].actions[0].at",
+                "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+                "source_id": "skland-6561926"
+              },
+              {
+                "field_path": "activities[0].actions[0].platform",
+                "quote": "本次票务和bilibili会员购合作。",
+                "source_id": "skland-6561926"
+              },
+              {
+                "field_path": "activities[0].actions[0].url",
+                "quote": "购票链接：https://show.bilibili.com/platform/detail.html?id=1008061",
+                "source_id": "skland-6561926"
+              },
+              {
+                "field_path": "activities[0].actions[0].rules",
+                "quote": "部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。",
+                "source_id": "skland-6561926"
+              }
+            ],
+            "id": "action-49842adb911f1367",
+            "kind": "sale_open",
+            "platform": "bilibili会员购",
+            "quantity_limit": null,
+            "requires_reservation": null,
+            "requires_rush": null,
+            "rules": "本次票务和bilibili会员购合作。部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。",
+            "scope": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」第二轮售票",
+            "start_date": null,
+            "title": "第二轮售票",
+            "url": "https://show.bilibili.com/platform/detail.html?id=1008061"
+          }
+        ],
+        "end_at": null,
+        "end_date": "2027-01-03",
+        "evidence": [
+          {
+            "field_path": "activities[0].title",
+            "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].start_date",
+            "quote": "「镌宇留声-日场」：1月1日-1月3日 12:00",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].end_date",
+            "quote": "「镌宇留声-日场」：1月1日-1月3日 12:00",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "演出共计3天，每天有日场和夜场各1场演出，共计6场次，每场演出为相同内容，请管理员合理规划出行时间，不宜过早或过晚抵达。",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "本次演出为非选座电子票，依照您的付款时间顺序出票，如果您同一订单下购买多张票，正式开票后，系统将会优先为您选择相连座位。",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "本次购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "活动售票通道关闭前48小时（即12月30日12:00以后），将停止退票。",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].rules",
+            "quote": "本次伴手礼将以身份证核销领取的方式发放，请遵从工作人员的引导到对应窗口有序排队领取。",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].venues[0].name",
+            "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].venues[0].city",
+            "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].venues[0].address",
+            "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].actions[0].at",
+            "quote": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].actions[0].platform",
+            "quote": "本次票务和bilibili会员购合作。",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].actions[0].url",
+            "quote": "购票链接：https://show.bilibili.com/platform/detail.html?id=1008061",
+            "source_id": "skland-6561926"
+          },
+          {
+            "field_path": "activities[0].actions[0].rules",
+            "quote": "部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。",
+            "source_id": "skland-6561926"
+          }
+        ],
+        "id": "activity-fae63b954ff5dc43",
+        "kind": "other",
+        "related_offers": null,
+        "rules": "演出共计3天，每天有日场和夜场各1场演出，共计6场次，每场演出为相同内容。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。本次伴手礼将以身份证核销领取的方式发放。",
+        "start_at": null,
+        "start_date": "2027-01-01",
+        "status": "details_pending",
+        "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」",
+        "uncertainties": [
+          "演出具体开始时刻未单独给出，仅给出日场12:00、夜场19:30的场次时间。",
+          "部分区域内的座位本轮暂不开放售票，后续开放销售时间未公布。"
+        ],
+        "venues": [
+          {
+            "address": "上海市浦东新区博成路850号",
+            "business_hours": null,
+            "city": "上海",
+            "country": "CN",
+            "evidence": [
+              {
+                "field_path": "activities[0].venues[0].name",
+                "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+                "source_id": "skland-6561926"
+              },
+              {
+                "field_path": "activities[0].venues[0].city",
+                "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+                "source_id": "skland-6561926"
+              },
+              {
+                "field_path": "activities[0].venues[0].address",
+                "quote": "上海丨世博展览馆H1馆（上海市浦东新区博成路850号）",
+                "source_id": "skland-6561926"
+              }
+            ],
+            "id": "venue-c33515ad2b1b0ac5",
+            "name": "上海世博展览馆H1馆",
+            "nationwide": false,
+            "online_platform": null,
+            "province": null
+          }
+        ]
+      },
+      "activity_id": "activity-fae63b954ff5dc43",
+      "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+      "campaign_notice": false,
+      "campaign_title": "2027终末回响-镌宇留声",
+      "detail_campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": "activity-fae63b954ff5dc43--start",
+          "date_only": "2027-01-01",
+          "expected_at": "2027-01-01T00:00:00+08:00",
+          "kind": "day_before",
+          "summary": "明天开始：「2027明日方舟：终末地终末回响专场演出-镌宇留声」开始"
+        }
+      ],
+      "sources": [
+        {
+          "account_id": "3737967211133",
+          "account_name": "明日方舟终末地",
+          "canonical_content_id": "6561926",
+          "content_hash": "0ea148581d47b227eab69a6dd31ba32b9e1adfa82c414946498a0cc557d9ffa4",
+          "excerpt": "「2027终末回响-镌宇留声」将于【12月15日 19:00】开启第二轮售票！\n「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】开启第二轮售票！\n购票链接：https://show.bilibili.com/platform/detail.html?id=1008061\n【活动地点】\n上海丨世博展览馆H1馆（上海市浦东新区博成路850号）\n【活动时间】\n「镌宇留声-日场」：1月1日-1月3日 12:00\n「镌宇留声-夜场」：1月1日-1月3日 19:30\n【票务相关】\n*本次票务和bilibili会员购合作。\n*部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售，具体开售时间请关注后续官方情报。\n*本次演出为非选座电子票，依照您的付款时间顺序出票，如果您同一订单下购买多张票，正式开票后，系统将会优先为您选择相连座位。\n【温馨提醒】\n1. 请各位购票前务必确认票档和相关购票须知，并提前在对应票务平台后台添加完整的个人购票信息，以方便购票。\n2. 本次购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场，请切",
+          "first_seen_at": "2026-12-15T10:35:17.453051Z",
+          "id": "skland-6561926",
+          "is_official": true,
+          "kind": "skland",
+          "media_hashes": [
+            "39db10268dfcadee2c34afcd36c0867ef5cdfbdc4ce2d840019d52f804124137",
+            "9e3ed2aa408f1ef52cae0bae34d60b5dd0a3b7b1185e6644826563358fc467f5"
+          ],
+          "media_urls": [
+            "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbf63a1392fe6f8209de5_e71aef33.webp",
+            "https://bbs.hycdn.cn/image/common/20261214/113/6b1fbfa43e091b9cf75a3b46_65de0095.webp"
+          ],
+          "published_at": "2026-12-14T10:15:37Z",
+          "summary": "官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。",
+          "updated_at": null,
+          "url": "https://www.skland.com/article?id=6561926"
+        },
+        {
+          "account_id": "3737967211133",
+          "account_name": "明日方舟终末地",
+          "canonical_content_id": "6598551",
+          "content_hash": "b81d721b5f5733f3ef275b77a3aeca35c2d9780ab5c17873dea352f32fbca081",
+          "excerpt": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」即将开演！\n「2027明日方舟：终末地终末回响专场演出-镌宇留声」即将开演！\n【场地指引】\n地址：上海丨世博展览馆H1馆（上海市浦东新区博成路850号）\n【出行注意事项】\n1.「2027终末回响-镌宇留声」专场演出日期为2027年1月1日-1月3日，日场演出开始时间为12:00，夜场为19:30，请各位管理员按照购票对应场次进场观看。\n2.「2027终末回响-镌宇留声」检票起止时间为：日场10:00-11:50，夜场17:30-19:20。检票截止后将无法入场，请妥善安排您的出行时间。\n3. 每位购票的观众凭借有效证件可入场一次，离场后不可再次入场。\n4. 请大家主动配合检票、安检工作，服从现场人员指挥，有序入场。\n5. 本次演出为电子票，检票使用人脸识别系统，请提前准备本人购票时的有效身份证件，人脸核对确认通过，方可入场。\n6. 入场观众，即视为同意参与现场拍摄，且允许主办方无偿处置此类媒体文件用于演出推广等用途。\n【温馨提醒】\n※本次活动门票已全部售罄。活动售票通道关闭前48小时（即12月30日12:00以后），将停止退票。在此",
+          "first_seen_at": "2026-12-27T18:21:52.413675Z",
+          "id": "skland-6598551",
+          "is_official": true,
+          "kind": "skland",
+          "media_hashes": [
+            "34a8519b4e8e0aec6fb2921ab6e3ad87996babaf64380adb8c11f64b1240e35e"
+          ],
+          "media_urls": [
+            "https://bbs.hycdn.cn/image/common/20261227/113/6b2ffd8d80c7da74b100fd63_004865de.webp"
+          ],
+          "published_at": "2026-12-27T11:00:41Z",
+          "summary": "官方发布专场演出开演指引，重申演出日期、日场夜场时间、检票时段、实名入场与退票规则，并说明门票已全部售罄、现场无场贩区，主题周边将在周年主题快闪店同步贩售。",
+          "updated_at": null,
+          "url": "https://www.skland.com/article?id=6598551"
+        }
+      ]
+    },
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+      "campaign_notice": true,
+      "campaign_title": "中国中铁设计×鹰角网络 联动",
+      "detail_campaign_id": "campaign-242726a2378483b0-f2daf72f",
       "extraction_status": null,
       "ip_name": "明日方舟",
       "reasons": [
         {
-          "action_id": "action-b59c69bb5fa402b3--end",
+          "action_id": null,
           "date_only": null,
-          "expected_at": "2026-12-31T23:59:00+08:00",
-          "kind": "deadline",
-          "summary": "明天截止：明日方舟旗舰店店铺立减12%截止"
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n鹰角网络专列\n开始日期：2027-01-07\n规则：联动线路：广州白云站 ⇌ 深圳东站；具体运营情况以实际车票开售时为准。\n地点:city：深圳\n地点:name：深圳东站\n多城线下快闪\n开始日期：2027-01-07"
         }
       ],
       "sources": [
         {
-          "account_id": "6168723566526",
-          "account_name": "明日方舟朝陇山",
-          "canonical_content_id": "6580652",
-          "content_hash": "e6c9469a8f07f6afc53d2a744add817c5f31634e7b6dcff256b330c2fde37d60",
-          "excerpt": "〓明日方舟「玲珑心愿」主题线下快闪活动〓即将开启\n「阿米娅，生日快乐。」\n【活动时间】：\n2026年12月25日~2027年1月10日\n【活动地点】：\n北京/上海/成都\n【现场活动】：\n为阿米娅送上生日祝福，参与集章活动兑换奖励！\n【贩售信息】：\n「玲珑心愿」主题系列商品登场！将于本次线下快闪现货先行贩售。\n【预约说明】：\n1.本次活动为全预约制，博士可通过bilibili会员购和森空岛APP进行预约，参与快闪活动、领取活动奖励及购买快闪商品均需凭预约名额入场。森空岛预约入口由此进入：预约入口；\n2.第一阶段预约开启时间：2026年12月24日12:00，后续预约开启时间详见配图；\n3.预约方式及更多活动信息详见配图，周边商品贩售信息请持续关注",
-          "first_seen_at": "2026-12-23T19:28:23.166024Z",
-          "id": "skland-6580652",
+          "account_id": "7779816949641",
+          "account_name": "明日方舟Arknights",
+          "canonical_content_id": "6606248",
+          "content_hash": "9ff1f73d0181d2736b337687b747292e9eccb44237722fd16c5b72b26cdaf0d9",
+          "excerpt": "中国中铁设计×鹰角网络  联动即将开启！\n同轨交汇，共赴新程。\n中国中铁设计×鹰角网络 联动即将开启！\n1月7日起，联动专列即将上线！搭乘「鹰角网络专列」，一同奔赴新的站点。\n下一段旅途，与你相伴~\n【活动时间】\n2027年1月7日起\n【联动线路】\n广州白云站 ⇌ 深圳东站\n*具体运营情况以实际车票开售时为准。\n*多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。\n活动详情请查看图片。",
+          "first_seen_at": "2026-12-30T20:04:44.995246Z",
+          "id": "skland-6606248",
           "is_official": true,
           "kind": "skland",
           "media_hashes": [
-            "d86fd66a9319b531b345162c16ca1b3f7d93d0c61ef4282236c46d4ed37dbd76",
-            "6a520631530b3575d82e7e0d932c68d9f4b307c502c75b9e37bd45f138c42c8b",
-            "443e480fdce1f4830fb774d0a28a4a3f1a30d3bb5cbc6179dbf8f00c7262d501",
-            "b27dd3b73b7c151157db084080d4b4e6ef6c40bfba2c8469d3dbc77cd0af7091",
-            "a959184fbd4b90bc59815d3e575b0d71bda8b157f6aa3101ba4638feb8c42d4f"
+            "487ea878f0fd3e642bf2c46e0d0037a9ee5389cc9276e48a5b05ee34cfe2f864",
+            "4cbee48c462208a24618d2bcc25e431cf2e666493924e5e033a4e4e15539aaa7",
+            "677a1a9ccb6bdf112477f248523b2678da4587bbfad27ec33eb138054bb5a635"
           ],
           "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a76e371da9572630b1b5b_96d20048.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a773fb300f0fce67448a9_96d20048.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a77495f0aad71ed62170a_91c496d2.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a77498bd9e2369b1822a0_004865de.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a77491595c939a00a1121_0095c241.webp"
+            "https://bbs.hycdn.cn/image/common/20261230/115/6b347f979672140bfc88dbfe_65de0095.webp",
+            "https://bbs.hycdn.cn/image/common/20261230/115/6b347f9c9400a58be57e8d01_65de0095.webp",
+            "https://bbs.hycdn.cn/image/common/20261230/115/6b347fc7665f6e4ca4055e05_96d20048.webp"
           ],
-          "published_at": "2026-12-23T12:30:11Z",
-          "summary": "宣布明日方舟「玲珑心愿」主题线下快闪将于2026年12月25日至2027年1月10日在北京、上海、成都举行，含集章兑换、现货先行贩售及全预约制，首轮预约12月24日12:00开启。",
+          "published_at": "2026-12-30T05:00:09Z",
+          "summary": "中国中铁设计×鹰角网络联动官宣：1月7日起上线广州白云站⇌深圳东站联动专列，并预告多城线下快闪同步上线，详情待官方资讯。",
           "updated_at": null,
-          "url": "https://www.skland.com/article?id=6580652"
-        },
-        {
-          "account_id": "6168723566526",
-          "account_name": "明日方舟朝陇山",
-          "canonical_content_id": "6580703",
-          "content_hash": "4f8d9d9ab5dd0f7b12c2cce98779e6e7b041684f78f9c02136a6192bd96be904",
-          "excerpt": "〓朝陇山26 Dec.｜玲珑心愿〓上新\n如果，我们在月圆时分相遇——\n那一定是许下的心愿有了回应\n博士们好！\n\\\\ 2026年12月25日 ~ 2027年1月10日 //\n玲珑心愿系列的部分新品，将于【明日方舟玲珑心愿：主题快闪】现货先行，【明日方舟旗舰店】开启线上预售，详情如下：\n【满赠特典】\n1、明日方舟玲珑心愿：主题快闪\n2026年12月25日 10:00 ~ 2027年1月10日 18:00\n活动期间，单笔订单满259元，即赠 特典迷你徽章组-玲珑心愿 一套。\n2、明日方舟旗舰店\n2026年12月25日 12:00 ~ 2027年1月10日 23:59\n活动期间，单笔订单下单“玲珑心愿”任意商品满259元，即赠 特典迷你徽章组-玲珑心愿 一套。\n【明日方舟旗舰店 店铺立减】\n2026年12月25日 12:00 ~ 2026年12月31日 23:59\n活动期间，明日方舟旗舰店全店商品（部分商品除外，详见注意事项）参与店铺立减活动。购买任意单件商品即可享受立减12%优惠！\n天猫搜索：明日方舟旗舰店\n详情请继续阅读。",
-          "first_seen_at": "2026-12-23T19:28:23.166024Z",
-          "id": "skland-6580703",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "812f731f8e5375dd3ec5e532ad9deebf73e65405a4d0bd2a9543c5469d303b30",
-            "690991dae16785173aeba789fb7bf58bd7d00524632b36803d27d236fb0ac78e",
-            "82728f3ecbc6d3dc4909051caf95511500644a5b5766c8190a8c04b6c34effe9",
-            "651fda3bc663a218a08d25c4648ec859483c3c363bdf634ccd44380094d85166",
-            "b859448cce186d7787f52748e1e068491744080a3e74646e9541abad396bdb7e",
-            "d50856b36de0f4e1ca0e91a746941b609731b17665257d04b2d6de31ec6d25fd"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a795d36f5159f5f96d0ae_e71aef33.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a79b522dfdd5230d4029a_ef3391c4.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b7436f5159f5f96d0b0_65de0095.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b74f207eaf8c9af1cf3_e71aef33.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b881595c939a00a1126_65de0095.webp",
-            "https://bbs.hycdn.cn/image/common/20261222/107/6b2a7b887f28ff306d973b02_96d20048.webp"
-          ],
-          "published_at": "2026-12-23T13:00:50Z",
-          "summary": "公布玲珑心愿系列新品在主题快闪现货先行、明日方舟旗舰店线上预售，并列出快闪与旗舰店满赠特典及旗舰店店铺立减活动的时间与规则。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6580703"
+          "url": "https://www.skland.com/article?id=6606248"
         }
       ]
     },
     {
       "activity": null,
       "activity_id": null,
-      "campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+      "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
       "campaign_notice": true,
-      "campaign_title": "《明日方舟：终末地》×星环重工工业铸造系列模型及联合产品",
-      "detail_campaign_id": "campaign-26de8da3ec259b5c-b8f5eca0",
+      "campaign_title": "中国中铁设计×鹰角网络联动",
+      "detail_campaign_id": "campaign-f860eebf444137fd-8e1b4053",
       "extraction_status": null,
       "ip_name": "明日方舟：终末地",
       "reasons": [
@@ -306,285 +732,37 @@
           "date_only": null,
           "expected_at": null,
           "kind": "announcement",
-          "summary": "新联动\n工业铸造系列模型-帝江号（成品版&拼装版）（详情待公布）\n“聚能构件”系列-佩丽卡监督的笔尖（详情待公布）"
-        }
-      ],
-      "sources": [
-        {
-          "account_id": "7232373607086",
-          "account_name": "明日方舟终末地山团团",
-          "canonical_content_id": "6603132",
-          "content_hash": "bd48703529259fdbedc37fe352df7e519eb72e5e496b2b011bf81835f53b168a",
-          "excerpt": "▼明日方舟：终末地 工业铸造系列模型-帝江号（成品版&拼装版）企划公开▼\n明日方舟：终末地 X 星环重工 首款工业铸造系列模型——帝江号拼装版迎来首次企划公开！\n另有合金成品版正在监修中！管理员敬请期待~\n制作 星环重工\n更多信息，请多多关注后续相关情报！",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603132",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "401064aa1cd0069f963854d7022601697f4eae1c23bc3619bc1881b7cafecae9"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/130/6b333adaababac938e831892_ef3391c4.webp"
-          ],
-          "published_at": "2026-12-29T13:45:21Z",
-          "summary": "公开《明日方舟：终末地》与星环重工首款工业铸造系列模型“帝江号”拼装版企划，并称合金成品版正在监修。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603132"
-        },
-        {
-          "account_id": "7232373607086",
-          "account_name": "明日方舟终末地山团团",
-          "canonical_content_id": "6603137",
-          "content_hash": "0723991fbd5c3ac2906bb01597b42cf6806582f626b7a965f6b8a72a44b2f6ee",
-          "excerpt": "▼明日方舟：终末地 “聚能构件”系列-佩丽卡监督的笔尖 企划公开▼\n明日方舟：终末地 X 星环重工 全新联合产品\n发光摆件“聚能构件”系列——佩丽卡监督的笔尖，即将与管理员见面，陪伴您度过平日里的点点时光！\n制作 星环重工\n更多情报，敬请期待后续公开！",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603137",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "aa7c415d975b9204c8f09eb27b0118e74a6fa57374ad6e4e110cee9c5caedd08"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/130/6b333b37cac00aeb9cadadce_0095c241.webp"
-          ],
-          "published_at": "2026-12-29T14:00:00Z",
-          "summary": "公开《明日方舟：终末地》与星环重工联合产品“聚能构件”系列发光摆件“佩丽卡监督的笔尖”企划。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603137"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "campaign-cba8554f1ead15b4-e13be801",
-      "campaign_notice": true,
-      "campaign_title": "《明日方舟：终末地》×非必要不合作「力气托 金属茶托礼盒」联名",
-      "detail_campaign_id": "campaign-cba8554f1ead15b4-e13be801",
-      "extraction_status": null,
-      "ip_name": "明日方舟：终末地",
-      "reasons": [
-        {
-          "action_id": null,
-          "date_only": null,
-          "expected_at": null,
-          "kind": "announcement",
-          "summary": "新联动\n「力气托 金属茶托礼盒」联名产品\n规则：共推出「有必要合作」与「身心健康」两套主题礼盒产品。产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。\n一周年庆典主题快闪\n规则：本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。"
-        }
-      ],
-      "sources": [
-        {
-          "account_id": "7232373607086",
-          "account_name": "明日方舟终末地山团团",
-          "canonical_content_id": "6603145",
-          "content_hash": "29d75e6caa3da5492536626d339a1229def17bef1e489d814be1c323cd143cb8",
-          "excerpt": "▼终末地 × 非必要不合作——设计品牌联名「力气托 金属茶托礼盒」即将登场▼\n请保持清醒，以及，祝您入职一周年快乐。\n本次联名由设计品牌 非必要不合作Nidea.Nlight 特别呈现，共推出「有必要合作」与「身心健康」两套主题礼盒产品。\n产品构成：力气托本体×1、祝语贺卡×1、魔术标签贴×1、清洁巾×1。\n是一件茶托，也不止是一件茶托。方寸之间，承载着对一周年的祝贺，也寄托着对未来的期许——愿每一次举杯，都有所期盼。\n*本期联名产品将有少量现货，于一周年庆典主题快闪线下首发。数量有限，具体以现场实际情况为准。",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603145",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "68caa95a845ddb1a0849590645656bf5fefcf33887bc9ee1dce373fbb72e3c26"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/130/6b333bca4ac9b93c5c20012f_e71aef33.webp"
-          ],
-          "published_at": "2026-12-29T14:15:52Z",
-          "summary": "终末地与非必要不合作推出「力气托 金属茶托礼盒」联名，含两套主题礼盒及产品构成；少量现货将在一周年庆典主题快闪线下首发。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603145"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "campaign-19af9710c78202ec-543bd3df",
-      "campaign_notice": true,
-      "campaign_title": "《明日方舟：终末地》×水月雨「终末地边境通讯终端」联动",
-      "detail_campaign_id": "campaign-19af9710c78202ec-543bd3df",
-      "extraction_status": null,
-      "ip_name": "明日方舟：终末地",
-      "reasons": [
-        {
-          "action_id": null,
-          "date_only": null,
-          "expected_at": null,
-          "kind": "announcement",
-          "summary": "新联动\n终末地边境通讯终端（详情待公布）"
-        }
-      ],
-      "sources": [
-        {
-          "account_id": "7232373607086",
-          "account_name": "明日方舟终末地山团团",
-          "canonical_content_id": "6603142",
-          "content_hash": "0f112a6a2e706c0bd94ea43dd1cc3ccdc366f6ba4c0765268b98236ba8e2fb60",
-          "excerpt": "▼明日方舟：终末地×水月雨 终末地边境通讯终端▼\n协议确认，通信开始——管理员，终末地边境通讯终端正式接入系统！\n《明日方舟：终末地》×水月雨 联动合作，单向碳纤维球顶单元高音质耳夹式耳机-终末地边境通讯终端 即将登场。\n专属定制开模外仓，搭载专属定制语音，由外至内呼应每一次的声波传递！\n制作 水月雨Moondrop\n更多相关讯息，静待后续揭晓！",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603142",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "ed33f081c1676acb69c0d1fc84b8135a03335b588bba8996d41892cb9c53e91d"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/130/6b333b8bf22768a60e55b234_e71aef33.webp"
-          ],
-          "published_at": "2026-12-29T14:10:44Z",
-          "summary": "官方宣布《明日方舟：终末地》与水月雨联动，推出耳夹式耳机“终末地边境通讯终端”，介绍定制外仓与语音，后续讯息待公布。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603142"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "campaign-a173978596fd7cc8-0e7a0bd0",
-      "campaign_notice": true,
-      "campaign_title": "明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅",
-      "detail_campaign_id": "campaign-a173978596fd7cc8-0e7a0bd0",
-      "extraction_status": null,
-      "ip_name": "明日方舟：终末地",
-      "reasons": [
-        {
-          "action_id": null,
-          "date_only": null,
-          "expected_at": null,
-          "kind": "announcement",
-          "summary": "新联动\n明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅\n地点:city：广州"
-        }
-      ],
-      "sources": [
-        {
-          "account_id": "7232373607086",
-          "account_name": "明日方舟终末地山团团",
-          "canonical_content_id": "6603148",
-          "content_hash": "2788e0047352101722984a80b9ff1a5fd9cc4571f2e03fccf0135be96a658f39",
-          "excerpt": "▼明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅 ▼\n“喀嚓——” 管理员！快过来快过来！一起自拍一张~\n什么？不可以在干员的脸上涂鸦？(｡•́︿•̀｡)……那画在这些美食上面总可以了吧！\n明日方舟：终末地 × HAPPY ZOO“光影留痕 食忆此刻”主题餐厅，即将开张！\n上海、北京、杭州、广州，多地主题店面正在全速筹备中\n开心的聚餐，可少不了管理员的参与！",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603148",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "bb3e88b4b74a6ed4a26abd844760cf148c816806ea3fe77e3d776219f612e86e"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/130/6b333c1576ee14a5c3c64a58_e71aef33.webp"
-          ],
-          "published_at": "2026-12-29T14:20:50Z",
-          "summary": "官方宣布《明日方舟：终末地》与HAPPY ZOO合作推出“光影留痕 食忆此刻”主题餐厅，上海、北京、杭州、广州多地店面正在筹备，即将开张。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603148"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "campaign-ac37b53b9f6d426c-49a7938a",
-      "campaign_notice": true,
-      "campaign_title": "《明日方舟：终末地》×必胜客「终末地必胜派对」联动",
-      "detail_campaign_id": "campaign-ac37b53b9f6d426c-49a7938a",
-      "extraction_status": null,
-      "ip_name": "明日方舟：终末地",
-      "reasons": [
-        {
-          "action_id": null,
-          "date_only": null,
-          "expected_at": null,
-          "kind": "announcement",
-          "summary": "新联动：详情待公布"
+          "summary": "新联动\n鹰角网络专列\n开始日期：2027-01-07\n地点:city：深圳\n地点:name：深圳东站\n多城线下快闪\n开始日期：2027-01-07"
         }
       ],
       "sources": [
         {
           "account_id": "3737967211133",
           "account_name": "明日方舟终末地",
-          "canonical_content_id": "6603657",
-          "content_hash": "857176ce87220f3b84a7b8d56639c13b90431d90540f8be6f0c7d3f6c1a5c388",
-          "excerpt": "《明日方舟：终末地》× 必胜客「终末地必胜派对」合作宣传PV\n霓光轻跃，甜咸共舞。\n终末地携手必胜客，邀管理员相聚周年披萨派对，趁热留住这一刻的芝香欢愉。\n联动合作将于1月13日预售开启，1月14日联动正式上线。\n更多活动详情，请关注官方自媒体账号。",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603657",
+          "canonical_content_id": "6606251",
+          "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+          "excerpt": "中国中铁设计×鹰角网络  联动即将开启！\n同轨交汇，共赴新程。\n中国中铁设计×鹰角网络 联动即将开启！\n1月7日起，联动专列即将上线！搭乘「鹰角网络专列」，一同奔赴新的站点。\n下一段旅途，与你相伴~\n【活动时间】\n2027年1月7日起\n【联动线路】\n广州白云站 ⇌ 深圳东站\n*具体运营情况以实际车票开售时为准。\n*多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。\n活动详情请查看图片。",
+          "first_seen_at": "2026-12-30T20:04:44.995246Z",
+          "id": "skland-6606251",
           "is_official": true,
           "kind": "skland",
           "media_hashes": [
-            "9c5102e9c98419a989ed1df539d94458b468118c3884b9bf457b5982acc4c35d"
+            "51c45c53b3c02aad2c6e54a123bfbf7e63d88b84fcdefeed5dfed8f1617bf375",
+            "2b440c6175742ee3233d252a8ec9acb00902d5613eca48107a9dc51a61792540",
+            "b00072786c0c0673cab7322331aad9cb8b63518f07bc9c9b9b54b7095289b6e6"
           ],
           "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/113/6b3391c0e647638a3079c3c8_ef3391c4.webp"
+            "https://bbs.hycdn.cn/image/common/20261230/113/6b3486e724d2bf956225ebe6_0095c241.webp",
+            "https://bbs.hycdn.cn/image/common/20261230/113/6b3486e7e6e343c96b1fb207_0095c241.webp",
+            "https://bbs.hycdn.cn/image/common/20261230/113/6b3486e751b19e08894cfff9_004865de.webp"
           ],
-          "published_at": "2026-12-29T13:20:47Z",
-          "summary": "官方发布《明日方舟：终末地》×必胜客「终末地必胜派对」合作宣传PV，宣布联动合作将于1月13日预售开启、1月14日正式上线，更多详情待官方自媒体公布。",
+          "published_at": "2026-12-30T05:00:40Z",
+          "summary": "中国中铁设计×鹰角网络联动即将开启，1月7日起上线广州白云站⇌深圳东站联动专列，多城线下快闪预计同日同步上线，详情待官方资讯。",
           "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603657"
-        }
-      ]
-    },
-    {
-      "activity": null,
-      "activity_id": null,
-      "campaign_id": "campaign-075ac607bd101aa6-153c6351",
-      "campaign_notice": true,
-      "campaign_title": "《明日方舟：终末地》×电影《流浪地球3》联动",
-      "detail_campaign_id": "campaign-075ac607bd101aa6-153c6351",
-      "extraction_status": null,
-      "ip_name": "明日方舟：终末地",
-      "reasons": [
-        {
-          "action_id": null,
-          "date_only": null,
-          "expected_at": null,
-          "kind": "update",
-          "summary": "活动更新\n《流浪者的呼声》（详情待公布）"
-        }
-      ],
-      "sources": [
-        {
-          "account_id": "3737967211133",
-          "account_name": "明日方舟终末地",
-          "canonical_content_id": "6551141",
-          "content_hash": "210a7360874d14f55aa947a6972594dce50fc450842c5a339c639474c0f21702",
-          "excerpt": "《明日方舟：终末地》很荣幸携手电影《流浪地球3》\n《明日方舟：终末地》很荣幸携手电影《流浪地球3》，将为大家带来活动玩法、场景与联动装饰物品等内容，敬请期待。",
-          "first_seen_at": "2026-12-10T03:57:00.394615Z",
-          "id": "skland-6551141",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "38342789544bf29b52a5a98d4b906ad87e498747b56556dda5443d62d898e878"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261209/113/6b18c6b46027bfca88010f6e_004865de.webp"
-          ],
-          "published_at": "2026-12-09T03:05:41Z",
-          "summary": "《明日方舟：终末地》宣布携手电影《流浪地球3》，将带来活动玩法、场景与联动装饰物品等内容，未公布具体时间或参与方式。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6551141"
-        },
-        {
-          "account_id": "3737967211133",
-          "account_name": "明日方舟终末地",
-          "canonical_content_id": "6603647",
-          "content_hash": "bc08a483e9257ab55124b8bfa760b7d7e99d675f0fd51969e79053b6e2498b08",
-          "excerpt": "《明日方舟：终末地》x 电影《流浪地球3》联动前瞻预告\n在全频道通信中，只有您接受并回应了我的求援……\n如果您愿意提供帮助……我们或许真的能摆脱绝境。\n《明日方舟：终末地》x电影《流浪地球3》联动活动《流浪者的呼声》即将上线，敬请期待。",
-          "first_seen_at": "2026-12-29T20:38:29.244036Z",
-          "id": "skland-6603647",
-          "is_official": true,
-          "kind": "skland",
-          "media_hashes": [
-            "66d2cf7234f8283d2847ea6acdd64f92c11f21e1efdc02eef5ce0268e9dc68a4"
-          ],
-          "media_urls": [
-            "https://bbs.hycdn.cn/image/common/20261229/113/6b339072af43abedd6a18d18_91c496d2.webp"
-          ],
-          "published_at": "2026-12-29T13:15:45Z",
-          "summary": "《明日方舟：终末地》发布与电影《流浪地球3》联动前瞻预告，宣布联动活动《流浪者的呼声》即将上线，未公布具体时间或参与方式。",
-          "updated_at": null,
-          "url": "https://www.skland.com/article?id=6603647"
+          "url": "https://www.skland.com/article?id=6606251"
         }
       ]
     }
   ],
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }
