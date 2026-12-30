@@ -1,0 +1,34 @@
+{
+  "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+  "campaign_ids": [
+    "campaign-f860eebf444137fd-8e1b4053"
+  ],
+  "detected_at": "2026-12-30T20:04:44.995246Z",
+  "facts": {},
+  "id": "candidate-8a813bc4f207d375dac062d0",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "public_text": "中国中铁设计×鹰角网络  联动即将开启！\n同轨交汇，共赴新程。\n中国中铁设计×鹰角网络 联动即将开启！\n1月7日起，联动专列即将上线！搭乘「鹰角网络专列」，一同奔赴新的站点。\n下一段旅途，与你相伴~\n【活动时间】\n2027年1月7日起\n【联动线路】\n广州白云站 ⇌ 深圳东站\n*具体运营情况以实际车票开售时为准。\n*多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。\n活动详情请查看图片。",
+  "resolution_version": 2,
+  "review_reason": null,
+  "sources": [
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6606251",
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "excerpt": "中国中铁设计×鹰角网络  联动即将开启！\n同轨交汇，共赴新程。\n中国中铁设计×鹰角网络 联动即将开启！\n1月7日起，联动专列即将上线！搭乘「鹰角网络专列」，一同奔赴新的站点。\n下一段旅途，与你相伴~\n【活动时间】\n2027年1月7日起\n【联动线路】\n广州白云站 ⇌ 深圳东站\n*具体运营情况以实际车票开售时为准。\n*多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。\n活动详情请查看图片。",
+      "first_seen_at": "2026-12-30T20:04:44.995246Z",
+      "id": "skland-6606251",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [],
+      "media_urls": [],
+      "published_at": "2026-12-30T05:00:40Z",
+      "summary": null,
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6606251"
+    }
+  ],
+  "status": "structured"
+}

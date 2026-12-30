@@ -1,0 +1,208 @@
+{
+  "activities": [
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "搭乘「鹰角网络专列」，一同奔赴新的站点。",
+          "source_id": "skland-6606251"
+        },
+        {
+          "field_path": "activities[0].start_date",
+          "quote": "1月7日起，联动专列即将上线！",
+          "source_id": "skland-6606251"
+        },
+        {
+          "field_path": "activities[0].venues[0].name",
+          "quote": "广州白云站 ⇌ 深圳东站",
+          "source_id": "skland-6606251"
+        },
+        {
+          "field_path": "activities[0].venues[1].name",
+          "quote": "广州白云站 ⇌ 深圳东站",
+          "source_id": "skland-6606251"
+        }
+      ],
+      "id": "activity-65845eeed9025b53",
+      "kind": "city_tour",
+      "related_offers": null,
+      "rules": null,
+      "start_at": null,
+      "start_date": "2027-01-07",
+      "status": "details_pending",
+      "title": "鹰角网络专列",
+      "uncertainties": [
+        "具体运营情况以实际车票开售时为准，车票开售时间未公布"
+      ],
+      "venues": [
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "广州",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[0].name",
+              "quote": "广州白云站 ⇌ 深圳东站",
+              "source_id": "skland-6606251"
+            }
+          ],
+          "id": "venue-a3f2b910da46ac55",
+          "name": "广州白云站",
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        },
+        {
+          "address": null,
+          "business_hours": null,
+          "city": "深圳",
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[1].name",
+              "quote": "广州白云站 ⇌ 深圳东站",
+              "source_id": "skland-6606251"
+            }
+          ],
+          "id": "venue-ac5fa02e60e68427",
+          "name": "深圳东站",
+          "nationwide": false,
+          "online_platform": null,
+          "province": null
+        }
+      ]
+    },
+    {
+      "actions": [],
+      "end_at": null,
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[1].title",
+          "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+          "source_id": "skland-6606251"
+        },
+        {
+          "field_path": "activities[1].start_date",
+          "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+          "source_id": "skland-6606251"
+        }
+      ],
+      "id": "activity-63ce180a32ee7d39",
+      "kind": "popup",
+      "related_offers": null,
+      "rules": null,
+      "start_at": null,
+      "start_date": "2027-01-07",
+      "status": "details_pending",
+      "title": "多城线下快闪",
+      "uncertainties": [
+        "具体城市、地点及活动详情未公布，需关注官方资讯"
+      ],
+      "venues": []
+    }
+  ],
+  "activity_redirects": {},
+  "announced_at": "2026-12-30T05:00:40Z",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "activities.activity-63ce180a32ee7d39.start_date": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+      "source_id": "skland-6606251"
+    },
+    "activities.activity-63ce180a32ee7d39.title": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。",
+      "source_id": "skland-6606251"
+    },
+    "activities.activity-65845eeed9025b53.start_date": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "1月7日起，联动专列即将上线！",
+      "source_id": "skland-6606251"
+    },
+    "activities.activity-65845eeed9025b53.title": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "搭乘「鹰角网络专列」，一同奔赴新的站点。",
+      "source_id": "skland-6606251"
+    },
+    "activities.activity-65845eeed9025b53.venues.venue-a3f2b910da46ac55.name": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "广州白云站 ⇌ 深圳东站",
+      "source_id": "skland-6606251"
+    },
+    "activities.activity-65845eeed9025b53.venues.venue-ac5fa02e60e68427.name": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "广州白云站 ⇌ 深圳东站",
+      "source_id": "skland-6606251"
+    },
+    "partner": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "中国中铁设计×鹰角网络 联动即将开启！",
+      "source_id": "skland-6606251"
+    },
+    "title": {
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "observation_id": "skland-6606251",
+      "published_at": "2026-12-30T05:00:40Z",
+      "quote": "中国中铁设计×鹰角网络 联动即将开启！",
+      "source_id": "skland-6606251"
+    }
+  },
+  "first_seen_at": "2026-12-30T20:04:44.995246Z",
+  "id": "campaign-f860eebf444137fd-8e1b4053",
+  "ip_name": "明日方舟：终末地",
+  "ip_slug": "arknights-endfield",
+  "partner": "中国中铁设计",
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "3737967211133",
+      "account_name": "明日方舟终末地",
+      "canonical_content_id": "6606251",
+      "content_hash": "c1f0e342f9da795d98ad091dfb9b223ce2e0efc5e9317f9535f031afba0895d6",
+      "excerpt": "中国中铁设计×鹰角网络  联动即将开启！\n同轨交汇，共赴新程。\n中国中铁设计×鹰角网络 联动即将开启！\n1月7日起，联动专列即将上线！搭乘「鹰角网络专列」，一同奔赴新的站点。\n下一段旅途，与你相伴~\n【活动时间】\n2027年1月7日起\n【联动线路】\n广州白云站 ⇌ 深圳东站\n*具体运营情况以实际车票开售时为准。\n*多城线下快闪预计于1月7日同步上线，详情请关注官方资讯。\n活动详情请查看图片。",
+      "first_seen_at": "2026-12-30T20:04:44.995246Z",
+      "id": "skland-6606251",
+      "is_official": true,
+      "kind": "skland",
+      "media_hashes": [
+        "51c45c53b3c02aad2c6e54a123bfbf7e63d88b84fcdefeed5dfed8f1617bf375",
+        "2b440c6175742ee3233d252a8ec9acb00902d5613eca48107a9dc51a61792540",
+        "b00072786c0c0673cab7322331aad9cb8b63518f07bc9c9b9b54b7095289b6e6"
+      ],
+      "media_urls": [
+        "https://bbs.hycdn.cn/image/common/20261230/113/6b3486e724d2bf956225ebe6_0095c241.webp",
+        "https://bbs.hycdn.cn/image/common/20261230/113/6b3486e7e6e343c96b1fb207_0095c241.webp",
+        "https://bbs.hycdn.cn/image/common/20261230/113/6b3486e751b19e08894cfff9_004865de.webp"
+      ],
+      "published_at": "2026-12-30T05:00:40Z",
+      "summary": "中国中铁设计×鹰角网络联动即将开启，1月7日起上线广州白云站⇌深圳东站联动专列，多城线下快闪预计同日同步上线，详情待官方资讯。",
+      "updated_at": null,
+      "url": "https://www.skland.com/article?id=6606251"
+    }
+  ],
+  "status": "details_pending",
+  "title": "中国中铁设计×鹰角网络联动",
+  "updated_at": "2026-12-30T20:04:44.995246Z"
+}

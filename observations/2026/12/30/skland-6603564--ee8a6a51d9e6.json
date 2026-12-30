@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6603564",
+  "media_hashes": [
+    "849b9b5d2621596ae30014731713917b0237a509ea1942786db21f175afeb642"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261229/115/6b338108665f6e4ca4055da5_004865de.gif"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6603564",
+    "content_hash": "ee8a6a51d9e63886b71cf2cff53706e0f1af7ccc3b45250bee818f20166759e2",
+    "excerpt": "【新增主题场景】负形\n//负形\n奔跑吧，奔跑吧，直到将荒原甩在身后，摆脱这片土地的命运。",
+    "first_seen_at": "2026-12-30T20:04:44.995246Z",
+    "id": "skland-6603564",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-30T09:00:10Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6603564"
+  },
+  "text": "【新增主题场景】负形\n//负形\n奔跑吧，奔跑吧，直到将荒原甩在身后，摆脱这片土地的命运。"
+}

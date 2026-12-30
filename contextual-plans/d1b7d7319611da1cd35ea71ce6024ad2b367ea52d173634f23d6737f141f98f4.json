@@ -1,0 +1,16 @@
+{
+  "completed": {},
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "website-genshin-impact-official-168561"
+        ],
+        "partner": "QQ音乐、酷狗音乐",
+        "phrase": "《原神》「雪落」音乐主题活动（QQ音乐、酷狗音乐）"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

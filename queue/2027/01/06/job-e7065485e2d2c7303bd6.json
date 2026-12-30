@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-c0596fc2843998e2--start",
+  "activity_id": "activity-c0596fc2843998e2",
+  "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-06",
+  "expected_at": "2027-01-07T00:00:00+08:00",
+  "expected_date": "2027-01-07",
+  "facts": {},
+  "id": "job-e7065485e2d2c7303bd6",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-c0596fc2843998e2:activity-c0596fc2843998e2--start:day_before:2027-01-07T00:00:00+08:00",
+  "summary": "明天开始：多城线下快闪开始"
+}

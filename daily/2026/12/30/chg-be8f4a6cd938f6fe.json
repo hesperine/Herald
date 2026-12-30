@@ -1,0 +1,14 @@
+{
+  "activity_id": null,
+  "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+  "detected_at": "2026-12-30T20:04:44.995246Z",
+  "field_paths": [],
+  "id": "chg-be8f4a6cd938f6fe",
+  "kind": "new_campaign",
+  "published_at": "2026-12-30T05:00:40Z",
+  "semantic_key": "campaign-f860eebf444137fd-8e1b4053:new-campaign",
+  "source_ids": [
+    "skland-6606251"
+  ],
+  "summary": "新增联动：中国中铁设计×鹰角网络联动"
+}

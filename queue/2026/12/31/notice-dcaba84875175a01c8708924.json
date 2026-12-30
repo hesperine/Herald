@@ -1,0 +1,29 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-8a813bc4f207d375dac062d0"
+  ],
+  "due_date": "2026-12-31",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "activity-63ce180a32ee7d39:开始日期": "2027-01-07",
+    "activity-63ce180a32ee7d39:活动": "多城线下快闪",
+    "activity-63ce180a32ee7d39:状态": "active",
+    "activity-65845eeed9025b53:地点:city": "深圳",
+    "activity-65845eeed9025b53:地点:name": "深圳东站",
+    "activity-65845eeed9025b53:开始日期": "2027-01-07",
+    "activity-65845eeed9025b53:活动": "鹰角网络专列",
+    "activity-65845eeed9025b53:状态": "active",
+    "campaign:状态": "active"
+  },
+  "id": "notice-dcaba84875175a01c8708924",
+  "kind": "announcement",
+  "semantic_key": "notice-dcaba84875175a01c8708924",
+  "summary": "新联动\n鹰角网络专列\n开始日期：2027-01-07\n地点:city：深圳\n地点:name：深圳东站\n多城线下快闪\n开始日期：2027-01-07"
+}

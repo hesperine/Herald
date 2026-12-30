@@ -1,0 +1,18 @@
+{
+  "completed": {
+    "0": "campaign-242726a2378483b0-f2daf72f"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6606248"
+        ],
+        "partner": "中国中铁设计",
+        "phrase": "鹰角网络 × 中国中铁设计 联动专列及多城线下快闪"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

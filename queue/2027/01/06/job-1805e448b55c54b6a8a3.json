@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-c10695fabd168f11--start",
+  "activity_id": "activity-c10695fabd168f11",
+  "campaign_id": "campaign-242726a2378483b0-f2daf72f",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-06",
+  "expected_at": "2027-01-07T00:00:00+08:00",
+  "expected_date": "2027-01-07",
+  "facts": {},
+  "id": "job-1805e448b55c54b6a8a3",
+  "kind": "day_before",
+  "semantic_key": "schedule:activity-c10695fabd168f11:activity-c10695fabd168f11--start:day_before:2027-01-07T00:00:00+08:00",
+  "summary": "明天开始：鹰角网络专列开始"
+}

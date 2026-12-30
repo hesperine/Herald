@@ -1,4 +1,97 @@
 {
-  "entries": [],
-  "run_at": "2026-12-30T00:19:05.662979+00:00"
+  "entries": [
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 1.047,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "route_campaigns",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 1856,
+        "total_tokens": 1918
+      }
+    },
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 3.975,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "resolve_campaign",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 2191,
+        "prompt_tokens": 5179,
+        "total_tokens": 7370
+      }
+    },
+    {
+      "category": "validation",
+      "code": "date_requires_field_evidence",
+      "exception_type": "ValueError",
+      "finish_reason": null,
+      "operation": "resolve_campaign",
+      "stage": "reconciliation"
+    },
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 0.681,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "route_campaigns",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 1847,
+        "total_tokens": 1902
+      }
+    },
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 2.617,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "resolve_campaign",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 1082,
+        "prompt_tokens": 4770,
+        "total_tokens": 5852
+      }
+    },
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 0.714,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "route_campaigns",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 53,
+        "prompt_tokens": 2129,
+        "total_tokens": 2182
+      }
+    },
+    {
+      "attempt": 1,
+      "code": "ok",
+      "elapsed_seconds": 1.825,
+      "finish_reason": "stop",
+      "http_status": 200,
+      "operation": "resolve_campaign",
+      "stage": "validated",
+      "usage": {
+        "completion_tokens": 661,
+        "prompt_tokens": 4774,
+        "total_tokens": 5435
+      }
+    }
+  ],
+  "run_at": "2026-12-30T20:04:44.995246+00:00"
 }

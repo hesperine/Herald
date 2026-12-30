@@ -1,0 +1,14 @@
+{
+  "campaign_id": "campaign-f860eebf444137fd-8e1b4053",
+  "campaign_revision": 1,
+  "jobs": [
+    {
+      "due_date": "2027-01-06",
+      "job_id": "job-cb7f8499122b48c79788"
+    },
+    {
+      "due_date": "2027-01-06",
+      "job_id": "job-f0a1737bfe9f28fc8e03"
+    }
+  ]
+}
