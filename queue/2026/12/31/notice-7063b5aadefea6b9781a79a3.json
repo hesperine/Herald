@@ -1,0 +1,33 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-1231d7fe6af02738-ed680377",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-f8566ad223e3c0c84fff6da1"
+  ],
+  "due_date": "2026-12-31",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "action-ec592e325f97af00:事项": "完成活动页任务领取40原石兑换码",
+    "action-ec592e325f97af00:已取消": "False",
+    "action-ec592e325f97af00:已结束": "False",
+    "action-ec592e325f97af00:数量限制": "限量600万份",
+    "action-ec592e325f97af00:规则": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次；原石兑换码有效期截止至2027年1月31日23:59。",
+    "action-ec592e325f97af00:适用范围": "QQ音乐、酷狗音乐活动页",
+    "activity-8ab2fbd7e363411f:地点:online_platform": "QQ音乐、酷狗音乐",
+    "activity-8ab2fbd7e363411f:开始时间": "2026-12-30T12:00:00+08:00",
+    "activity-8ab2fbd7e363411f:截止时间": "2027-01-13T23:59:00+08:00",
+    "activity-8ab2fbd7e363411f:活动": "《原神》「雪落」音乐主题活动",
+    "activity-8ab2fbd7e363411f:状态": "active",
+    "activity-8ab2fbd7e363411f:规则": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次；原石兑换码有效期截止至2027年1月31日23:59。",
+    "campaign:状态": "active"
+  },
+  "id": "notice-7063b5aadefea6b9781a79a3",
+  "kind": "announcement",
+  "semantic_key": "notice-7063b5aadefea6b9781a79a3",
+  "summary": "新联动\n《原神》「雪落」音乐主题活动\n开始时间：2026-12-30T12:00:00+08:00\n截止时间：2027-01-13T23:59:00+08:00\n规则：活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次；原石兑换码有效期截止至2027年1月31日23:59。\n地点:online_platform：QQ音乐、酷狗音乐\n《原神》「雪落」音乐主题活动 / 完成活动页任务领取40原石兑换码\n适用范围：QQ音乐、酷狗音乐活动页\n数量限制：限量600万份"
+}

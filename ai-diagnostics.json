@@ -3,25 +3,17 @@
     {
       "attempt": 1,
       "code": "ok",
-      "elapsed_seconds": 3.689,
+      "elapsed_seconds": 3.69,
       "finish_reason": "stop",
       "http_status": 200,
       "operation": "resolve_campaign",
       "stage": "validated",
       "usage": {
-        "completion_tokens": 1893,
+        "completion_tokens": 1680,
         "prompt_tokens": 5179,
-        "total_tokens": 7072
+        "total_tokens": 6859
       }
-    },
-    {
-      "category": "validation",
-      "code": "date_requires_field_evidence",
-      "exception_type": "ValueError",
-      "finish_reason": null,
-      "operation": "resolve_campaign",
-      "stage": "reconciliation"
     }
   ],
-  "run_at": "2026-12-30T21:01:45.371604+00:00"
+  "run_at": "2026-12-31T00:23:46.863185+00:00"
 }

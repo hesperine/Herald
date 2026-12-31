@@ -1,0 +1,17 @@
+{
+  "action_id": "activity-8ab2fbd7e363411f--end",
+  "activity_id": "activity-8ab2fbd7e363411f",
+  "campaign_id": "campaign-1231d7fe6af02738-ed680377",
+  "campaign_notice": false,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [],
+  "due_date": "2027-01-12",
+  "expected_at": "2027-01-13T23:59:00+08:00",
+  "expected_date": null,
+  "facts": {},
+  "id": "job-d7aa704314482cd4048e",
+  "kind": "deadline",
+  "semantic_key": "schedule:activity-8ab2fbd7e363411f:activity-8ab2fbd7e363411f--end:deadline:2027-01-13T23:59:00+08:00",
+  "summary": "明天截止：《原神》「雪落」音乐主题活动结束"
+}

@@ -1,6 +1,8 @@
 {
-  "campaign_id": null,
-  "campaign_ids": [],
+  "campaign_id": "campaign-1231d7fe6af02738-ed680377",
+  "campaign_ids": [
+    "campaign-1231d7fe6af02738-ed680377"
+  ],
   "detected_at": "2026-12-30T20:04:44.995246Z",
   "facts": {},
   "id": "candidate-f8566ad223e3c0c84fff6da1",
@@ -28,5 +30,5 @@
       "url": "https://ys.mihoyo.com/main/news/detail/168561"
     }
   ],
-  "status": "pending"
+  "status": "structured"
 }
