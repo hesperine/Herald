@@ -1,0 +1,23 @@
+{
+  "action_id": null,
+  "activity_id": null,
+  "campaign_id": "campaign-562b92929373b6d5-3cb058ca",
+  "campaign_notice": true,
+  "candidate_id": null,
+  "change_id": null,
+  "covered_candidate_ids": [
+    "candidate-58e49548fac00ef60ce84aca"
+  ],
+  "due_date": "2027-01-01",
+  "expected_at": null,
+  "expected_date": null,
+  "facts": {
+    "activity-243c696631000af9:活动": "元旦假期快闪",
+    "activity-243c696631000af9:状态": "active",
+    "campaign:状态": "active"
+  },
+  "id": "notice-a5d128434049ac6779ed5642",
+  "kind": "announcement",
+  "semantic_key": "notice-a5d128434049ac6779ed5642",
+  "summary": "新联动\n元旦假期快闪（详情待公布）"
+}

@@ -3,11 +3,11 @@
     {
       "activity": null,
       "activity_id": null,
-      "campaign_id": "candidate-58e49548fac00ef60ce84aca",
-      "campaign_notice": false,
-      "campaign_title": "明日方舟：终末地 · 候选联动信息",
-      "detail_campaign_id": null,
-      "extraction_status": "pending",
+      "campaign_id": "campaign-562b92929373b6d5-3cb058ca",
+      "campaign_notice": true,
+      "campaign_title": "《明日方舟：终末地》元旦假期快闪",
+      "detail_campaign_id": "campaign-562b92929373b6d5-3cb058ca",
+      "extraction_status": null,
       "ip_name": "明日方舟：终末地",
       "reasons": [
         {
@@ -16,6 +16,13 @@
           "expected_at": null,
           "kind": "announcement",
           "summary": "发现联动相关信息（待解析，请以原帖为准）\n新痛包扎好咯！元旦假期闪现快闪和终末回响！"
+        },
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "新联动\n元旦假期快闪（详情待公布）"
         }
       ],
       "sources": [
@@ -29,10 +36,14 @@
           "id": "skland-6606962",
           "is_official": true,
           "kind": "skland",
-          "media_hashes": [],
-          "media_urls": [],
+          "media_hashes": [
+            "a484c2b1bf1bb26f026e0a44f1f39131b990ec0201dc196887c8061045cc9577"
+          ],
+          "media_urls": [
+            "https://bbs.hycdn.cn/image/common/20261230/130/6b34da8ce39afe9e6746e968_004865de.webp"
+          ],
           "published_at": "2026-12-31T04:00:53Z",
-          "summary": null,
+          "summary": "账号发布新痛包已备好，并提到元旦假期将闪现快闪和终末回响。",
           "updated_at": null,
           "url": "https://www.skland.com/article?id=6606962"
         }

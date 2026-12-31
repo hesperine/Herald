@@ -1,0 +1,18 @@
+{
+  "campaign_id": "campaign-562b92929373b6d5-3cb058ca",
+  "candidate_id": null,
+  "channel": "email",
+  "covered_candidate_ids": [
+    "candidate-58e49548fac00ef60ce84aca"
+  ],
+  "delivery_day": "2027-01-01",
+  "facts": {
+    "activity-243c696631000af9:活动": "元旦假期快闪",
+    "activity-243c696631000af9:状态": "active",
+    "campaign:状态": "active"
+  },
+  "job_id": "notice-a5d128434049ac6779ed5642",
+  "public_text": "",
+  "semantic_key": "notice-a5d128434049ac6779ed5642",
+  "sent_at": "2026-12-31T21:11:06.980051Z"
+}
