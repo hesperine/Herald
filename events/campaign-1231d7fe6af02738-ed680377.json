@@ -1,0 +1,334 @@
+{
+  "activities": [
+    {
+      "actions": [
+        {
+          "at": null,
+          "cancelled": false,
+          "end_at": null,
+          "end_condition": null,
+          "end_date": null,
+          "ended": false,
+          "evidence": [
+            {
+              "field_path": "activities[0].actions[0].kind",
+              "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].title",
+              "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].rules",
+              "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].rules",
+              "quote": "1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].rules",
+              "quote": "2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].scope",
+              "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].quantity_limit",
+              "quote": "限量600万份",
+              "source_id": "website-genshin-impact-official-168561"
+            },
+            {
+              "field_path": "activities[0].actions[0].platform",
+              "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+              "source_id": "website-genshin-impact-official-168561"
+            }
+          ],
+          "id": "action-ec592e325f97af00",
+          "kind": "gift",
+          "platform": "QQ音乐、酷狗音乐",
+          "quantity_limit": "限量600万份",
+          "requires_reservation": null,
+          "requires_rush": null,
+          "rules": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次；原石兑换码有效期截止至2027年1月31日23:59。",
+          "scope": "QQ音乐、酷狗音乐活动页",
+          "start_date": null,
+          "title": "完成活动页任务领取40原石兑换码",
+          "url": null
+        }
+      ],
+      "end_at": "2027-01-13T23:59:00+08:00",
+      "end_date": null,
+      "evidence": [
+        {
+          "field_path": "activities[0].title",
+          "quote": "《原神》「雪落」音乐主题活动正式上线",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].kind",
+          "quote": "欢迎旅行者点击下方链接参与活动。",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].start_at",
+          "quote": "2026/12/30 12:00 至 2027/1/13 23:59",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].end_at",
+          "quote": "2026/12/30 12:00 至 2027/1/13 23:59",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].rules",
+          "quote": "2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].venues[0].online_platform",
+          "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].kind",
+          "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].title",
+          "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].rules",
+          "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].rules",
+          "quote": "1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].rules",
+          "quote": "2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].scope",
+          "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].quantity_limit",
+          "quote": "限量600万份",
+          "source_id": "website-genshin-impact-official-168561"
+        },
+        {
+          "field_path": "activities[0].actions[0].platform",
+          "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+          "source_id": "website-genshin-impact-official-168561"
+        }
+      ],
+      "id": "activity-8ab2fbd7e363411f",
+      "kind": "online",
+      "related_offers": null,
+      "rules": "活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次；原石兑换码有效期截止至2027年1月31日23:59。",
+      "start_at": "2026-12-30T12:00:00+08:00",
+      "start_date": null,
+      "status": "ongoing",
+      "title": "《原神》「雪落」音乐主题活动",
+      "uncertainties": [],
+      "venues": [
+        {
+          "address": null,
+          "business_hours": null,
+          "city": null,
+          "country": "CN",
+          "evidence": [
+            {
+              "field_path": "activities[0].venues[0].online_platform",
+              "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+              "source_id": "website-genshin-impact-official-168561"
+            }
+          ],
+          "id": "venue-fab6a0e8333a38e1",
+          "name": null,
+          "nationwide": false,
+          "online_platform": "QQ音乐、酷狗音乐",
+          "province": null
+        }
+      ]
+    }
+  ],
+  "activity_redirects": {},
+  "announced_at": "2026-12-30T12:05:00+08:00",
+  "excluded_activities": [],
+  "fact_provenance": {
+    "activities.activity-8ab2fbd7e363411f.actions.action-ec592e325f97af00.kind": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.actions.action-ec592e325f97af00.platform": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.actions.action-ec592e325f97af00.quantity_limit": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "限量600万份",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.actions.action-ec592e325f97af00.rules": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.actions.action-ec592e325f97af00.scope": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.actions.action-ec592e325f97af00.title": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "活动期间，完成活动页内任务即可获得原石兑换码奖励",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.end_at": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "2026/12/30 12:00 至 2027/1/13 23:59",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.kind": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "欢迎旅行者点击下方链接参与活动。",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.rules": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.start_at": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "2026/12/30 12:00 至 2027/1/13 23:59",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.title": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "《原神》「雪落」音乐主题活动正式上线",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "activities.activity-8ab2fbd7e363411f.venues.venue-fab6a0e8333a38e1.online_platform": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "partner": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "QQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）",
+      "source_id": "website-genshin-impact-official-168561"
+    },
+    "title": {
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "observation_id": "website-genshin-impact-official-168561",
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "quote": "《原神》「雪落」音乐主题活动正式上线",
+      "source_id": "website-genshin-impact-official-168561"
+    }
+  },
+  "first_seen_at": "2026-12-30T20:04:44.995246Z",
+  "id": "campaign-1231d7fe6af02738-ed680377",
+  "ip_name": "原神",
+  "ip_slug": "genshin-impact",
+  "media": [
+    {
+      "account_name": "原神官方公告",
+      "asset_path": "assets/media/4b46b393899431e264e8cf6b9eb5673dc6f4ab4ae91cb44191203691034c39da.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4b46b393899431e264e8cf6b9eb5673dc6f4ab4ae91cb44191203691034c39da",
+      "size_bytes": 37709,
+      "source_id": "website-genshin-impact-official-168561",
+      "source_media_hash": "264689f484181ee301aed53dc2a1b5753918ee135c9a0082834627c7020eed9d",
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/168561/3db45d468a61dfdff61e6c362824ef69_2469108904783860599.jpg"
+    }
+  ],
+  "partner": "QQ音乐、酷狗音乐",
+  "reachability": {
+    "activity-8ab2fbd7e363411f": "online"
+  },
+  "redirected_to": null,
+  "revision": 1,
+  "scope_reviews": [],
+  "sources": [
+    {
+      "account_id": "genshin-impact-official",
+      "account_name": "原神官方公告",
+      "canonical_content_id": "168561",
+      "content_hash": "135b74f517c2660afccf25cc670ba3640484a8414fb1083b08485bdb05929b00",
+      "excerpt": "《原神》「雪落」音乐主题活动正式上线\n《原神》「雪落」音乐主题活动正式上线。欢迎旅行者点击下方链接参与活动。\nQQ音乐活动地址：（网页链接）\n酷狗音乐活动地址：（网页链接）\n〓活动时间〓\n2026/12/30 12:00 至 2027/1/13 23:59\n〓活动简介〓\n活动期间，完成活动页内任务即可获得原石兑换码奖励（限量600万份，若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n获得兑换码后，旅行者可前往游戏内「设置」-「账户」-「兑换码」领取礼包；\n更多音乐活动请查看活动页面。\n〓活动奖励〓\n40原石（限量600万份）\n〓温馨提示〓\n1.玩家角色冒险等阶≥10级，方可激活游戏内道具礼包，且每个UID限领1次（若QQ音乐与酷狗音乐重复领取，也仅可兑换一次）；\n2.原石兑换码有效期截止至2027年1月31日23:59，请在有效期内进行兑换。\n*活动页面内部分数据更新存在1分钟延迟，延迟后会自动刷新，请旅行者们稍候。\n关于《原神》\n《原神》是由米哈游自研的一款开放世界冒险RPG。你将在游戏中探索一个被称作「提瓦特」的幻想世界。\n在这广阔的世界中，你可以踏遍七国，邂逅性格各异、能力独特",
+      "first_seen_at": "2026-12-30T20:04:44.995246Z",
+      "id": "website-genshin-impact-official-168561",
+      "is_official": true,
+      "kind": "website",
+      "media_hashes": [
+        "264689f484181ee301aed53dc2a1b5753918ee135c9a0082834627c7020eed9d"
+      ],
+      "media_urls": [
+        "https://fastcdn.mihoyo.com/content-v2/hk4e/168561/3db45d468a61dfdff61e6c362824ef69_2469108904783860599.jpg"
+      ],
+      "published_at": "2026-12-30T12:05:00+08:00",
+      "summary": "原神官方公告《原神》「雪落」音乐主题活动正式上线，提供QQ音乐与酷狗音乐活动入口，活动时间为2026/12/30 12:00至2027/1/13 23:59，完成活动页任务可获40原石兑换码，限量600万份，每UID限领1次，兑换码有效期至2027年1月31日23:59。",
+      "updated_at": null,
+      "url": "https://ys.mihoyo.com/main/news/detail/168561"
+    }
+  ],
+  "status": "ongoing",
+  "title": "《原神》「雪落」音乐主题活动",
+  "updated_at": "2026-12-31T00:23:46.863185Z"
+}

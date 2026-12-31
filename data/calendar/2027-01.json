@@ -107,6 +107,17 @@
         "title": "明日方舟旗舰店「玲珑心愿」线上预售结束"
       }
     ],
+    "2027-01-13": [
+      {
+        "action_id": "activity-8ab2fbd7e363411f--end",
+        "activity_id": "activity-8ab2fbd7e363411f",
+        "at": "2027-01-13T23:59:00+08:00",
+        "campaign_id": "campaign-1231d7fe6af02738-ed680377",
+        "ip_name": "原神",
+        "kind": "event_end",
+        "title": "《原神》「雪落」音乐主题活动结束"
+      }
+    ],
     "2027-01-20": [
       {
         "action_id": "actions-02340639bdfb3b9d--end",

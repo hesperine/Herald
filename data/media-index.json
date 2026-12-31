@@ -568,6 +568,13 @@
       "source_url": "https://bbs.hycdn.cn/image/common/20261230/115/6b347fc7665f6e4ca4055e05_96d20048.webp"
     },
     {
+      "asset_path": "assets/media/4b46b393899431e264e8cf6b9eb5673dc6f4ab4ae91cb44191203691034c39da.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4b46b393899431e264e8cf6b9eb5673dc6f4ab4ae91cb44191203691034c39da",
+      "size_bytes": 37709,
+      "source_url": "https://fastcdn.mihoyo.com/content-v2/hk4e/168561/3db45d468a61dfdff61e6c362824ef69_2469108904783860599.jpg"
+    },
+    {
       "asset_path": "assets/media/b654cd319390dc8321b2f4a456dc7a5cfc260aa2af31925106b50bde54cd1fe3.png",
       "content_type": "image/png",
       "sha256": "b654cd319390dc8321b2f4a456dc7a5cfc260aa2af31925106b50bde54cd1fe3",
