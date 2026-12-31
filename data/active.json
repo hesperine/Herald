@@ -4,6 +4,35 @@
       "activities": [
         {
           "end_at": null,
+          "id": "activity-fae63b954ff5dc43",
+          "kind": "other",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」"
+        },
+        {
+          "end_at": null,
+          "id": "activity-926211bf62d60de0",
+          "kind": "popup",
+          "reachability": "unknown",
+          "start_at": null,
+          "status": "details_pending",
+          "title": "周年主题快闪店"
+        }
+      ],
+      "id": "campaign-33639fc1a778a056-4f150fdc",
+      "ip_name": "明日方舟：终末地",
+      "ip_slug": "arknights-endfield",
+      "partner": null,
+      "status": "details_pending",
+      "title": "2027终末回响-镌宇留声",
+      "updated_at": "2026-12-31T21:11:01.761414+00:00"
+    },
+    {
+      "activities": [
+        {
+          "end_at": null,
           "id": "activity-243c696631000af9",
           "kind": "popup",
           "reachability": "unknown",
@@ -225,35 +254,6 @@
       "status": "details_pending",
       "title": "《明日方舟：终末地》×电影《流浪地球3》联动",
       "updated_at": "2026-12-29T20:38:29.244036+00:00"
-    },
-    {
-      "activities": [
-        {
-          "end_at": null,
-          "id": "activity-fae63b954ff5dc43",
-          "kind": "other",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」"
-        },
-        {
-          "end_at": null,
-          "id": "activity-926211bf62d60de0",
-          "kind": "popup",
-          "reachability": "unknown",
-          "start_at": null,
-          "status": "details_pending",
-          "title": "周年主题快闪店"
-        }
-      ],
-      "id": "campaign-33639fc1a778a056-4f150fdc",
-      "ip_name": "明日方舟：终末地",
-      "ip_slug": "arknights-endfield",
-      "partner": null,
-      "status": "details_pending",
-      "title": "2027终末回响-镌宇留声",
-      "updated_at": "2026-12-27T18:21:52.413675+00:00"
     },
     {
       "activities": [
@@ -3973,5 +3973,5 @@
       "url": "event.html?id=campaign-cba8554f1ead15b4-e13be801#activity-activity-fff61981531c193d"
     }
   ],
-  "generated_at": "2027-01-01T04:28:34.322826+08:00"
+  "generated_at": "2027-01-01T05:11:06.980051+08:00"
 }
