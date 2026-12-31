@@ -1,0 +1,30 @@
+{
+  "cards": [
+    {
+      "activity": null,
+      "activity_id": null,
+      "campaign_id": "candidate-58e49548fac00ef60ce84aca",
+      "campaign_title": "明日方舟：终末地 · 候选联动信息",
+      "detail_url": null,
+      "extraction_status": "pending",
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": null,
+          "date_only": null,
+          "expected_at": null,
+          "kind": "announcement",
+          "summary": "发现联动相关信息（待解析，请以原帖为准）\n新痛包扎好咯！元旦假期闪现快闪和终末回响！"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": null,
+          "url": "https://www.skland.com/article?id=6606962"
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-01"
+}

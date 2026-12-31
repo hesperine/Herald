@@ -568,6 +568,13 @@
       "source_url": "https://bbs.hycdn.cn/image/common/20261230/115/6b347fc7665f6e4ca4055e05_96d20048.webp"
     },
     {
+      "asset_path": "assets/media/38181e266fd57fa72bcf254e5c2568b12a93f86fd111c5a575e40d6f38e0f5c7.webp",
+      "content_type": "image/webp",
+      "sha256": "38181e266fd57fa72bcf254e5c2568b12a93f86fd111c5a575e40d6f38e0f5c7",
+      "size_bytes": 67766,
+      "source_url": "https://bbs.hycdn.cn/image/common/20261230/130/6b34da8ce39afe9e6746e968_004865de.webp"
+    },
+    {
       "asset_path": "assets/media/4b46b393899431e264e8cf6b9eb5673dc6f4ab4ae91cb44191203691034c39da.jpg",
       "content_type": "image/jpeg",
       "sha256": "4b46b393899431e264e8cf6b9eb5673dc6f4ab4ae91cb44191203691034c39da",
