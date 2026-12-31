@@ -1,0 +1,26 @@
+{
+  "completed": {
+    "0": "campaign-562b92929373b6d5-3cb058ca"
+  },
+  "routes": {
+    "groups": [
+      {
+        "campaign_id": null,
+        "observation_ids": [
+          "skland-6606962"
+        ],
+        "partner": null,
+        "phrase": "《明日方舟：终末地》元旦假期快闪"
+      },
+      {
+        "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+        "observation_ids": [
+          "skland-6606962"
+        ],
+        "partner": null,
+        "phrase": "2027终末回响-镌宇留声"
+      }
+    ],
+    "unconfirmed": []
+  }
+}

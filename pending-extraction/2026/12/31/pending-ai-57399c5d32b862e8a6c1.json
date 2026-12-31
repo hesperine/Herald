@@ -1,0 +1,24 @@
+{
+  "attempts": 1,
+  "diagnostics": [
+    {
+      "category": "transient",
+      "code": "existing_campaign_requires_reconciliation",
+      "exception_type": "AIProviderError",
+      "finish_reason": null,
+      "operation": "resolve_campaign",
+      "stage": "reconciliation"
+    }
+  ],
+  "error_category": "transient",
+  "id": "pending-ai-57399c5d32b862e8a6c1",
+  "ip_slug": "arknights-endfield",
+  "next_retry_at": null,
+  "notify_immediately": true,
+  "observation_ids": [
+    "skland-6606962"
+  ],
+  "queued_at": "2026-12-31T20:25:13.545501Z",
+  "reason": "AI processing failed; retry scheduled",
+  "retry_after_explicit": false
+}

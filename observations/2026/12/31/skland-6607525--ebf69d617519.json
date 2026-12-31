@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6607525",
+  "media_hashes": [
+    "7fea6ed3d8d135af855299a9efa80fabda7031ee2bc1a9e5fd34271a0a123bd3"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261230/115/6b3511cf6a3e26fdef46c357_004865de.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7779816949641",
+    "account_name": "明日方舟Arknights",
+    "canonical_content_id": "6607525",
+    "content_hash": "ebf69d6175197874ebc8ee17049de626a57bfbd12aa0db2a2572d130e2548291",
+    "excerpt": "SideStory「再造霸迩萨」限时活动即将开启",
+    "first_seen_at": "2026-12-31T20:25:13.545501Z",
+    "id": "skland-6607525",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2026-12-31T03:05:53Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6607525"
+  },
+  "text": "SideStory「再造霸迩萨」限时活动即将开启"
+}

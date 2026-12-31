@@ -3,10 +3,6 @@
   "campaign_revision": 1,
   "jobs": [
     {
-      "due_date": "2026-12-30",
-      "job_id": "job-dbb15d4ab685753902de"
-    },
-    {
       "due_date": "2027-01-09",
       "job_id": "job-2484260b9d07be416a77"
     },
