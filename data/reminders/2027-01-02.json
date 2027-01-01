@@ -1,0 +1,42 @@
+{
+  "cards": [
+    {
+      "activity": {
+        "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」"
+      },
+      "activity_id": "activity-fae63b954ff5dc43",
+      "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+      "campaign_title": "2027终末回响-镌宇留声",
+      "detail_url": "event.html?id=campaign-33639fc1a778a056-4f150fdc#activity-activity-fae63b954ff5dc43",
+      "extraction_status": null,
+      "ip_name": "明日方舟：终末地",
+      "reasons": [
+        {
+          "action_id": "activity-fae63b954ff5dc43--end",
+          "date_only": "2027-01-03",
+          "expected_at": "2027-01-03T00:00:00+08:00",
+          "kind": "deadline",
+          "summary": "明天截止：「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束"
+        }
+      ],
+      "sources": [
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。",
+          "url": "https://www.skland.com/article?id=6561926"
+        },
+        {
+          "account_name": "明日方舟终末地",
+          "summary": "官方发布专场演出开演指引，重申演出日期、日场夜场时间、检票时段、实名入场与退票规则，并说明门票已全部售罄、现场无场贩区，主题周边将在周年主题快闪店同步贩售。",
+          "url": "https://www.skland.com/article?id=6598551"
+        },
+        {
+          "account_name": "明日方舟终末地山团团",
+          "summary": "官方账号发布新痛包已备好，并称元旦假期将闪现快闪与终末回响活动。",
+          "url": "https://www.skland.com/article?id=6606962"
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-02"
+}
