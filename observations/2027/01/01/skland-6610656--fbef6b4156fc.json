@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6610656",
+  "media_hashes": [
+    "3b4a97a8f7e0a96aaedd8c8ece75ebf881056a86b77a0bacab78993305bccc66"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261231/130/6b363d2ad5d77fe0aeffc5d4_96d20048.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "7232373607086",
+    "account_name": "明日方舟终末地山团团",
+    "canonical_content_id": "6610656",
+    "content_hash": "fbef6b4156fcfb7f1c46d17571b9a4628171d0370102b836fc93b809f0ef85c5",
+    "excerpt": "▼新年到~新光景~新新的故事即将拉开序幕！▼\n管理员！元旦快乐！团在此祝愿新一年吃好喝好玩好睡好抽到新干员收到新谷子，每一天都有好光景！🎉",
+    "first_seen_at": "2027-01-01T20:40:51.788904Z",
+    "id": "skland-6610656",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2027-01-01T04:00:10Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6610656"
+  },
+  "text": "▼新年到~新光景~新新的故事即将拉开序幕！▼\n管理员！元旦快乐！团在此祝愿新一年吃好喝好玩好睡好抽到新干员收到新谷子，每一天都有好光景！🎉"
+}

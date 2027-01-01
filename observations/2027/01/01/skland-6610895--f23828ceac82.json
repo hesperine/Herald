@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6610895",
+  "media_hashes": [
+    "1d6f28f09bc830006c348a58ba0741217bdea9c2b70d8201a10990316a89508a"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261231/113/6b364a87d5d77fe0aeffc5fe_ef3391c4.webp"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6610895",
+    "content_hash": "f23828ceac82a4fc80bd17ad8831c2b54957e5f24e5d3f04a5bbb5db75a4c408",
+    "excerpt": "继续向前吧，去往尚未抵达的远方。\n窗外的行星正缓缓升起，全新的篇章已悄然翻开，继续向前吧，去往尚未抵达的远方。",
+    "first_seen_at": "2027-01-01T20:40:51.788904Z",
+    "id": "skland-6610895",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2027-01-01T04:00:03Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6610895"
+  },
+  "text": "继续向前吧，去往尚未抵达的远方。\n窗外的行星正缓缓升起，全新的篇章已悄然翻开，继续向前吧，去往尚未抵达的远方。"
+}

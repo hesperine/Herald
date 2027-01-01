@@ -1,0 +1,29 @@
+{
+  "extracted_media_text": [],
+  "id": "skland-6610869",
+  "media_hashes": [
+    "f15e4e003c17751e0061bf05eae9049e365ad5205fe2c74ecbed4c3cd5313d87"
+  ],
+  "media_urls": [
+    "https://bbs.hycdn.cn/image/common/20261231/113/6b3648e0d5d77fe0aeffc5f9_e71aef33.gif"
+  ],
+  "outbound_urls": [],
+  "source": {
+    "account_id": "3737967211133",
+    "account_name": "明日方舟终末地",
+    "canonical_content_id": "6610869",
+    "content_hash": "c109e6ef2cde86a79112755679a4c24c7173dd6f4adc97984cb9e87bcc2008d7",
+    "excerpt": "管理员，请收下干员的新年贺卡！\n管理员，请收下干员的新年贺卡！",
+    "first_seen_at": "2027-01-01T20:40:51.788904Z",
+    "id": "skland-6610869",
+    "is_official": true,
+    "kind": "skland",
+    "media_hashes": [],
+    "media_urls": [],
+    "published_at": "2027-01-01T02:00:12Z",
+    "summary": null,
+    "updated_at": null,
+    "url": "https://www.skland.com/article?id=6610869"
+  },
+  "text": "管理员，请收下干员的新年贺卡！\n管理员，请收下干员的新年贺卡！"
+}

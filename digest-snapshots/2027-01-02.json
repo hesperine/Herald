@@ -1,0 +1,35 @@
+{
+  "html": "<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>HERALD 每日提醒</title></head><body style=\"margin:0;background:#f6f7f8;color:#263238;font-family:Arial,sans-serif;font-size:15px;line-height:1.6;\"><table role=\"presentation\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\" bgcolor=\"#f6f7f8\"><tr><td align=\"center\" style=\"padding:24px 12px;\"><table role=\"presentation\" width=\"640\" cellspacing=\"0\" cellpadding=\"0\" style=\"width:100%;max-width:640px;\"><tr><td><p style=\"margin:0;color:#146c59;font-size:12px;letter-spacing:2px;font-weight:bold;\">HERALD</p><h1 style=\"margin:6px 0;font-size:26px;\">游戏联动日报</h1><p style=\"margin:0;color:#617170;\">2027-01-02 · 1 项活动需要关注</p><h2 style=\"margin:24px 0 12px;font-size:17px;color:#146c59;\">即将开始或结束</h2><table role=\"presentation\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\"><tr><td style=\"padding:20px;border:1px solid #dfe5e5;border-radius:10px;background:#ffffff;\"><p style=\"margin:0 0 6px;color:#617170;font-size:12px;\">明日方舟：终末地 · 2027终末回响-镌宇留声</p><h3 style=\"margin:0 0 12px;font-size:19px;line-height:1.5;\">「2027明日方舟：终末地终末回响专场演出-镌宇留声」</h3><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;font-weight:600;color:#933743;\">明天截止：「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束 · 2027-01-03（时刻待公布）</p><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;\">地点：上海 · 上海世博展览馆H1馆 · 上海市浦东新区博成路850号</p><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;\">演出共计3天，每天有日场和夜场各1场演出，共计6场次，每场演出为相同内容。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。本次伴手礼将以身份证核销领取的方式发放。</p><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;\">第二轮售票 · 2026-12-15 19:00</p><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;\">已结束</p><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;\">本次票务和bilibili会员购合作。部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。</p><p style=\"margin:8px 0;line-height:1.7;overflow-wrap:anywhere;\">「2027明日方舟：终末地终末回响专场演出-镌宇留声」第二轮售票</p><p style=\"margin:12px 0;\"><a href=\"https://show.bilibili.com/platform/detail.html?id=1008061\" style=\"color:#146c59;text-decoration:underline;\">预约 / 购买入口 →</a></p><p style=\"margin:16px 0 0;padding-top:12px;border-top:1px solid #e3e9e8;color:#617170;font-size:13px;\">信息依据：<a href=\"https://www.skland.com/article?id=6561926\" style=\"color:#146c59;text-decoration:underline;\">官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。</a> · <a href=\"https://www.skland.com/article?id=6598551\" style=\"color:#146c59;text-decoration:underline;\">官方发布专场演出开演指引，重申演出日期、日场夜场时间、检票时段、实名入场与退票规则，并说明门票已全部售罄、现场无场贩区，主题周边将在周年主题快闪店同步贩售。</a> · <a href=\"https://www.skland.com/article?id=6606962\" style=\"color:#146c59;text-decoration:underline;\">官方账号发布新痛包已备好，并称元旦假期将闪现快闪与终末回响活动。</a></p></td></tr><tr><td height=\"14\"></td></tr></table><p style=\"margin-top:24px;padding-top:16px;border-top:1px solid #dfe5e5;color:#617170;font-size:12px;\">信息整理自官方公告，参与条件与最终安排请以原帖为准。<br>时间以 Asia/Shanghai 显示；未公布时刻的日期不代表零点开始。</p></td></tr></table></td></tr></table></body></html>",
+  "jobs": [
+    {
+      "action_id": "activity-fae63b954ff5dc43--end",
+      "activity_id": "activity-fae63b954ff5dc43",
+      "campaign_id": "campaign-33639fc1a778a056-4f150fdc",
+      "campaign_notice": false,
+      "candidate_id": null,
+      "change_id": null,
+      "covered_candidate_ids": [],
+      "due_date": "2027-01-02",
+      "expected_at": "2027-01-03T00:00:00+08:00",
+      "expected_date": "2027-01-03",
+      "facts": {},
+      "id": "job-bb65efec97e5d95ea67b",
+      "kind": "deadline",
+      "semantic_key": "schedule:activity-fae63b954ff5dc43:activity-fae63b954ff5dc43--end:deadline:2027-01-03T00:00:00+08:00",
+      "summary": "明天截止：「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束"
+    }
+  ],
+  "receipts": [
+    {
+      "campaign_id": null,
+      "candidate_id": null,
+      "covered_candidate_ids": [],
+      "facts": {},
+      "job_id": "job-bb65efec97e5d95ea67b",
+      "public_text": "",
+      "semantic_key": "schedule:activity-fae63b954ff5dc43:activity-fae63b954ff5dc43--end:deadline:2027-01-03T00:00:00+08:00"
+    }
+  ],
+  "subject": "游戏联动提醒：1 项需要关注",
+  "text": "游戏联动提醒 · 2027-01-02\n\n【「2027明日方舟：终末地终末回响专场演出-镌宇留声」】\n2027终末回响-镌宇留声\n明天截止：「2027明日方舟：终末地终末回响专场演出-镌宇留声」结束\n地点：上海 · 上海世博展览馆H1馆 · 上海市浦东新区博成路850号\n第二轮售票：2026-12-15 19:00\n本次票务和bilibili会员购合作。部分区域内的座位本轮暂不开放售票，后续将根据场馆实际情况开放销售。本次演出为非选座电子票，依照付款时间顺序出票；同一订单购买多张票，正式开票后系统优先选择相连座位。购票严格采用全实名制，身份证与门票绑定，一票一证，不可转售、转赠，不可他人代刷入场。活动售票通道关闭前48小时（即12月30日12:00以后）停止退票。\n「2027明日方舟：终末地终末回响专场演出-镌宇留声」第二轮售票\nhttps://show.bilibili.com/platform/detail.html?id=1008061\n信息依据：官方公布「2027终末回响-镌宇留声」专场演出第二轮售票时间、上海世博展览馆H1馆地点、日场夜场时间、票务规则及周边快闪同步贩售信息。 https://www.skland.com/article?id=6561926\n信息依据：官方发布专场演出开演指引，重申演出日期、日场夜场时间、检票时段、实名入场与退票规则，并说明门票已全部售罄、现场无场贩区，主题周边将在周年主题快闪店同步贩售。 https://www.skland.com/article?id=6598551\n信息依据：官方账号发布新痛包已备好，并称元旦假期将闪现快闪与终末回响活动。 https://www.skland.com/article?id=6606962\n"
+}

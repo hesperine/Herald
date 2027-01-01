@@ -1,0 +1,12 @@
+{
+  "campaigns_created": 0,
+  "campaigns_updated": 0,
+  "duplicates": 1,
+  "emails_sent": 1,
+  "finished_at": "2027-01-01T20:42:50.225148Z",
+  "jobs_created": 0,
+  "notifications_sent": 1,
+  "observations": 16,
+  "started_at": "2027-01-01T20:40:51.788904Z",
+  "warnings": []
+}
